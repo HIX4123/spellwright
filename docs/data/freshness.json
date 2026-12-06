@@ -5,11 +5,11 @@
     "docs/attributes-view.js": "d965826baefb4c21986ff36456adac02362903616c723c22800c61837869fa88",
     "docs/dashboard-routing.js": "41abea42bb51b5e25599effa6106b0f297c094b1ec0ab765f57f60bf3a5de817",
     "docs/data/classes.json": "ce7c33d41cd1ec674d22362d26bab1ca4b280649b8fbef871ed5281a8ef6b659",
-    "docs/data/project.json": "81676b73ac8e770d8a9a191b28eaca65d4b96b8292bbdb41be88db5cb8c9ca45",
+    "docs/data/project.json": "c565bfa9ef8da7f84e4de3dc2d697dd7ddd4dc0eba30c982ac8cd80fe77c5b05",
     "docs/data/projection-views.json": "bcfd3decedd23e625a87af65b95b09a4bc3a47cc140a5d111d3cf51c3db89778",
     "docs/data/projections.json": "50fef9c7e8333102d84f70b191c595de74d1342927c785f1f2d4ca39761ad4f8",
     "docs/data/relationships.json": "5220e31d69d5a19e445f19f290c9f7a8be02a228a51bf108795d01c269e0eab0",
-    "docs/data/stats.json": "f8d0b3da68865089d00609b89cf0fc5f91e691a99d607daaf4298e7746d050ed",
+    "docs/data/stats.json": "b1855e4a052ccfaa9ed823649f517e03cd78a1751b78be71edd8e4ae2ea8c02e",
     "docs/data/wiki/aion.json": "e660b390f246a1a6eedbe31465ff68de07e2fdb27c80d28d2d2f8bbf788353af",
     "docs/data/wiki/ascension.json": "bde9b3a66b1077f214c9e83fbb1a8e385e29be6ec5ab0ba7df0a6296dfea1185",
     "docs/data/wiki/beast-war.json": "6a221196e44bbf161ad0e7770f913c3a92ebc15ccdc4bcfb04c97a92faccdb62",
@@ -151,10 +151,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "892499149aee7fb406f8b46f1242ef56f116b8c39699d6838aed7a009e50a472",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "MVP 범위를 해리·소외·초조 3속성으로 정정하고 우선순위·최근 결정·확정 16종 중 선별 방침을 확인함. 나머지 MVP 기능 항목은 기존의 검증 구상 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "94eb5dd8cc08f2ed31049b30094b252fd73d45799bb669bcec99ccc1d02db0ce",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "MVP 항목·우선순위·최근 결정 확인: 작성 비용과 수정 규칙은 채택, 직렬 조작·시간 제어·생존은 검증안. 3속성 범위 및 고착·반추 유보 유지."
     },
     "story": {
       "title": "story",
@@ -279,10 +279,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "8d1946b981298db33d38056f1b03980d727a0b9c9c5eb08a9308a03fda5f6de0",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "이번 변경은 3속성 MVP의 게임 설계 우선순위로, Story & World 위키 명칭·사건·인물·스토리 대본은 변경하지 않았음을 확인. 기존 세계관 확정/미정 보존. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "f06cca9b0df982ffec9bde1003ca0186a9ef36597366377b840318e55e09ec93",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "세계관 원본/위키 목차는 수정하지 않음. 전투용 서열·시간 제어와 각인 작성 비용을 서사상의 시간·마법 능력 제한으로 승격하지 않음. 기존 위키 제목·요약·별칭 유지."
     },
     "systems": {
       "title": "systems",
@@ -338,10 +338,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "a0698c0505053040124adce501bc9d897b39c57c6477be97c11da7c6aa94ae61",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "개시·사영도 시스템 설명을 3속성 MVP 시험 예외와 정식 5속성 설계 게이트로 구분. 전개/완결 각인의 전체 정식 사전 및 최종 카르마 공식은 미정 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "2505eafbff1186d5d72511795a45a4009e3e67182a325edcab693ae08b218f97",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "서클·개시·전개·완결·시전 형식·행동경제·각인 공급·문법·효과 그래프의 정의와 상태를 대조. 기존 단계 관계 및 시스템 ID 유지, 실행 단계는 작성 단계의 추가 각인이 아님."
     },
     "character": {
       "title": "character",
@@ -395,10 +395,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e8086dc3d507e53030b8588e1a1957fede8539408fcf04aef86c30a912157713",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "MVP 속성 범위를 3종으로 변경했으나 7스탯·클래스·정신력/각인력 수치와 캐릭터 데이터 소유 원본은 변경하지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "11636ed11063646c2a3edd0144b10f8fa2467aa7ba1ada26c80919eb22f4b9a4",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "stats.json 단일 원본 유지. 체력·정신력 한계 초과의 함수와 후보 상태, 서클의 슬롯과 작업량 구별, 각인력의 복잡도 의미 확인. 7스탯·직업 데이터 유지."
     },
     "attributes": {
       "title": "attributes",
@@ -452,10 +452,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "fe69bbf130fb986402e3bcc1715a8a8fa8dd51d350f3dfaf85421496067e9405",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "고착에 격 모티프 11종/4개 신규 후보의 미정 상태를 기록하고 반추를 유보. 해리·소외·초조 16개 확정 연산 유지, 정십이면체·정이십면체 27개 역할 미확정 확인. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "ddf324a7003edf1a6d7e494137e877b105549e64e292429ba15bce5f75a8e15d",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "세 속성의 16개 확정 사영 연산 및 두 속성의 27개 가설 유지. 범용/특화 각인 행렬은 검토안이며 기존 속성 선택 자유 원칙 유지."
     },
     "projections": {
       "title": "projections",
@@ -509,10 +509,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "fe69bbf130fb986402e3bcc1715a8a8fa8dd51d350f3dfaf85421496067e9405",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "사영도 원본 projections.json과 43종 기하 클래스·전역 연번·MDS·그림 참조 변경 없음. MVP는 기존 16개 확정 연산의 부분집합만 선별하며 27개 가설의 승격 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "ddf324a7003edf1a6d7e494137e877b105549e64e292429ba15bce5f75a8e15d",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "projections.json의 기하 ID·전역 연번·43개 분류 및 확정 16개 연산 변경 없음. project의 옛 2속성 선별 문구를 3속성 범위로 정정."
     },
     "questions": {
       "title": "questions",
@@ -635,10 +635,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "67bfa277779c1858c5e281a6c5612ad334f390ef0e4d54da344fa34afa831d4b",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "고착 인칭·격, 11개 관계 원형 독립성, 나머지 3종 검증 질문을 추가. 기존 질문과 관련 오픈 이슈 미해결 유지, 세계관 질문 편집 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "b1a249df7eb6554f97300f97b93d65d12467ea5b99060bc605507449fa7188fc",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "작성 비용·전개 생략·LIFO 채택을 반영하여 질문을 구체화. 시간 수치, 임계치 초기화·0/0, 스킵, 실행 순서, 슬롯 해제, 공급과 각인 목록은 미정 유지."
     },
     "archive": {
       "title": "archive",
@@ -688,10 +688,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "892499149aee7fb406f8b46f1242ef56f116b8c39699d6838aed7a009e50a472",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "신규 MVP 범위와 검토 기획 기록 외에 폐기된 시스템·용어·기존 결정 및 아카이브 데이터 변경 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "94eb5dd8cc08f2ed31049b30094b252fd73d45799bb669bcec99ccc1d02db0ce",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "기존 결정·폐기 항목을 보존하고 12월 논의 4건을 상태가 드러나는 이력으로 추가. 대안 모델은 폐기 아닌 보류."
     },
     "attributes/wiki/haeri": {
       "title": "해리",
@@ -727,10 +727,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b294768c72a8c13ea1347a1df5537e763a4b87f13e6ac5f9540c96d981edf50d",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "해리의 4종 개시 연산과 사분면/확정 상태는 유지. MVP에 포함됨; 5속성 정식 비용 게이트와 구분한 시험용 최소 규칙만 허용. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "정립·분화·수용·절연의 고유 권능 유지. 전개 각인이 절연 등의 권능을 대체하지 않도록 하는 문법 후보와 기존 사분면 일치."
     },
     "attributes/wiki/soeoe": {
       "title": "소외",
@@ -766,10 +766,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b294768c72a8c13ea1347a1df5537e763a4b87f13e6ac5f9540c96d981edf50d",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "소외의 A2 기반 6종 개시 연산 및 공간 점유 역할/상태는 유지. MVP에 포함되지만 미정 세부 판정과 비용 확정은 아님. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "도달은 점유 위치 재배정이며 운동 속도 지정과 다름. 6개 공간 연산 및 근계 대응 유지, 동시 위치 경합은 미정."
     },
     "attributes/wiki/chojo": {
       "title": "초조",
@@ -805,10 +805,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b294768c72a8c13ea1347a1df5537e763a4b87f13e6ac5f9540c96d981edf50d",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "초조의 3A1 기반 6종 개시 연산과 운동/변성/파급 경계 유지. MVP 포함; 고착의 상대 관계 조작과 구분되는 직접 변화 원칙 확인. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "추진·제동을 독립 운동 연산으로 유지. 목표 속도/각속도, 목표 달성 후 종료, 이후 운동 지속의 기존 원리와 실행/슬롯 구분 일치."
     },
     "attributes/wiki/gochak": {
       "title": "고착",
@@ -844,10 +844,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b294768c72a8c13ea1347a1df5537e763a4b87f13e6ac5f9540c96d981edf50d",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "고착 기존 '단순 교환=복수 전가'와 신규 '교환대가격=쌍방 실패 연동·관계 해지'를 독립적으로 명료화. 인칭·격 11종 잠정 연구 및 14개 사영도 미배정 유지; MVP 제외."
+      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "11개 관계 격 모티프 연구 및 14개 사영도 역할 미확정 유지. MVP용 문법 축과 집합 후보가 고착 권능 또는 14종 매핑을 확정하지 않음."
     },
     "attributes/wiki/banchu": {
       "title": "반추",
@@ -883,10 +883,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b294768c72a8c13ea1347a1df5537e763a4b87f13e6ac5f9540c96d981edf50d",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "기존 마법 작용 이력 재발현 정의 유지. 표상·감각·정신 확장은 미채택이며 13종 사영도/재귀 방지/비용 설계는 MVP 뒤로 보류. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "작용 이력 재발현의 기존 범위 유지. 물리·행동 시간 분리는 시간 역행 권능을 부여하지 않으며 표상 확장과 13종 배정은 보류."
     },
     "attributes/wiki/rules": {
       "title": "개시 규칙",
@@ -922,10 +922,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b294768c72a8c13ea1347a1df5537e763a4b87f13e6ac5f9540c96d981edf50d",
-      "updatedAt": "2026-11-22T14:34:15.733Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "5속성 자유 선택·연속 개시 보상 원칙 변경 없음. MVP는 확정된 세 속성만 선택적으로 시험하며 전체 개시/비용 정식 설계 완료를 주장하지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
+      "updatedAt": "2026-12-06T13:54:18.191Z",
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "속성 자체 선택에 별도 비용 없음과 개시 전체 1행동을 구별. 인접 속성 궁극기 보상 유지. 5속성 정식 사전 게이트와 MVP 예외 문구 확인."
     },
     "story/wiki/aion": {
       "title": "아난타",
@@ -1141,10 +1141,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "314cde27e0bf84a5ff32ec4debfdeb15affb30100eee5d22b1d0c1c68155011e",
+      "fingerprint": "eb147128db525f5f554e69589542f4e83cdb8281375d13f4ad4474f6e83d4a1b",
       "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "연대표·사건도 내 해리 관련 서사 언급 3건을 확인. 이번 MVP 범위 조정은 사건 목록·세계시간·개인시간·flow 구성과 무관하므로 모두 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "천뢰/천뢰율려문 해리 계승 언급 및 연대표 flow 노드·선의 소유 원본 확인. 전투 서열은 세계·개인 연대기와 별개이므로 사건 순서·시간선 수정 없음."
     },
     "story/wiki/chronos": {
       "title": "크로노스",
@@ -1210,10 +1210,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "11e62b948614f12c2d6e8c3a03e457659e6e7a63e00bee7d7e270abf2615f4b9",
+      "fingerprint": "03e73963682c95c692393398e4632c6f88aae744d1bf62131529b731a95f484b",
       "updatedAt": "2026-10-28T13:24:37.362Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "마력회로 소실은 5속성 명칭을 설명하는 서사 항목으로 확인. MVP에서 두 속성의 구현을 보류해도 세계관의 5속성 존재 및 사건 기록은 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "회로 소실의 반추→고착→초조→소외→해리 병리적 역순은 체력·정신력 전투불능률과 다른 서사 모델. 기존 5단계 유지."
     },
     "story/wiki/circuits": {
       "title": "마력회로",
@@ -1792,10 +1792,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "08aa0e754f0688a8090ad63908fcd87f48fd376d2c53ad7e0bb12e42bed19f82",
+      "fingerprint": "922ec16761a15b325abafee9c20094d4dfacc40b642debca1c9dc2a01164e7c6",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "1부 초반 사건에 해리 언급 확인. MVP 범위는 사건의 인과·시점과 무관하므로 위키 내용·연대표 변경 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "서클·계통·각인 소개와 실패한 술식의 초반 에피소드 후보를 확인. 전개 생략/작성 비용은 전투 검증 규칙이므로 사건 구성·토마와 테라 인과 유지."
     },
     "story/wiki/event-fourth-answer": {
       "title": "에테아의 개입 · 삼파전의 제4축",
@@ -1971,10 +1971,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "544c61246f2bd1f71956402dc9a6f7e89a4558ff5ded1374122dc8d74cd341cc",
+      "fingerprint": "b77790f9df65b08aedde91530f05edfdc3fb17607707d4af5400295645e04643",
       "updatedAt": "2026-10-28T13:24:38.304Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "3부 해리 신위 분리 설정을 확인. MVP의 해리 포함 결정이 사건 발생 순서와 서사의 확정 사실을 바꾸지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "카르의 마지막 상실 설계와 전력 저항은 해리 서사이며 전투의 공황/생존 확률을 그 사건의 필연성으로 적용하지 않음."
     },
     "story/wiki/event-meeting": {
       "title": "대화의 자리 · 삼파전",
@@ -2490,10 +2490,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b0091b6978055229ae314ff906b88aefa8e12f6aa58250733114e87d139a02dd",
+      "fingerprint": "4f7ead4641e0403d1ee86630aac28347296d676005c8ee44a93c837f2bad9a46",
       "updatedAt": "2026-10-29T14:51:29.292Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "이음새 인물·사건의 해리 관련 표현 확인. MVP 구현 속성 범위가 공동체 결성·구성·연대기에는 영향을 주지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "현단·보리와의 해리 무공 관련 우호 관계·공동체 참여 상태 유지. 서클 운용 슬롯이나 입력 시간과 무관."
     },
     "story/wiki/kanha": {
       "title": "칸하",
@@ -2594,10 +2594,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "85cf54d0cd84ada70ce835367bea4caec8d43d0bfc744b461181aba8ed2e13a7",
+      "fingerprint": "3931b654e0350791533ca0a8d2ec5d6501cad66d3dfdf97fc8622025b8dfd193",
       "updatedAt": "2026-10-28T13:24:38.968Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "두 카르와 설계된 해리 문서의 해리 설정을 확인. MVP 우선순위 변경은 3부 해리와 인물 정체성·시간 구조를 변경하지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "카르의 선제적 해리와 두 자아의 역할 분리는 세계관 설정. 음수 정신력 공황 판정을 이 자아 분리와 동일시하지 않음."
     },
     "story/wiki/kar": {
       "title": "카르",
@@ -2645,10 +2645,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "97f1ba1373d2da59e86376278a18c7b23c0ad35ca297d704a9ec7d81076f2718",
+      "fingerprint": "5f405e8c3166c706c829f221a369c9d41e7107525f8f77829450b03b66102193",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "카르 인물 문서에 해리 언급 확인. 게임 MVP 속성 제한을 인물 능력/서사의 확정 제한으로 오해하지 않도록 현행 텍스트 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "카르의 마력+정신력 고출력/한계 초과 전투 서술과 정신력의 범용 한계 초과 역할이 일치. 새 확률 수치는 캐릭터 서사에 강제하지 않음."
     },
     "story/wiki/loss-jinx": {
       "title": "상실의 징크스",
@@ -2684,10 +2684,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "23a8ae81dc21695344f80f162c9ef9cca40253c1292b44fc15d908a480297acb",
+      "fingerprint": "cc3e646e0f511d7385c41fa1f03891d48b1cb7bb8503f5a60a52a3edd9120092",
       "updatedAt": "2026-10-28T13:24:39.038Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "상실의 징크스 문서에서 해리 개념 참조 확인. MVP 설계/보류는 세계관 상실의 법칙이나 사건 연쇄에 영향 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "최후 해리 및 상실의 징크스는 서사 인과이며 전투의 고정 임계 난수와 별개. 기존 구상과 상태 유지."
     },
     "story/wiki/modern": {
       "title": "현대의 마법사",
@@ -2938,10 +2938,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b302439e13cb0fd97df8e2f0894ad2f19bd01923ee36d3b8e8eab0eac7c0ed94",
+      "fingerprint": "87fbba38119fda3333d417fbadf480ea78cadf0ebe61bb7fbe7c47e30b47c206",
       "updatedAt": "2026-10-31T14:39:00.275Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "프레미아 위키의 소외 언급 확인. 소외가 MVP에 포함되지만 서사상의 작용 범위/사건은 그대로 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "프레미아의 회로 연결·공동체 구상과 소외된 사람의 의미는 전투용 소외 연산의 작성 비용과 독립. 사건 및 능력 변경 없음."
     },
     "story/wiki/rakir": {
       "title": "유마",
@@ -3200,10 +3200,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "abcc7d9c452475e9c278d787fa164b7160a554503f61846b18b94e7319e527ac",
+      "fingerprint": "fb2e4e6cf47dffa1cf3cc77dbf9673b9a4cd592c3858cac5062b047fdefc37c7",
       "updatedAt": "2026-10-28T13:24:39.582Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "3부 문서의 해리 참조 확인. MVP 구현 범위 조정으로 세계관 결말/사건 배열을 수정하지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "카르 자아 분리와 마지막 결투 구상 확인. 동시 사망·경합 판정의 보류는 3부 사건 순서나 결말의 확정을 바꾸지 않음."
     },
     "story/wiki/third-protagonist": {
       "title": "3부 주인공",
@@ -3444,10 +3444,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c1bb29badf4a749b22db0a584e78d736d9485e0a0614c7fb9a9e4f1973b9d234",
+      "fingerprint": "db9bb5b533ce0f95182c62a79d5cfd432d13004e86e86774bf0de08b6f92f00c",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "골목의 하산객들 에피소드의 해리 참조 확인. 3속성 MVP 전환과 무관하므로 사건 문서 및 연대표 유지. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "보리·현단의 독립적 골목 사건과 해리 단전 계승 확인. 서클의 MVP 비용은 무공 서사나 사건의 확정/후보 상태를 변경하지 않음."
     },
     "story/wiki/hyundan": {
       "title": "현단",
@@ -3481,10 +3481,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "cb4f508173703f4b3ed9dfffee3d44c92f9a6e204b605820b9f68fa09b67ca44",
+      "fingerprint": "f2f6cd8ef381d8572bb6b0807e89661c388b70e4ae793d989861bd8c63ababaa",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "현단의 해리/내공 활용 서술 확인. MVP의 시험 속성 3종 선택이 문파의 연혁·계승·능력 설정을 바꾸지 않음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "육률의 고출력 및 온전한 정사면체를 단전에 동화하는 설정 확인. 서클 각인당 1행동을 별도 운공 방식에 부과하지 않음."
     },
     "story/wiki/martial-lineage": {
       "title": "천뢰율려문",
@@ -3518,10 +3518,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "871e4776f99bd090b5d64a4a892c9ada7f2a303c84948c134bba24fd40ddd3a9",
+      "fingerprint": "8da360a2c732fba0fd17270f2d0a21568b5f3cc0f8780662c750073fb61300cc",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "천뢰율려문 문서의 해리·개시 언급 확인. 문파·운공 규칙은 MVP 전개/각인 임시 가정과 별도이므로 변경 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "현대 서클의 개시·전개·완결 및 복합 응용과 천뢰 내공의 독자 운용 구별 확인. 전개 생략 가능은 3단계 구조 자체를 폐기하지 않으며 무공의 상대적 성능 수치는 미정 유지."
     },
     "story/wiki/pharos": {
       "title": "파로스",
@@ -3555,10 +3555,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b6ea9ca4a37781bd0ba0a1f79296e47779f38fd99978fa79e3344f6a79c20c1c",
+      "fingerprint": "104b4937125f1e50b45e25ff4da1f98b91e187fa61dbf679fd3b5bcd1ce2986b",
       "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-11-22T14:34:15.733Z",
-      "reviewNote": "파로스 문서의 소외 관련 언급 확인. 소외 MVP 포함과 마법사 조직 서사 사이에 설정 변경 없음. 이번 추가 변경은 고착의 일반 교환/조건부 교환 구별 문구만 명료화하므로 앞선 페이지별 검토 결론을 유지한다."
+      "reviewedAt": "2026-12-06T13:54:18.191Z",
+      "reviewNote": "프레미아·이음새 및 소외된 사람 관련 서술 확인. 전투 시간·각인 공급의 검토가 파로스 연혁·조직 관계를 변경하지 않음."
     },
     "story/wiki/zoradein": {
       "title": "조라데인",
