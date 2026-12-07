@@ -628,6 +628,22 @@
       "category": "사건",
       "summary": "세계시간 · 1부 이전",
       "aliases": []
+    },
+    {
+      "id": "eloi-metrology",
+      "title": "엘로이 단위계",
+      "category": "개념·규칙",
+      "summary": "순수 서클과 평원의 중력, 기준 물질에서 유도한 다섯 기본 차원 및 거시물리학의 도량형.",
+      "aliases": [
+        "엘로이 도량형",
+        "엘로이 수학",
+        "단위 서클",
+        "mpT",
+        "mpL",
+        "mpM",
+        "mpE",
+        "mpMana"
+      ]
     }
   ],
   "legacy": {
