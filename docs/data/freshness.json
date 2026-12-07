@@ -5,7 +5,7 @@
     "docs/attributes-view.js": "d965826baefb4c21986ff36456adac02362903616c723c22800c61837869fa88",
     "docs/dashboard-routing.js": "41abea42bb51b5e25599effa6106b0f297c094b1ec0ab765f57f60bf3a5de817",
     "docs/data/classes.json": "ce7c33d41cd1ec674d22362d26bab1ca4b280649b8fbef871ed5281a8ef6b659",
-    "docs/data/project.json": "c565bfa9ef8da7f84e4de3dc2d697dd7ddd4dc0eba30c982ac8cd80fe77c5b05",
+    "docs/data/project.json": "9db7ee0511440ef0f658205ec0ade09b86c0f85ddb07d7d1aacc58fa36a1e26c",
     "docs/data/projection-views.json": "bcfd3decedd23e625a87af65b95b09a4bc3a47cc140a5d111d3cf51c3db89778",
     "docs/data/projections.json": "50fef9c7e8333102d84f70b191c595de74d1342927c785f1f2d4ca39761ad4f8",
     "docs/data/relationships.json": "5220e31d69d5a19e445f19f290c9f7a8be02a228a51bf108795d01c269e0eab0",
@@ -15,7 +15,7 @@
     "docs/data/wiki/beast-war.json": "6a221196e44bbf161ad0e7770f913c3a92ebc15ccdc4bcfb04c97a92faccdb62",
     "docs/data/wiki/bori.json": "d2462f574a71433415ac1db28efcb00eea8e0432b0b6e1cb154d51365bff7299",
     "docs/data/wiki/causal-loop.json": "3b48fcdef2bef6c5f3a6bab27a010460f2941e84da025fce5777335c6bbfbb53",
-    "docs/data/wiki/chronology.json": "c7d652a24eb7fcd892128ec5f57cda7fd0f2f192c3487b93c4d4d9aebeaa3467",
+    "docs/data/wiki/chronology.json": "f457c48cb6d99e3e97c0bf8f2dc85b3d18814bb33221ddacc900c0b624c7c435",
     "docs/data/wiki/chronos.json": "6eaab4259764a4c5ceeace6bcecc2240da7426da4d5224a7f1033f6dddd4e6da",
     "docs/data/wiki/circuit-loss.json": "35fc102731ead4d29870a06a0821198c0c99d4a4fb84f11dfa28f7df2bcd8482",
     "docs/data/wiki/circuits.json": "fe07f701d19cf31b25fda83fe89d0ac00413ca81f9bb2f944963d8ebba0fc417",
@@ -55,8 +55,8 @@
     "docs/data/wiki/event-yuma.json": "ea6589b2422598182521a7ec8d2ac0f46e22c8f4f03008c5c4d8823e3485d5bb",
     "docs/data/wiki/fake-boss.json": "3045cf86402af9dc225344f4cf5a7c888afc28a501b51393aba11f3e4eeb25b2",
     "docs/data/wiki/hyundan.json": "92529b6d79d64a800c37292617a5ecaf27967dfa406018302f964465b76229f3",
-    "docs/data/wiki/ieumsae.json": "e6c132fc87743ef777e5b9334e1cbfd48a3f4f8a807451e1b339ec14464b83d7",
-    "docs/data/wiki/index.json": "3449e944c021d265f7463e4b872d10adf2029d05f123711c7c4cb1d763eca67a",
+    "docs/data/wiki/ieumsae.json": "780453bd95756de9ddead5855ba7743b416c4bd717b75aace7c7828659a6fc2d",
+    "docs/data/wiki/index.json": "f20a589f87e82922a80309dbdb472e33312304c48148c55f14dd0fafc42833cd",
     "docs/data/wiki/kanha.json": "69c7c5fadb7f515304c939e4fcac52ee1a406a5f393e1e39896c03d8e7cf83f4",
     "docs/data/wiki/kar-domain.json": "88d1570cf911dcbb7ba5c71b78f74f7f3c4139503bf1c481a45b9ac5b2aa6fbc",
     "docs/data/wiki/kar-duality.json": "bad4cc0f2ec816b01610ce9fe15a10f876eb6dfaa80235ad644b73df8279c192",
@@ -71,7 +71,7 @@
     "docs/data/wiki/phantasma.json": "98af7fc93b7152a2e4df10b5174330fbd65e1dd6d95af175e36ed6df35a9649b",
     "docs/data/wiki/pharos.json": "77f230a8dfe40da0492ae5fbd2f176f8c8e24cf4994424d198a4d4302b5a392b",
     "docs/data/wiki/premia.json": "8bfcffac05b7a7b9c4ed97fdc33338590d47d4d11ccd65d1ea58201359d6849f",
-    "docs/data/wiki/rakir.json": "558cfd292ea5a0c6ca63fe0b8a8f311bab12fe194834330382317681ed26dd54",
+    "docs/data/wiki/rakir.json": "f03a325e6f2fce61546aec3cd412ec07c1838c257f0f86a699f2440973559cd1",
     "docs/data/wiki/research-lab.json": "b04dde5be49a7485923ed9421868241c4dfb70213e059c06a1826a982bb610bf",
     "docs/data/wiki/restoration.json": "052c628298bc75dfff750d39798008850c95130c787594423d7a4b8e6842ff22",
     "docs/data/wiki/single-timeline.json": "3985c3385567e92e1d824e40764eeba7f157e0199e298d40386e410221d2ef2f",
@@ -151,10 +151,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "94eb5dd8cc08f2ed31049b30094b252fd73d45799bb669bcec99ccc1d02db0ce",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "MVP 항목·우선순위·최근 결정 확인: 작성 비용과 수정 규칙은 채택, 직렬 조작·시간 제어·생존은 검증안. 3속성 범위 및 고착·반추 유보 유지."
+      "fingerprint": "bff324b8cc611af175ff7d5d7f84264dafc4beae7c6e615ac1d6f6be498d7557",
+      "updatedAt": "2026-12-07T03:42:29.331Z",
+      "reviewedAt": "2026-12-07T03:42:29.405Z",
+      "reviewNote": "개요의 1부 줄기는 카르의 합류부터 다루므로, 그 이전 유마의 계승과 창단 동기는 위키에 둔다."
     },
     "story": {
       "title": "story",
@@ -279,10 +279,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "f06cca9b0df982ffec9bde1003ca0186a9ef36597366377b840318e55e09ec93",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "세계관 원본/위키 목차는 수정하지 않음. 전투용 서열·시간 제어와 각인 작성 비용을 서사상의 시간·마법 능력 제한으로 승격하지 않음. 기존 위키 제목·요약·별칭 유지."
+      "fingerprint": "807ca3ff6457bdb80c470e128936e203aaf60d989b7eeb7cb7ad85a2aabcb01f",
+      "updatedAt": "2026-12-07T03:42:29.564Z",
+      "reviewedAt": "2026-12-07T03:42:29.652Z",
+      "reviewNote": "유마의 새 요약과 기존 표제어 ID를 대조하고, 창단 배경이 이음새와 세계 연대기에서 확인되는 것을 검토."
     },
     "systems": {
       "title": "systems",
@@ -338,10 +338,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "2505eafbff1186d5d72511795a45a4009e3e67182a325edcab693ae08b218f97",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "서클·개시·전개·완결·시전 형식·행동경제·각인 공급·문법·효과 그래프의 정의와 상태를 대조. 기존 단계 관계 및 시스템 ID 유지, 실행 단계는 작성 단계의 추가 각인이 아님."
+      "fingerprint": "c78a4eb17308ffe1a201d0e2fb8574c8b5bdf2a61913f3d537007ce415aa9660",
+      "updatedAt": "2026-12-07T03:42:29.806Z",
+      "reviewedAt": "2026-12-07T03:42:29.897Z",
+      "reviewNote": "project.json 변경은 서사 질문 두 항목에 한정. 전투 시스템 데이터에 영향 없음."
     },
     "character": {
       "title": "character",
@@ -395,10 +395,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "11636ed11063646c2a3edd0144b10f8fa2467aa7ba1ada26c80919eb22f4b9a4",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "stats.json 단일 원본 유지. 체력·정신력 한계 초과의 함수와 후보 상태, 서클의 슬롯과 작업량 구별, 각인력의 복잡도 의미 확인. 7스탯·직업 데이터 유지."
+      "fingerprint": "435d6db0e14d9520c4e0ed3f07e3944669a8e8aa47ccebdd5935a2702342665c",
+      "updatedAt": "2026-12-07T03:42:30.016Z",
+      "reviewedAt": "2026-12-07T03:42:30.092Z",
+      "reviewNote": "project.json 변경은 서사 질문 두 항목에 한정. 유마의 스탯과 직업은 기존 미정 상태 유지."
     },
     "attributes": {
       "title": "attributes",
@@ -452,10 +452,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "ddf324a7003edf1a6d7e494137e877b105549e64e292429ba15bce5f75a8e15d",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "세 속성의 16개 확정 사영 연산 및 두 속성의 27개 가설 유지. 범용/특화 각인 행렬은 검토안이며 기존 속성 선택 자유 원칙 유지."
+      "fingerprint": "1f261f972354f6831a5bb7f7ab1cfb96ae5d2335a3bfe1152fdafe65f6dc8b9b",
+      "updatedAt": "2026-12-07T03:42:30.219Z",
+      "reviewedAt": "2026-12-07T03:42:30.310Z",
+      "reviewNote": "project.json 변경은 서사 질문 두 항목에 한정. 계통·각인 규칙에는 변경 없음."
     },
     "projections": {
       "title": "projections",
@@ -509,10 +509,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "ddf324a7003edf1a6d7e494137e877b105549e64e292429ba15bce5f75a8e15d",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "projections.json의 기하 ID·전역 연번·43개 분류 및 확정 16개 연산 변경 없음. project의 옛 2속성 선별 문구를 3속성 범위로 정정."
+      "fingerprint": "1f261f972354f6831a5bb7f7ab1cfb96ae5d2335a3bfe1152fdafe65f6dc8b9b",
+      "updatedAt": "2026-12-07T03:42:30.432Z",
+      "reviewedAt": "2026-12-07T03:42:30.521Z",
+      "reviewNote": "회로의 가문 계승만 채택. 유마의 계통과 사영 연산을 새로 배정하지 않음."
     },
     "questions": {
       "title": "questions",
@@ -635,10 +635,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b1a249df7eb6554f97300f97b93d65d12467ea5b99060bc605507449fa7188fc",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "작성 비용·전개 생략·LIFO 채택을 반영하여 질문을 구체화. 시간 수치, 임계치 초기화·0/0, 스킵, 실행 순서, 슬롯 해제, 공급과 각인 목록은 미정 유지."
+      "fingerprint": "315a4e1571d9e72169fb53104b37f0276dc4ef5c7f0cc3c206348ab0613633ec",
+      "updatedAt": "2026-12-07T03:42:30.653Z",
+      "reviewedAt": "2026-12-07T03:42:30.770Z",
+      "reviewNote": "회로의 출처와 창단 협력 동기를 반영. 양도자·시기·방식과 창단 계기 사건은 질문으로 유지."
     },
     "archive": {
       "title": "archive",
@@ -688,10 +688,10 @@
         "docs/system-resolver.mjs",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "94eb5dd8cc08f2ed31049b30094b252fd73d45799bb669bcec99ccc1d02db0ce",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "기존 결정·폐기 항목을 보존하고 12월 논의 4건을 상태가 드러나는 이력으로 추가. 대안 모델은 폐기 아닌 보류."
+      "fingerprint": "bff324b8cc611af175ff7d5d7f84264dafc4beae7c6e615ac1d6f6be498d7557",
+      "updatedAt": "2026-12-07T03:42:30.927Z",
+      "reviewedAt": "2026-12-07T03:42:31.032Z",
+      "reviewNote": "기존 결정 로그와 이번 인물 위키 채택 내용 사이에 충돌 없음."
     },
     "attributes/wiki/haeri": {
       "title": "해리",
@@ -727,10 +727,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "정립·분화·수용·절연의 고유 권능 유지. 전개 각인이 절연 등의 권능을 대체하지 않도록 하는 문법 후보와 기존 사분면 일치."
+      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
+      "updatedAt": "2026-12-07T03:42:31.176Z",
+      "reviewedAt": "2026-12-07T03:42:31.245Z",
+      "reviewNote": "해리의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
     },
     "attributes/wiki/soeoe": {
       "title": "소외",
@@ -766,10 +766,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "도달은 점유 위치 재배정이며 운동 속도 지정과 다름. 6개 공간 연산 및 근계 대응 유지, 동시 위치 경합은 미정."
+      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
+      "updatedAt": "2026-12-07T03:42:31.364Z",
+      "reviewedAt": "2026-12-07T03:42:31.433Z",
+      "reviewNote": "소외의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
     },
     "attributes/wiki/chojo": {
       "title": "초조",
@@ -805,10 +805,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "추진·제동을 독립 운동 연산으로 유지. 목표 속도/각속도, 목표 달성 후 종료, 이후 운동 지속의 기존 원리와 실행/슬롯 구분 일치."
+      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
+      "updatedAt": "2026-12-07T03:42:31.545Z",
+      "reviewedAt": "2026-12-07T03:42:31.607Z",
+      "reviewNote": "초조의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
     },
     "attributes/wiki/gochak": {
       "title": "고착",
@@ -844,10 +844,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "11개 관계 격 모티프 연구 및 14개 사영도 역할 미확정 유지. MVP용 문법 축과 집합 후보가 고착 권능 또는 14종 매핑을 확정하지 않음."
+      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
+      "updatedAt": "2026-12-07T03:42:31.736Z",
+      "reviewedAt": "2026-12-07T03:42:31.803Z",
+      "reviewNote": "고착의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
     },
     "attributes/wiki/banchu": {
       "title": "반추",
@@ -883,10 +883,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "작용 이력 재발현의 기존 범위 유지. 물리·행동 시간 분리는 시간 역행 권능을 부여하지 않으며 표상 확장과 13종 배정은 보류."
+      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
+      "updatedAt": "2026-12-07T03:42:31.920Z",
+      "reviewedAt": "2026-12-07T03:42:31.978Z",
+      "reviewNote": "반추의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
     },
     "attributes/wiki/rules": {
       "title": "개시 규칙",
@@ -922,10 +922,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "c58cba77936bc706ccd0c8bd46c8c06fe99a3d32548f8bfe3f003820103e9f84",
-      "updatedAt": "2026-12-06T13:54:18.191Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "속성 자체 선택에 별도 비용 없음과 개시 전체 1행동을 구별. 인접 속성 궁극기 보상 유지. 5속성 정식 사전 게이트와 MVP 예외 문구 확인."
+      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
+      "updatedAt": "2026-12-07T03:42:32.112Z",
+      "reviewedAt": "2026-12-07T03:42:32.181Z",
+      "reviewNote": "개시 규칙의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
     },
     "story/wiki/aion": {
       "title": "아난타",
@@ -1141,10 +1141,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "eb147128db525f5f554e69589542f4e83cdb8281375d13f4ad4474f6e83d4a1b",
-      "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "천뢰/천뢰율려문 해리 계승 언급 및 연대표 flow 노드·선의 소유 원본 확인. 전투 서열은 세계·개인 연대기와 별개이므로 사건 순서·시간선 수정 없음."
+      "fingerprint": "d80cc95b43d1f6c814c8c73e44a7b4b9d00134745c68d9b83ae4cbc12d317b6f",
+      "updatedAt": "2026-12-07T03:42:32.414Z",
+      "reviewedAt": "2026-12-07T03:42:32.469Z",
+      "reviewNote": "세계 연대기에 계승·독립·창단 순서를 추가. 본편 회차 순서, 카르·우르·엘린 개인 시간과 흐름도는 기존 자료와 대조."
     },
     "story/wiki/chronos": {
       "title": "크로노스",
@@ -1210,10 +1210,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "03e73963682c95c692393398e4632c6f88aae744d1bf62131529b731a95f484b",
+      "fingerprint": "da84761aa5ee75ae946ff6174c85a434b8403f6df022429cf1a0fe2f755cba4f",
       "updatedAt": "2026-10-28T13:24:37.362Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "회로 소실의 반추→고착→초조→소외→해리 병리적 역순은 체력·정신력 전투불능률과 다른 서사 모델. 기존 5단계 유지."
+      "reviewedAt": "2026-12-07T03:42:32.604Z",
+      "reviewNote": "테라의 병리적 소실과 유마의 가문 계승은 별개이며 계승 기전은 미정."
     },
     "story/wiki/circuits": {
       "title": "마력회로",
@@ -1328,10 +1328,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "8ecc9385792b1af257697d79e45caf640030c7d22de70bba92391c37af7f1c37",
+      "fingerprint": "b08b18bc48943b0701dbb7eca6cd6b76433c092f5e3c1cb932be85aac2c19b0d",
       "updatedAt": "2026-10-28T13:24:37.511Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "서사 운영 원칙: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:32.741Z",
+      "reviewNote": "프레미아의 발의와 유마가 먼저 현장에서 살아온 독립 동기가 작법 원칙과 일치."
     },
     "story/wiki/creative-references": {
       "title": "창작 참고와 보류안",
@@ -1570,10 +1570,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "a370a9886b9b6cb9cc74671b479804de55660c0fc13edd48b3ddc268aa8181a3",
+      "fingerprint": "8b0d2a0dc24eb536318db6aeea35172d94d1153f5e3c26a7fe3af9a5835c5c81",
       "updatedAt": "2026-10-28T13:24:37.869Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "유마의 희생·니벨의 이탈 이후 · 남은 일상: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:32.861Z",
+      "reviewNote": "유마가 남긴 이음새 내부 실무는 창단 전 가문 계승으로 특정되지 않음."
     },
     "story/wiki/event-chronos-battle": {
       "title": "시간의 신수 · 데미우르고스 토벌과 흡수",
@@ -1604,10 +1604,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "73a27260c7aab2e664f268321e27e6fdd84776f209359ba30868f5b9d39a61c1",
+      "fingerprint": "dfec557ee826895676163c9f781e2ef36caf6366c46ff28dd73474a3d1354db3",
       "updatedAt": "2026-10-28T13:24:37.908Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 시간의 신수 · 데미우르고스 토벌과 흡수 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:33.072Z",
+      "reviewNote": "2부 시간 신위 토벌 위치와 인물 유지. 1부 이전 창단 배경과 독립."
     },
     "story/wiki/event-collapse": {
       "title": "배양판 · 200만 년의 이상낙원과 수확",
@@ -1640,10 +1640,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "96e69f2ab57db55fc866d7960dee64de79a8b4f2b63859da9a700e0f3befbfed",
+      "fingerprint": "4867ca263f84c1540bcc2ef18c0a3afe9070c576231f244efba10d03199776bd",
       "updatedAt": "2026-10-28T13:24:37.953Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 배양판 · 200만 년의 이상낙원과 수확 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:33.184Z",
+      "reviewNote": "2부 엘로이 문명의 수확·회로 합일 경로와 현대 유마의 계승 기전은 별개."
     },
     "story/wiki/event-demiurge-inheritance": {
       "title": "우르 → 데미우르고스 · 자기 자신을 만든 폐쇄 인과",
@@ -1673,10 +1673,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "103af812574645b11c30559f4ae7cb810f5c96b5e4d80c3df853c7331f7a9f12",
+      "fingerprint": "bb94bfbc00b8a10e91b6014e03686ea707f82e3fdb436bd12d9afe750a1f201b",
       "updatedAt": "2026-10-28T13:24:37.992Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 우르 → 데미우르고스 · 자기 자신을 만든 폐쇄 인과 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:33.312Z",
+      "reviewNote": "우르의 시간 신위 계승과 유마의 가문 회로 계승을 구분."
     },
     "story/wiki/event-departure": {
       "title": "히로인 · 대신 과거로",
@@ -1706,10 +1706,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "fd77f2016c1f5446110a7a2d9b3c53c2d0c7b5b89f8d4d46543ab1a4971fc784",
+      "fingerprint": "fe2e1d350f1a79fec4e45e48053cdbcafe13545709781cbfc98314bfd93a20e0",
       "updatedAt": "2026-10-28T13:24:38.031Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 히로인 · 대신 과거로 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:33.419Z",
+      "reviewNote": "엘린의 과거 이동과 어린 카르 구간의 위치 유지."
     },
     "story/wiki/event-fake-boss": {
       "title": "연구소편 · 완성작 보스",
@@ -1792,10 +1792,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "922ec16761a15b325abafee9c20094d4dfacc40b642debca1c9dc2a01164e7c6",
+      "fingerprint": "c7574fac734f1950eb480dddc3d16d8c4a62c3d6e0b16a52f737da6bea168ad8",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "서클·계통·각인 소개와 실패한 술식의 초반 에피소드 후보를 확인. 전개 생략/작성 비용은 전투 검증 규칙이므로 사건 구성·토마와 테라 인과 유지."
+      "reviewedAt": "2026-12-07T03:42:33.528Z",
+      "reviewNote": "카르 합류 이후의 독립 사건들은 창단 배경 추가와 양립. 첫 창단 사건 미정 유지."
     },
     "story/wiki/event-fourth-answer": {
       "title": "에테아의 개입 · 삼파전의 제4축",
@@ -1828,10 +1828,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "4c13ac732f1639fb638844c99ffbf08a4e45ccab7312c27bbf0a73c14953d093",
+      "fingerprint": "59faa3ca6593173da01c4ccb85f0011605a58f1cb14ffe8d785b5850c0811cb8",
       "updatedAt": "2026-10-28T13:24:38.151Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "에테아의 개입 · 삼파전의 제4축: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:33.636Z",
+      "reviewNote": "1부 종장 에테아의 개입과 회로 없는 사용자라는 전제 유지."
     },
     "story/wiki/event-gathering": {
       "title": "다른 마법사를 경계한 카르 · 자발적인 합류",
@@ -1864,10 +1864,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "3366f2ca64528558ce008267eadc96ddc21ea34ded2427c15725bcd2018f0382",
+      "fingerprint": "f433eea0a72f193ce56edbcfe703ad6d575b8de1ae8b63bcb8ce66a8208e6efe",
       "updatedAt": "2026-10-28T13:24:38.191Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "다른 마법사를 경계한 카르 · 자발적인 합류: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:33.745Z",
+      "reviewNote": "프레미아·유마·니벨이 먼저 친분을 형성하고 카르가 뒤에 자발적으로 합류하는 순서 유지."
     },
     "story/wiki/event-hand": {
       "title": "1부 마지막 · 블랙홀과 손",
@@ -1898,10 +1898,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "2f1b4b0dde0c237f03cf4e73c14d3d749423f3c05ce4a29e34f77659eb9f56ef",
+      "fingerprint": "80925bcd70cdf9526bd480b2e7ddfb189914a8befa8c0320ca30bf1635505d87",
       "updatedAt": "2026-10-28T13:24:38.227Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "1부 마지막 · 블랙홀과 손: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:33.854Z",
+      "reviewNote": "카르의 미래 전이는 유마의 창단 전 사건과 독립."
     },
     "story/wiki/event-human-demiurge": {
       "title": "3부 · 인간 우르의 동행",
@@ -1932,10 +1932,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "19e43194adbbce932394514d0375aabf9338a860331c473a6a43c5b76fcda945",
+      "fingerprint": "7e6b581cdc4a284661f9637c5fd06415b0e97ed3f427a8d4e9f4e93d8e445cfd",
       "updatedAt": "2026-10-28T13:24:38.267Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 3부 · 인간 우르의 동행 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:33.964Z",
+      "reviewNote": "3부 인간 우르 동행 시점과 개인 시간 연결 유지."
     },
     "story/wiki/event-kai-dissociation": {
       "title": "3부 · 설계된 마지막 해리와 신위 분리",
@@ -1971,10 +1971,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b77790f9df65b08aedde91530f05edfdc3fb17607707d4af5400295645e04643",
+      "fingerprint": "3513987f21d5b57a86cd27513b3c683781e56cfe4655d61a7449e872bb306bc8",
       "updatedAt": "2026-10-28T13:24:38.304Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "카르의 마지막 상실 설계와 전력 저항은 해리 서사이며 전투의 공황/생존 확률을 그 사건의 필연성으로 적용하지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.075Z",
+      "reviewNote": "3부 회로 확산 기원은 유력 구상으로 유지하며 유마 회로의 전승 세대와 연결하지 않음."
     },
     "story/wiki/event-meeting": {
       "title": "대화의 자리 · 삼파전",
@@ -2005,10 +2005,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "ba3e6eb8f64b71ea93af2bc3e80f22a4aac15198f8152d288dd872a69a4f8a6e",
+      "fingerprint": "0feb1fbc77facc39c699153daca36304faa57c4d0fd95ab34af28c5c5197e87f",
       "updatedAt": "2026-10-28T13:24:38.336Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "대화의 자리 · 삼파전: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:34.189Z",
+      "reviewNote": "삼파전에서 유마의 상실이 주는 영향과 기존 인물 선택 유지."
     },
     "story/wiki/event-memory": {
       "title": "에테아 · 기억 조작 사건",
@@ -2042,10 +2042,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "3eebfa0b6b88f086968a015eafd59d82b1d40a9b72f3fa4df6c978631613ff10",
+      "fingerprint": "90a369377d283c58a8c0abb1f5e14ec6283ca181e38ce3bcc1c921baa6277544",
       "updatedAt": "2026-10-29T14:51:29.292Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "에테아 · 기억 조작 사건: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:34.300Z",
+      "reviewNote": "모르시아의 제3 창단자 이력이 조작이라는 설정과 실제 프레미아·유마의 창단 배경이 일치."
     },
     "story/wiki/event-omniscience": {
       "title": "시간 신위 · 정체와 운명",
@@ -2077,10 +2077,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e4276f6eabeffb13760a0064a740c922ec22e3cf18d9fc6ba2d4841c9143210e",
+      "fingerprint": "c51453d1d6321d84f3c753fb2aeb0655180fe64ca43b03c3c16b43c6c8412f45",
       "updatedAt": "2026-10-28T13:24:38.418Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 시간 신위 · 정체와 운명 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.396Z",
+      "reviewNote": "카르의 시간 신위 획득과 인식은 2부 사건으로 유지."
     },
     "story/wiki/event-premia": {
       "title": "프레미아 · 계승의 후일담",
@@ -2110,10 +2110,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "810fd1ad74807ed2d8d8f1667175aa32cb9255055b192b1e6f2f885f30c8b48a",
+      "fingerprint": "bc2ac2371badb31eacc6b0d96a4d0e875bcfb340fa3877143686472328b2a07a",
       "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "프레미아와 조라데인의 후일담은 이미 실명으로 작성되어 있음. 회로 양도 기전/대화 시각은 미정 유지, 다른 이름 후보는 서사 인물로 추가하지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.504Z",
+      "reviewNote": "조라데인과 프레미아의 개인적 회로 전승은 유마의 가문 전승과 구별."
     },
     "story/wiki/event-prologue": {
       "title": "프롤로그 · 소꿉친구",
@@ -2142,10 +2142,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "39e57b6d9eacd6320c40cdddc848e8138f13abe3d70f9494aaa91145d3493e43",
+      "fingerprint": "f9d0b357a87ea472f928770a79c2c27b6ccab258ed733675edf8cd282950d2fe",
       "updatedAt": "2026-10-28T13:24:38.492Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 프롤로그 · 소꿉친구 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.621Z",
+      "reviewNote": "엘린에서 카르에게 이어진 회로는 유마의 가문 계승과 별개."
     },
     "story/wiki/event-resistance": {
       "title": "저항 · 대피와 시간 연결",
@@ -2171,10 +2171,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "8e6c8073b71b7c329fc00765a93240f0f9561e89780f3599a21783d80c736bc9",
+      "fingerprint": "8c51436ccc370b10af5449074dc0082640ce2d5c0d46445c5f7665bf68b120cf",
       "updatedAt": "2026-10-28T13:24:38.524Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 저항 · 대피와 시간 연결 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.732Z",
+      "reviewNote": "2부의 대피와 시간 연결 흐름은 창단 전 과거 추가와 독립."
     },
     "story/wiki/event-restoration": {
       "title": "연구소편 · 토마와 테라",
@@ -2209,10 +2209,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "b00dd17024d6878933eb790a1b5621204b919435a7c7558526e6e8e78724d5e1",
+      "fingerprint": "7ce1619fb93896f949bf012065a5801e1b379e91a1bf530231bd862d7b95c2d9",
       "updatedAt": "2026-10-28T13:24:38.559Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 연구소편 · 토마와 테라 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.857Z",
+      "reviewNote": "유마가 복원 기믹을 먼저 파악하는 현재 구상과 기존 실전 경험이 양립."
     },
     "story/wiki/event-reunion": {
       "title": "2부 도착 · 첫 만남",
@@ -2239,10 +2239,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "954f99127a491d56fdab934d2943bc4bf2c1826f6bd37d45fb8edc65e6c0f972",
+      "fingerprint": "5b8e759a2a94a5cf7efbd659e82ddf2e4558f78b8a67bb5717466aa2c288c6c3",
       "updatedAt": "2026-10-28T13:24:38.596Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 2부 도착 · 첫 만남 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:34.964Z",
+      "reviewNote": "2부의 엘린 재회 위치와 양자의 개인 시간 유지."
     },
     "story/wiki/event-sacrifice": {
       "title": "유마의 희생 · 갈라지는 세 친구",
@@ -2271,10 +2271,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "de22cf558c6e569599e67867c2819cdbd54f2bf3b56aa323381ed70f23edb849",
+      "fingerprint": "3a2eddf4a4b8a0cdb9eb74a96445e9f2765816347464c8fe117313a2a0db63a3",
       "updatedAt": "2026-10-28T13:24:38.629Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 유마의 희생 · 갈라지는 세 친구 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.068Z",
+      "reviewNote": "유마의 희생과 그 수단의 미정 상태를 가문 계승 내용과 구분."
     },
     "story/wiki/event-third-act": {
       "title": "3부 · 과거 시대의 카르 토벌",
@@ -2308,10 +2308,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "d71a1399ed39f6345024ffc081623d0919f3b19c5e74dd981e8b61e8ddd8e560",
+      "fingerprint": "44a918dfe628dde723ee0391cf0db740bf891df940e53ec2dedadec37fbf5fe1",
       "updatedAt": "2026-10-28T13:24:38.664Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 3부 · 과거 시대의 카르 토벌 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.193Z",
+      "reviewNote": "3부가 세계시간상 1부 이전이라는 기본 순서 유지."
     },
     "story/wiki/event-third-final-battle": {
       "title": "3부 · 마왕과 인간 카르의 최종전",
@@ -2344,10 +2344,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e217424f86952eb16e702116144f88876238f327a58a73b7c27e551c8e41000f",
+      "fingerprint": "fdf36861c8cc941c337636562abce28ebeb90c19a826871f3de4cb81adb67d37",
       "updatedAt": "2026-10-28T13:24:38.698Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 3부 · 마왕과 인간 카르의 최종전 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.304Z",
+      "reviewNote": "3부 최종전 단계 및 신위 분리 연결 유지."
     },
     "story/wiki/event-third-first-encounter": {
       "title": "3부 · 신역 첫 대면",
@@ -2412,10 +2412,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "92653a6ff995c491d91e45e5bb2dad77ef433a60323765a0e574e55677f60b51",
+      "fingerprint": "f06479ce3e8409372689741504b4731857093e15d01121f27883c76e00ff511e",
       "updatedAt": "2026-10-28T13:24:38.765Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 유마 · 칸하 사건 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(morcia.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.410Z",
+      "reviewNote": "칸하전은 유마의 자비가 이미 형성되었음을 보여주는 독립 사건으로 유지."
     },
     "story/wiki/fake-boss": {
       "title": "완성작 보스",
@@ -2490,10 +2490,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "4f7ead4641e0403d1ee86630aac28347296d676005c8ee44a93c837f2bad9a46",
-      "updatedAt": "2026-10-29T14:51:29.292Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "현단·보리와의 해리 무공 관련 우호 관계·공동체 참여 상태 유지. 서클 운용 슬롯이나 입력 시간과 무관."
+      "fingerprint": "6135c63eaf07e2046177f8ac88e349de390d7ff3b8592e4a364e42889334b383",
+      "updatedAt": "2026-12-07T03:42:35.629Z",
+      "reviewedAt": "2026-12-07T03:42:35.662Z",
+      "reviewNote": "프레미아가 유마에게 협력을 청한 이유를 추가. 최초 핵심 구성과 창단 사건 미정 유지."
     },
     "story/wiki/kanha": {
       "title": "칸하",
@@ -2523,10 +2523,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "f15035284701f8842facee198a0deb183c09410ae8ff6b5c9e91bb521d927a98",
+      "fingerprint": "206d283e8f7f8575cf6c15bf8dd047bc41c3a5e535c98650cf2f1bb5e698b042",
       "updatedAt": "2026-10-28T13:24:38.886Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 칸하 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(morcia.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.766Z",
+      "reviewNote": "유마의 선의를 시험하는 칸하의 동기는 가문과 연결할 필요 없음."
     },
     "story/wiki/kar-domain": {
       "title": "카르의 신역",
@@ -2594,10 +2594,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "3931b654e0350791533ca0a8d2ec5d6501cad66d3dfdf97fc8622025b8dfd193",
+      "fingerprint": "e850ca6ccdf022fd1e62b961b5ffb3a7d29c5f21b53fb69d304055f056b4da96",
       "updatedAt": "2026-10-28T13:24:38.968Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "카르의 선제적 해리와 두 자아의 역할 분리는 세계관 설정. 음수 정신력 공황 판정을 이 자아 분리와 동일시하지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.862Z",
+      "reviewNote": "카르의 의식 분리와 신역 설정은 유마의 회로 전승과 독립."
     },
     "story/wiki/kar": {
       "title": "카르",
@@ -2645,10 +2645,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "5f405e8c3166c706c829f221a369c9d41e7107525f8f77829450b03b66102193",
+      "fingerprint": "51805e73d80a57e3e2696005c771e25100dc53f9eedbb270e8d9af9d8ad01808",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "카르의 마력+정신력 고출력/한계 초과 전투 서술과 정신력의 범용 한계 초과 역할이 일치. 새 확률 수치는 캐릭터 서사에 강제하지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.951Z",
+      "reviewNote": "카르의 엘린 회로와 이음새 합류 관계 유지. 유마가 앞서 창단을 도왔다는 전제와 일치."
     },
     "story/wiki/loss-jinx": {
       "title": "상실의 징크스",
@@ -2684,10 +2684,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "cc3e646e0f511d7385c41fa1f03891d48b1cb7bb8503f5a60a52a3edd9120092",
+      "fingerprint": "a5ba58054b6a378a51becf7f8d1174e316f56eb9ec837fc947dc13a3b2725689",
       "updatedAt": "2026-10-28T13:24:39.038Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "최후 해리 및 상실의 징크스는 서사 인과이며 전투의 고정 임계 난수와 별개. 기존 구상과 상태 유지."
+      "reviewedAt": "2026-12-07T03:42:36.048Z",
+      "reviewNote": "인물의 상실과 병리적 소실의 구분은 그대로이며 유마의 독립 원인으로 징크스를 정하지 않음."
     },
     "story/wiki/modern": {
       "title": "현대의 마법사",
@@ -2722,10 +2722,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "4a160d48fe7f7eed3e7dac6ca85f2e340946abf3f6b2211ed25a7af91bebf2be",
+      "fingerprint": "b8289d3a35f45c5451b7d9b924fd401ab8ab7971e887c0d26792bb3d57a3fcf5",
       "updatedAt": "2026-10-28T13:24:39.084Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "현대의 마법사: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:36.246Z",
+      "reviewNote": "창단 사건 미정은 협력 동기 채택 후에도 맞음. 사회 전체의 회로 유통 규칙을 확정하지 않음."
     },
     "story/wiki/morcia": {
       "title": "모르시아",
@@ -2766,10 +2766,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "62a7f79ce0724c381e83fb465a31723afa9fab55d682b6eec309e6d9ea95c7f2",
+      "fingerprint": "e4bdab36fe6e2882220d6371332fbdb4445950ed3e2bdaf6e4d4f726803871da",
       "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "모르시아: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json, zoradein.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:36.338Z",
+      "reviewNote": "파로스 생존과 기억 조작을 통한 거짓 창단 이력은 유마의 실제 창단 참여와 양립."
     },
     "story/wiki/nibel": {
       "title": "니벨",
@@ -2800,10 +2800,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "d0a602a7604ac2d71017718eef31fb181805ad4c73bd71816a31fffb50bae390",
+      "fingerprint": "27bbb8a27ed74296c6e356d9c7871047a13966e80550350063b07fedde554476",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "니벨: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:36.432Z",
+      "reviewNote": "프레미아와 유마의 초기 모임 뒤 니벨이 합류하며 니벨의 회로 기원은 미정."
     },
     "story/wiki/nonmage": {
       "title": "에테아",
@@ -2835,10 +2835,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "4817b4dbcadc27115a709e41c5a8b0ed560ea7ec2de2706dcaaedc68e0a6525a",
+      "fingerprint": "641014aa094e331f1441b40d681672fcd1ef450dc47b602bce832128e87ea936",
       "updatedAt": "2026-10-28T13:24:39.204Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 에테아 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(morcia.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:36.531Z",
+      "reviewNote": "에테아는 카르 합류 뒤 이음새와 교류. 창단 전 유마의 활동에 관여하지 않음."
     },
     "story/wiki/ontos": {
       "title": "스티",
@@ -2938,10 +2938,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "87fbba38119fda3333d417fbadf480ea78cadf0ebe61bb7fbe7c47e30b47c206",
+      "fingerprint": "ca583b62ec080cc140a4c4202c6d5f2e395e923e8b9ac722e668af2fece0ecac",
       "updatedAt": "2026-10-31T14:39:00.275Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "프레미아의 회로 연결·공동체 구상과 소외된 사람의 의미는 전투용 소외 연산의 작성 비용과 독립. 사건 및 능력 변경 없음."
+      "reviewedAt": "2026-12-07T03:42:36.741Z",
+      "reviewNote": "프레미아가 창단을 발의한다는 인물 개요와 이음새 문서의 협력 동기가 일치."
     },
     "story/wiki/rakir": {
       "title": "유마",
@@ -2956,6 +2956,7 @@
         "docs/typography-scale.css"
       ],
       "sources": [
+        "docs/data/wiki/circuits.json",
         "docs/data/wiki/event-meeting.json",
         "docs/data/wiki/event-restoration.json",
         "docs/data/wiki/event-sacrifice.json",
@@ -2973,10 +2974,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "d258e6db7b1eee87ab010856f87d3bf2664b924915787d5f6743fa9a624273a5",
-      "updatedAt": "2026-10-28T13:24:39.355Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "유마: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "fingerprint": "2af25a27faf65f6168916ffbfb5b909b7f30a00aa5143defa6c9f1b14bf07321",
+      "updatedAt": "2026-12-07T03:42:36.855Z",
+      "reviewedAt": "2026-12-07T03:42:36.890Z",
+      "reviewNote": "명문가의 회로와 술식 계승, 본가 독립, 현장 활동과 미정인 이전 기전을 기록."
     },
     "story/wiki/research-lab": {
       "title": "피카트릭스",
@@ -3017,10 +3018,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "7d2b301eacb6864c389db54ed630baadda70c6d6dbf01547f32180f2490b54bd",
+      "fingerprint": "6568e4a8721d169561e24ea3bcbbbaf94ec17f9518ec0e0e9ca1445a295019ab",
       "updatedAt": "2026-10-29T14:51:29.292Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "피카트릭스: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "reviewedAt": "2026-12-07T03:42:36.995Z",
+      "reviewNote": "피카트릭스의 회로 연구는 유마의 기존 가문 계승과 별개."
     },
     "story/wiki/restoration": {
       "title": "복원 마법",
@@ -3088,10 +3089,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "8c42e7ef67a42a1548ef76a70365f0e77026e71092d1e1b628bf089170530af7",
+      "fingerprint": "9a0ad1d45329c9a7d833a68325624a638ec778d1cc36eece631ee0c2e647f56e",
       "updatedAt": "2026-10-28T13:24:39.471Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 단일 시간선 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(chronology.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:37.094Z",
+      "reviewNote": "세계시간에 창단 전 상대 순서만 추가하며 기존 시간선은 동일."
     },
     "story/wiki/six-beasts": {
       "title": "육환신수",
@@ -3200,10 +3201,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "fb2e4e6cf47dffa1cf3cc77dbf9673b9a4cd592c3858cac5062b047fdefc37c7",
+      "fingerprint": "b8a479eede8882598ef6665308266f469f856a27592f379c2afa01dde43a7dc5",
       "updatedAt": "2026-10-28T13:24:39.582Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "카르 자아 분리와 마지막 결투 구상 확인. 동시 사망·경합 판정의 보류는 3부 사건 순서나 결말의 확정을 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:37.218Z",
+      "reviewNote": "유마의 가문 계승을 3부 종막의 회로 확산 기원과 직접 연결하지 않음."
     },
     "story/wiki/third-protagonist": {
       "title": "3부 주인공",
@@ -3404,10 +3405,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "6671c51903e8a2aa52dde4e22196af3069a6e41d27b959b20a0606b913f65c6a",
+      "fingerprint": "ee9bf54ad18d33b5e776f0e9e0ed2dd4a08e998dfacc141ceee6875dfaac445d",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-10-31T14:22:03.529Z",
-      "reviewNote": "간접 참조 재검토: 이보리 문서의 직접 원문은 그대로임을 확인. 변경 관련 문서(morcia.json)와 검색어를 점검했으며 조라데인 신설이 기존 인물·사건의 확정 상태를 바꾸지 않음."
+      "reviewedAt": "2026-12-07T03:42:32.283Z",
+      "reviewNote": "보리의 이음새 교류는 창단 이후이며 외부 동문 지위도 유지."
     },
     "story/wiki/event-alley": {
       "title": "골목의 하산객들",
@@ -3444,10 +3445,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "db9bb5b533ce0f95182c62a79d5cfd432d13004e86e86774bf0de08b6f92f00c",
+      "fingerprint": "cdddc6be11754a13dffb3ce772a5b0171ead811fe2be8aa2d13bf0ae6fbcc28e",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "보리·현단의 독립적 골목 사건과 해리 단전 계승 확인. 서클의 MVP 비용은 무공 서사나 사건의 확정/후보 상태를 변경하지 않음."
+      "reviewedAt": "2026-12-07T03:42:32.961Z",
+      "reviewNote": "골목에서의 현단·보리 조우는 이음새 창단 이후에 배치."
     },
     "story/wiki/hyundan": {
       "title": "현단",
@@ -3481,10 +3482,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "f2f6cd8ef381d8572bb6b0807e89661c388b70e4ae793d989861bd8c63ababaa",
+      "fingerprint": "ecc31d3eef0e2971470aaff5e4cd961b03fc4d1be844d885e95ccefe984e1211",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "육률의 고출력 및 온전한 정사면체를 단전에 동화하는 설정 확인. 서클 각인당 1행동을 별도 운공 방식에 부과하지 않음."
+      "reviewedAt": "2026-12-07T03:42:35.522Z",
+      "reviewNote": "천뢰의 단전 계승과 유마의 가문 계승을 별도로 유지. 현단은 이음새 외부 인물."
     },
     "story/wiki/martial-lineage": {
       "title": "천뢰율려문",
@@ -3518,10 +3519,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "8da360a2c732fba0fd17270f2d0a21568b5f3cc0f8780662c750073fb61300cc",
+      "fingerprint": "ff0ff9abcae05b4883b688b1e84054c6afec397dfb091009b798056bd5ba6659",
       "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "현대 서클의 개시·전개·완결 및 복합 응용과 천뢰 내공의 독자 운용 구별 확인. 전개 생략 가능은 3단계 구조 자체를 폐기하지 않으며 무공의 상대적 성능 수치는 미정 유지."
+      "reviewedAt": "2026-12-07T03:42:36.151Z",
+      "reviewNote": "문파의 이원전승과 유마의 가문 전승을 별개로 유지."
     },
     "story/wiki/pharos": {
       "title": "파로스",
@@ -3555,10 +3556,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "104b4937125f1e50b45e25ff4da1f98b91e187fa61dbf679fd3b5bcd1ce2986b",
+      "fingerprint": "d594dd31b695cfd843a0656f054d0c3a92943d05f265deb4d0be5f144bc09b20",
       "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-12-06T13:54:18.191Z",
-      "reviewNote": "프레미아·이음새 및 소외된 사람 관련 서술 확인. 전투 시간·각인 공급의 검토가 파로스 연혁·조직 관계를 변경하지 않음."
+      "reviewedAt": "2026-12-07T03:42:36.625Z",
+      "reviewNote": "파로스와 이음새의 관계 유지. 유마의 가문에 파로스와의 관련성을 부여하지 않음."
     },
     "story/wiki/zoradein": {
       "title": "조라데인",
@@ -3590,10 +3591,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "4dc731616e2263eabe431bb26459afa380e10af970dce3bbc5d557354186260a",
+      "fingerprint": "6b0bb00b162e3a910633261f3642bc398226e6a75d3a9e0fa42c23f9f8d1a4cf",
       "updatedAt": "2026-10-31T14:39:00.275Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "조라디아 발음에서 카리스마를 살리되 프레미아·모르시아와 같은 -아 어미를 피한 최종 작명 경위를 추가. 아비·아이다·조라디아는 미채택 후보임을 명시, 실존 인물 오마주와 인물 자체를 구분."
+      "reviewedAt": "2026-12-07T03:42:37.323Z",
+      "reviewNote": "조라데인이 프레미아에게 힘을 넘긴 별개의 관계와 파로스 몰락 시점 미정 유지."
     }
   }
 }
