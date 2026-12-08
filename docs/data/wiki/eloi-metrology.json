@@ -224,6 +224,91 @@
           "status": "작가용 근사 / 고유 명칭 미정"
         }
       ]
+    },
+    {
+      "id": "metrology-everyday",
+      "title": "엘로이의 일상 기준량 · 현세 비교",
+      "kind": "table",
+      "items": [
+        {
+          "title": "평균 성체 신장",
+          "description": "\\(140\\,\\mathrm{cm}\\)",
+          "comparison": "\\(2.99931\\,\\mathrm{m}_{\\mathfrak{l}}\\approx3\\,\\mathrm{m}_{\\mathfrak{l}}\\)",
+          "status": "작가용 평균 신장 가정"
+        },
+        {
+          "title": "대표 성체 체중",
+          "description": "\\(39\\,\\mathrm{kg}\\)",
+          "comparison": "\\(383.48\\,\\mathrm{g}_{\\mathfrak{l}}\\)",
+          "status": "인간형 성체 BMI 약 19.90을 참고한 설계값"
+        },
+        {
+          "title": "체중 참고 범위",
+          "description": "\\(37\\text{–}42\\,\\mathrm{kg}\\)",
+          "comparison": "\\(363.82\\text{–}412.98\\,\\mathrm{g}_{\\mathfrak{l}}\\)",
+          "status": "정상~약간 늘씬한 체형 비교용 범위; 실제 분포 미정"
+        },
+        {
+          "title": "대표 정상 체온 (생활온도)",
+          "description": "\\(36.5\\,\\text{섭씨 도}\\)",
+          "comparison": "\\(33.15\\) 눈금",
+          "status": "인간형 항상성의 기준값 유지; 정확한 생활온도 영점 미정"
+        },
+        {
+          "title": "대표 정상 체온 (학술 절대온도)",
+          "description": "\\(309.65\\,\\mathrm{K}\\)",
+          "comparison": "\\(281.23\\,\\mathrm{J}_{\\mathfrak{l}}\\)",
+          "status": "헬륨 에너지 차원 온도"
+        },
+        {
+          "title": "평지 일상 도보",
+          "description": "\\(1.2\\,\\mathrm{m}/\\mathrm{s}=4.32\\,\\mathrm{km}/\\mathrm{h}\\)",
+          "comparison": "\\(0.79347\\,\\mathrm{m}_{\\mathfrak{l}}/\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "짧은 팔다리를 고려한 대표 보행 설계값"
+        },
+        {
+          "title": "평지 가벼운 달리기",
+          "description": "\\(2.5\\,\\mathrm{m}/\\mathrm{s}=9\\,\\mathrm{km}/\\mathrm{h}\\)",
+          "comparison": "\\(1.65306\\,\\mathrm{m}_{\\mathfrak{l}}/\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "가벼운 지속 달리기의 예; 최대 속도 아님"
+        },
+        {
+          "title": "기본 시간 · 단위 서클 1회",
+          "description": "\\(0.308642\\,\\mathrm{s}\\)",
+          "comparison": "\\(1\\,\\mathrm{s}_{\\mathfrak{l}}=6^0\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "기본 시간 단위; 생활 초와 구별"
+        },
+        {
+          "title": "생활 초",
+          "description": "\\(1.851852\\,\\mathrm{s}\\)",
+          "comparison": "\\(6^1\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "임시 명칭"
+        },
+        {
+          "title": "생활 분",
+          "description": "\\(66.666667\\,\\mathrm{s}\\)",
+          "comparison": "\\(6^3\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "36 생활 초"
+        },
+        {
+          "title": "생활 시간",
+          "description": "\\(40\\,\\text{현세 분}\\)",
+          "comparison": "\\(6^5\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "36 생활 분"
+        },
+        {
+          "title": "나절",
+          "description": "\\(4\\,\\text{현세 시간}\\)",
+          "comparison": "\\(6^6\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "6 생활 시간"
+        },
+        {
+          "title": "하루",
+          "description": "\\(24\\,\\text{현세 시간}\\)",
+          "comparison": "\\(6^7\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "6 나절"
+        }
+      ]
     }
   ],
   "related": [
