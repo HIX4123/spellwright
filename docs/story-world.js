@@ -1,4 +1,5 @@
 import { escapeHtml, section } from './html.js';
+import { renderMathText } from './wiki-math.js?v=20261208-1';
 import { storyFlow } from './story-flow.js?v=story-flow-original-20261028-1';
 
 export function isNarrativeData(n) {
@@ -189,7 +190,7 @@ export function renderStoryWorld(n = {}, index = { documents: [], legacy: {} }, 
   const header = section('Story & World', '표제어별 문서 · 본문 속 용어를 눌러 관련 설정으로 이동');
   if (route.tab === 'wiki') {
     if (!doc) return `${header}${nav}<div class="card"><h2>문서를 찾을 수 없어요</h2><a href="#story">전체 문서로 돌아가기</a></div>`;
-    const rich = text => linkText(text, index, doc.id);
+    const rich = text => renderMathText(text, plain => linkText(plain, index, doc.id));
     const content = doc.sections.map(s => {
       let body;
       if (s.links && s.kind === 'timeline') body = '<ol class="wiki-episode-timeline">' + s.links.map((id,i) => { const d=index.documents.find(x=>x.id===id); return d ? '<li><a href="' + wikiHref(id) + '"><span class="wiki-episode-number">' + (i+1) + '</span><span><strong>' + escapeHtml(d.title) + '</strong><small>' + escapeHtml(d.summary) + '</small></span></a></li>' : ''; }).join('') + '</ol>';
