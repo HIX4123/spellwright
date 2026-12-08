@@ -12,7 +12,16 @@
     "M_𝔩",
     "Θ_𝔩",
     "𝓜",
-    "E_𝔩"
+    "E_𝔩",
+    "s_𝔩",
+    "m_𝔩",
+    "kg_𝔩",
+    "rad_𝔩",
+    "J_𝔩",
+    "N_𝔩",
+    "W_𝔩",
+    "Pa_𝔩",
+    "헬륨 기준 온도"
   ],
   "sections": [
     {
@@ -47,28 +56,28 @@
       "items": [
         {
           "title": "기본 차원",
-          "description": "시간 \\(T\\), 길이 \\(L\\), 질량 \\(M\\), 각도 \\(\\Theta\\), 마력량 \\(\\mathcal{M}\\)을 기본 차원으로 둔다. 엘로이(Eloi)의 L에서 따온 프락투어 소문자 \\(\\mathfrak{l}\\)을 아래 첨자로 사용하여 작가용 기본 단위 기호를 \\(T_{\\mathfrak{l}}, L_{\\mathfrak{l}}, M_{\\mathfrak{l}}, \\Theta_{\\mathfrak{l}}\\)로 정한다. 마력량의 기본 단위만 예외적으로 \\(\\mathcal{M}\\)을 사용하며 차원과 단위는 문맥으로 구별한다. 기존 mp 접두어는 mana point 또는 magical point의 의미와 혼동되므로 단위 표기에서 폐기한다. 일반 파생 단위도 동일한 아래 첨자 규칙을 사용한다. 이 기호는 정식 엘로이 언어의 단위 명칭이 아니다. 온도는 에너지 차원을 갖는 별도 물리량, 정보량 및 입자 계수는 무차원량으로 둔다. 물질량·전류·광도의 독립 기본 단위는 도입하지 않는다.",
-          "status": "잠정 채택"
+          "description": "현세와 구별하는 엘로이 기본 차원은 시간 \\(T_{\\mathfrak{l}}\\), 길이 \\(L_{\\mathfrak{l}}\\), 질량 \\(M_{\\mathfrak{l}}\\), 각도 \\(\\Theta_{\\mathfrak{l}}\\), 마력량 \\(\\mathcal{M}_{\\mathfrak{l}}\\)이다. 현세에 대응 차원이 있는 물리량의 차원과 단위 모두 엘로이(Eloi)의 L에서 따온 프락투어 소문자 \\(\\mathfrak{l}\\)을 아래 첨자로 붙인다. 차원 기호와 실제 단위 기호는 구별한다. 기본 단위는 각각 \\(\\mathrm{s}_{\\mathfrak{l}},\\mathrm{m}_{\\mathfrak{l}},\\mathrm{kg}_{\\mathfrak{l}},\\mathrm{rad}_{\\mathfrak{l}}\\)이며 마력량에는 현세 대응 단위가 없어 \\(\\mathcal{M}\\)을 유지한다. 예를 들어 \\([\\mathrm{m}_{\\mathfrak{l}}]=L_{\\mathfrak{l}}\\), \\([\\mathrm{kg}_{\\mathfrak{l}}]=M_{\\mathfrak{l}}\\), \\([\\mathcal{M}]=\\mathcal{M}_{\\mathfrak{l}}\\)이다. 온도는 에너지 차원 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-2}\\), 정보량과 입자 계수는 무차원으로 둔다. 물질량·전류·광도는 독립 기본 단위로 도입하지 않는다. 기호는 작가용 임시 표기이며 엘로이 고유 언어 명칭은 아니다. 종전 mp 접두어는 폐기한다.",
+          "status": "표기 규칙 및 다섯 기본 차원 채택"
         },
         {
           "title": "시간과 마력의 공통 표준 · 단위 서클",
-          "description": "속성과 사영도를 지정하지 않은 순수한 원 형태의 표준 서클을 발동할 때의 지속 시간을 \\(1\\,T_{\\mathfrak{l}}\\), 발동에 필요한 마력량을 \\(1\\,\\mathcal{M}\\)로 정의한다. 순수 서클은 마력을 빛으로 전환하여 은은한 조명을 내며, 마법진의 크기 자체는 운용 마력량과 무관하다. 하루는 \\(6^7=279936\\,T_{\\mathfrak{l}}\\)이며 현세 환산에서 \\(86400\\,\\mathrm{s}\\)를 전제하므로 \\[1\\,T_{\\mathfrak{l}}=\\frac{25}{81}\\,\\mathrm{s}\\approx0.308642\\,\\mathrm{s}\\]. 광량·스펙트럼·에너지와 마력의 환산 및 비용 법칙은 정하지 않는다.",
-          "status": "시간·마력 표준 잠정 채택 / 출력·비용 미정"
+          "description": "속성과 사영도를 지정하지 않은 순수한 원 형태의 표준 서클을 발동할 때의 지속 시간을 \\(1\\,\\mathrm{s}_{\\mathfrak{l}}\\), 발동에 필요한 마력량을 \\(1\\,\\mathcal{M}\\)로 정의한다. 순수 서클은 마력을 빛으로 전환하여 은은한 조명을 내며, 마법진의 크기 자체는 운용 마력량과 무관하다. 하루는 \\(6^7=279936\\) 기본 시간 단위이며 현세 환산에서 \\(86400\\,\\mathrm{s}\\)를 전제한다. \\[1\\,\\mathrm{s}_{\\mathfrak{l}}=\\frac{25}{81}\\,\\mathrm{s}\\approx0.308642\\,\\mathrm{s}\\] 여기서 기본 시간 단위의 임시 기호와 생활 시간 명칭인 초는 다르다. 광량·스펙트럼·에너지와 마력의 환산 및 비용 법칙은 정하지 않는다.",
+          "status": "시간·마력 표준 채택 / 출력·비용 미정"
         },
         {
           "title": "길이 · 엘로이 평원 중심부",
-          "description": "인위적으로 조성된 고르고 평탄한 평원의 기준점에서 진공 중 정지한 물체가 \\(1\\,T_{\\mathfrak{l}}\\) 동안 자유낙하하는 거리의 두 배를 \\(1\\,L_{\\mathfrak{l}}\\)로 정의한다. 기준점의 해발고도는 약 \\(1000\\,\\mathrm{m}\\), 중력가속도는 작가용 환산에서 \\(9.8\\,\\mathrm{m}/\\mathrm{s}^2\\)로 설정한다. 일정 중력 근사에서 \\[L_{\\mathfrak{l}}=g_0T_{\\mathfrak{l}}^2=\\frac{6125}{6561}\\,\\mathrm{m}\\approx0.933547\\,\\mathrm{m}\\], 기준 \\(g_0\\)의 단위계상 수치는 1이다. 빛·파장·진동수 및 소외·도달 거리를 길이 표준으로 사용하지 않는다. 평원의 지리 모티프는 스페인 북부 메세타의 소리아·캄포 데 고마라 부근이며 실제 지형의 복제나 중력의 실측값으로 간주하지 않는다.",
-          "status": "길이 정의 잠정 채택 / 세부 지리와 기준 대기압 미정"
+          "description": "인위적으로 조성된 고르고 평탄한 평원의 기준점에서 진공 중 정지한 물체가 \\(1\\,\\mathrm{s}_{\\mathfrak{l}}\\) 동안 자유낙하하는 거리 자체를 \\(1\\,\\mathrm{m}_{\\mathfrak{l}}\\)로 정의한다. 기준점의 해발고도는 약 \\(1000\\,\\mathrm{m}\\), 중력가속도는 작가용 환산에서 \\(g_0=9.8\\,\\mathrm{m}/\\mathrm{s}^2\\)로 설정한다. 일정 중력 근사에서 \\[1\\,\\mathrm{m}_{\\mathfrak{l}}=\\frac{1}{2}g_0(1\\,\\mathrm{s}_{\\mathfrak{l}})^2=\\frac{6125}{13122}\\,\\mathrm{m}\\approx0.466773358\\,\\mathrm{m}\\] 기준 중력가속도는 \\[g_0=2\\,\\frac{\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}^2}\\]이다. 자유낙하 거리의 두 배를 취하던 종전 정의는 폐기한다. 빛·파장·진동수 및 소외·도달 거리는 길이 표준으로 쓰지 않는다. 평원의 지리 모티프는 스페인 북부 메세타의 소리아·캄포 데 고마라 부근이며 실제 지형 복제나 중력 실측값은 아니다.",
+          "status": "길이 1배율 정의 확정 / 세부 지리·기준 대기압 미정"
         },
         {
           "title": "질량 · 기준 물",
-          "description": "소외·지향으로 생성한 이상적인 가장 가벼운 증류수의 액체 상태에서, \\(1\\,L_{\\mathfrak{l}}\\)를 한 변으로 하는 정육면체 부피에 해당하는 질량을 \\(1\\,M_{\\mathfrak{l}}\\)으로 정의한다. 작가 관점에서는 \\({}^{1}\\mathrm{H}\\)와 \\({}^{16}\\mathrm{O}\\)로 구성된 순수한 물을 의도하지만 엘로이족의 동위원소 지식이나 생성술식의 미시적 지정 능력을 확정하지 않는다. 기준 물 밀도는 단위계상 \\(1\\,\\frac{M_{\\mathfrak{l}}}{L_{\\mathfrak{l}}^3}\\)이다. 밀도 \\(1000\\,\\mathrm{kg}/\\mathrm{m}^3\\) 근사에서는 약 \\(813.595\\,\\mathrm{kg}\\)이며 정확한 온도·압력 및 밀도는 미정이다. 질량은 중력에 의존하는 무게(힘)와 구별한다.",
-          "status": "기준 물질 및 부피 잠정 채택 / 기준 상태 미정"
+          "description": "소외·지향으로 생성한 이상적인 가장 가벼운 증류수의 액체 상태에서, \\(1\\,\\mathrm{m}_{\\mathfrak{l}}\\)를 한 변으로 하는 정육면체 부피에 해당하는 질량을 \\(1\\,\\mathrm{kg}_{\\mathfrak{l}}\\)로 정의한다. 작가 관점에서는 \\({}^{1}\\mathrm{H}\\)와 \\({}^{16}\\mathrm{O}\\)로 구성된 순수한 물을 의도하지만 엘로이족의 동위원소 지식이나 생성술식의 미시적 지정 능력은 확정하지 않는다. 기준 물 밀도는 \\[1\\,\\frac{\\mathrm{kg}_{\\mathfrak{l}}}{\\mathrm{m}_{\\mathfrak{l}}^3}\\]이다. 밀도 \\(1000\\,\\mathrm{kg}/\\mathrm{m}^3\\) 근사에서는 \\[1\\,\\mathrm{kg}_{\\mathfrak{l}}\\approx101.699350\\,\\mathrm{kg}\\]이며 정확한 온도·압력 및 밀도는 미정이다. 질량은 무게(힘)와 구별한다. 임시 질량 단위의 접두어 관례는 현세 SI와 같이 \\(\\mathrm{g}_{\\mathfrak{l}}=10^{-3}\\mathrm{kg}_{\\mathfrak{l}}\\)을 기준으로 한다.",
+          "status": "기준 물질·부피 정의 유지 / 기준 상태 미정"
         },
         {
           "title": "각도 · 독립 차원",
-          "description": "호의 길이와 반지름이 같은 중심각을 기본 단위 \\(\\Theta_{\\mathfrak{l}}=1\\,\\mathrm{rad}\\)(현세 환산)로 정한다. \\([\\theta]=\\Theta\\)이며 전체 회전은 \\(\\pi_E\\Theta_{\\mathfrak{l}}\\)이다. 입체각 차원은 \\(\\Theta^2\\), \\(\\Omega=\\Theta_{\\mathfrak{l}}^2\\frac{A}{r^2}\\)이고 구 전체는 \\(2\\pi_E\\Theta_{\\mathfrak{l}}^2\\)이다. 고등수학 이상의 엄밀한 표현에서는 \\[s=\\frac{r\\theta}{\\Theta_{\\mathfrak{l}}},\\quad \\sin\\left(\\frac{\\theta}{\\Theta_{\\mathfrak{l}}}\\right)\\]처럼 각도 차원 및 정규화 상수를 명시하는 것이 일반적이다. 일상·초급 교육에서는 기본 단위로 정규화한 수치를 암묵적으로 사용해 표기를 생략한다.",
-          "status": "잠정 채택"
+          "description": "호의 길이와 반지름이 같은 중심각을 \\(1\\,\\mathrm{rad}_{\\mathfrak{l}}=1\\,\\mathrm{rad}\\)로 정한다. \\([\\theta]=\\Theta_{\\mathfrak{l}}\\)이며 전체 회전은 \\(\\pi_E\\,\\mathrm{rad}_{\\mathfrak{l}}\\)이다. 입체각 차원은 \\(\\Theta_{\\mathfrak{l}}^2\\), 입체각 단위는 \\(\\mathrm{sr}_{\\mathfrak{l}}=\\mathrm{rad}_{\\mathfrak{l}}^2\\)이고 구 전체는 \\(2\\pi_E\\,\\mathrm{sr}_{\\mathfrak{l}}\\)이다. 각도 차원을 명시하면 \\[\\Omega=\\mathrm{rad}_{\\mathfrak{l}}^2\\frac{A}{r^2}\\] \\[s=\\frac{r\\theta}{\\mathrm{rad}_{\\mathfrak{l}}},\\quad \\sin\\left(\\frac{\\theta}{\\mathrm{rad}_{\\mathfrak{l}}}\\right)\\]처럼 쓴다. 고등수학 이상에서는 각도 차원과 정규화 상수를 명시하는 것이 일반적이며, 일상·초급 교육에서는 기본 단위로 정규화한 수치를 사용해 표기를 생략한다.",
+          "status": "기존 독립 차원 유지 / 기호 갱신"
         },
         {
           "title": "마력학의 후속 범위",
@@ -83,23 +92,38 @@
       "items": [
         {
           "title": "시간의 생활 명칭(임시)",
-          "description": "기본 단위 \\(6^0T_{\\mathfrak{l}}\\approx0.308642\\,\\mathrm{s}\\), 초 \\(6^1T_{\\mathfrak{l}}\\approx1.851852\\,\\mathrm{s}\\), 분 \\(6^3T_{\\mathfrak{l}}\\approx66.666667\\,\\mathrm{s}\\), 시간 \\(6^5T_{\\mathfrak{l}}=40\\,\\text{현세 분}\\), 나절 \\(6^6T_{\\mathfrak{l}}=4\\,\\text{현세 시간}\\), 하루 \\(6^7T_{\\mathfrak{l}}=24\\,\\text{현세 시간}\\). \\(36\\,\\text{초}=1\\,\\text{분}\\), \\(36\\,\\text{분}=1\\,\\text{시간}\\), \\(6\\,\\text{시간}=1\\,\\text{나절}\\), \\(6\\,\\text{나절}=1\\,\\text{하루}\\)이다. \\(6^2\\)·\\(6^4\\)를 일상 명칭으로 따로 두지 않는다. 시각의 나절:시간:분:초 표기는 검토안일 뿐이다.",
+          "description": "기본 단위 \\(\\mathrm{s}_{\\mathfrak{l}}\\approx0.308642\\,\\mathrm{s}\\), 초 \\(6^1\\,\\mathrm{s}_{\\mathfrak{l}}\\approx1.851852\\,\\mathrm{s}\\), 분 \\(6^3\\,\\mathrm{s}_{\\mathfrak{l}}\\approx66.666667\\,\\mathrm{s}\\), 시간 \\(6^5\\,\\mathrm{s}_{\\mathfrak{l}}=40\\,\\text{현세 분}\\), 나절 \\(6^6\\,\\mathrm{s}_{\\mathfrak{l}}=4\\,\\text{현세 시간}\\), 하루 \\(6^7\\,\\mathrm{s}_{\\mathfrak{l}}=24\\,\\text{현세 시간}\\). \\(36\\,\\text{초}=1\\,\\text{분}\\), \\(36\\,\\text{분}=1\\,\\text{시간}\\), \\(6\\,\\text{시간}=1\\,\\text{나절}\\), \\(6\\,\\text{나절}=1\\,\\text{하루}\\)이다. \\(6^2\\)·\\(6^4\\)는 별도 일상 명칭을 두지 않는다. 나절:시간:분:초 표기는 검토안이다. 기본 시간 단위의 기호는 현세의 초에 대응하는 작가용 기호이며 엘로이의 생활 초를 뜻하지 않는다.",
           "status": "분할 잠정 채택 / 명칭·시각 표기 미정"
         },
         {
           "title": "역학적 파생 단위",
-          "description": "기본 넓이 \\[A_{\\mathfrak{l}}=L_{\\mathfrak{l}}^2\\approx0.871509\\,\\mathrm{m}^2\\], 부피 \\[V_{\\mathfrak{l}}=L_{\\mathfrak{l}}^3\\approx0.813595\\,\\mathrm{m}^3\\], 속도 \\[v_{\\mathfrak{l}}=\\frac{L_{\\mathfrak{l}}}{T_{\\mathfrak{l}}}\\approx3.024691\\,\\mathrm{m}/\\mathrm{s}\\], 가속도 \\[a_{\\mathfrak{l}}=\\frac{L_{\\mathfrak{l}}}{T_{\\mathfrak{l}}^2}=9.8\\,\\mathrm{m}/\\mathrm{s}^2\\], 힘 \\[F_{\\mathfrak{l}}=\\frac{M_{\\mathfrak{l}}L_{\\mathfrak{l}}}{T_{\\mathfrak{l}}^2}\\approx7973\\,\\mathrm{N}\\], 에너지 \\[E_{\\mathfrak{l}}=\\frac{M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2}{T_{\\mathfrak{l}}^2}\\approx7443\\,\\mathrm{J}\\], 일률 \\[P_{\\mathfrak{l}}=\\frac{E_{\\mathfrak{l}}}{T_{\\mathfrak{l}}}\\approx24117\\,\\mathrm{W}\\], 압력 \\[p_{\\mathfrak{l}}=\\frac{E_{\\mathfrak{l}}}{L_{\\mathfrak{l}}^3}\\approx9149\\,\\mathrm{Pa}\\], 운동량 \\[\\frac{M_{\\mathfrak{l}}L_{\\mathfrak{l}}}{T_{\\mathfrak{l}}}\\approx2461\\,\\mathrm{kg}\\cdot\\mathrm{m}/\\mathrm{s}\\]. 질량에 의존하는 환산값은 기준 밀도 \\(1000\\,\\mathrm{kg}/\\mathrm{m}^3\\) 근사이며 정밀 확정값이 아니다.",
-          "status": "파생 관계 잠정 채택 / 환산 근사"
+          "description": "현세 단위 기호에 같은 아래 첨자를 붙인다. 기본 넓이 \\[1\\,\\mathrm{m}_{\\mathfrak{l}}^2\\approx0.217877\\,\\mathrm{m}^2\\] 부피 \\[1\\,\\mathrm{m}_{\\mathfrak{l}}^3\\approx0.101699350\\,\\mathrm{m}^3\\] 속도 \\[1\\,\\frac{\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\approx1.512346\\,\\mathrm{m}/\\mathrm{s}\\] 가속도 \\[1\\,\\frac{\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}^2}=4.9\\,\\mathrm{m}/\\mathrm{s}^2\\] 힘 \\[\\mathrm{N}_{\\mathfrak{l}}=\\frac{\\mathrm{kg}_{\\mathfrak{l}}\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}^2}\\approx498.327\\,\\mathrm{N}\\] 에너지 \\[\\mathrm{J}_{\\mathfrak{l}}=\\frac{\\mathrm{kg}_{\\mathfrak{l}}\\mathrm{m}_{\\mathfrak{l}}^2}{\\mathrm{s}_{\\mathfrak{l}}^2}\\approx232.606\\,\\mathrm{J}\\] 일률 \\[\\mathrm{W}_{\\mathfrak{l}}=\\frac{\\mathrm{J}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\approx753.642\\,\\mathrm{W}\\] 압력 \\[\\mathrm{Pa}_{\\mathfrak{l}}=\\frac{\\mathrm{J}_{\\mathfrak{l}}}{\\mathrm{m}_{\\mathfrak{l}}^3}\\approx2287.19\\,\\mathrm{Pa}\\] 운동량 \\[1\\,\\frac{\\mathrm{kg}_{\\mathfrak{l}}\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\approx153.805\\,\\mathrm{kg}\\cdot\\mathrm{m}/\\mathrm{s}\\] 질량 의존 환산값은 기준 밀도 \\(1000\\,\\mathrm{kg}/\\mathrm{m}^3\\) 근사이다.",
+          "status": "파생 관계 유지 / 1배율 기준 재계산"
         },
         {
           "title": "십진 생활 배율",
-          "description": "예: \\(10^{-2}L_{\\mathfrak{l}}\\approx0.934\\,\\mathrm{cm}\\), \\(10^{-3}M_{\\mathfrak{l}}\\approx0.814\\,\\mathrm{kg}\\), \\(10^{-3}F_{\\mathfrak{l}}\\approx7.97\\,\\mathrm{N}\\), \\(10^{-3}E_{\\mathfrak{l}}\\approx7.44\\,\\mathrm{J}\\), \\(10^{-3}P_{\\mathfrak{l}}\\approx24.1\\,\\mathrm{W}\\). 기본 단위의 큰 규모는 생활용 십진 배율로 해결한다. 일반 단위의 배율은 6진법으로 강제하지 않는다.",
-          "status": "방향 잠정 채택 / 배율명 미정"
+          "description": "일반 단위의 배율은 십진법이며 6진법으로 강제하지 않는다. 접두어는 작가용으로 현세 관례를 차용하며, 자세한 어림 환산은 문서 말미에 정리한다. 예: \\(1\\,\\mathrm{cm}_{\\mathfrak{l}}\\approx0.467\\,\\mathrm{cm}\\), \\(10\\,\\mathrm{g}_{\\mathfrak{l}}\\approx1.017\\,\\mathrm{kg}\\), \\(1\\,\\mathrm{mW}_{\\mathfrak{l}}\\approx0.754\\,\\mathrm{W}\\).",
+          "status": "십진 배율 유지 / 고유 명칭 미정"
         },
         {
           "title": "회전역학의 차원",
-          "description": "각속도 \\(\\Theta/T\\)와 주파수 \\(1/T\\)를 구분한다. 회전운동의 일반화 좌표에 대응하도록 정의할 경우 회전관성 \\(ML^2\\Theta^{-2}\\), 토크 \\(ML^2T^{-2}\\Theta^{-1}\\), 각운동량 \\(ML^2T^{-1}\\Theta^{-1}\\)이며 \\[I=\\frac{mr^2}{\\Theta_{\\mathfrak{l}}^2},\\quad dW=\\tau\\,d\\theta,\\quad E_{\\mathrm{rot}}=\\frac{I\\omega^2}{2}\\]가 성립한다. 접선속도는 \\(\\frac{r\\omega}{\\Theta_{\\mathfrak{l}}}\\)이다. 이는 각도 차원을 포함하는 일관된 회전역학 표현이며, 정식 학술 기호는 미정이다.",
-          "status": "잠정 학술 표현"
+          "description": "각속도 \\(\\Theta_{\\mathfrak{l}}T_{\\mathfrak{l}}^{-1}\\)와 주파수 \\(T_{\\mathfrak{l}}^{-1}\\)를 구분한다. 일반화된 각도 좌표의 회전관성은 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2\\Theta_{\\mathfrak{l}}^{-2}\\), 토크는 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-2}\\Theta_{\\mathfrak{l}}^{-1}\\), 각운동량은 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-1}\\Theta_{\\mathfrak{l}}^{-1}\\)이다. \\[I=\\frac{mr^2}{\\mathrm{rad}_{\\mathfrak{l}}^2},\\quad dW=\\tau\\,d\\theta,\\quad E_{\\mathrm{rot}}=\\frac{I\\omega^2}{2}\\] 접선속도는 \\(\\frac{r\\omega}{\\mathrm{rad}_{\\mathfrak{l}}}\\)이다. 기본 단위의 현세 환산은 회전관성 \\(22.1580\\,\\mathrm{kg}\\cdot\\mathrm{m}^2/\\mathrm{rad}^2\\), 토크 \\(232.606\\,\\mathrm{J}/\\mathrm{rad}\\), 각운동량 \\(71.7919\\,\\mathrm{J}\\cdot\\mathrm{s}/\\mathrm{rad}\\)이다.",
+          "status": "기존 학술 표현 유지 / 1배율 환산"
+        },
+        {
+          "title": "1배율 변경의 일반 관계",
+          "description": "길이 단위는 종전의 절반, 질량 단위는 8분의 1이며 시간·각도·마력 단위는 그대로다. 임의 차원 \\([X]=M_{\\mathfrak{l}}^aL_{\\mathfrak{l}}^bT_{\\mathfrak{l}}^c\\Theta_{\\mathfrak{l}}^d\\mathcal{M}_{\\mathfrak{l}}^e\\)의 새 단위와 이전 단위 사이 비율은 \\[\\frac{u_{\\text{new}}}{u_{\\text{old}}}=2^{-(3a+b)}\\]이다. 에너지·일률·회전관성은 32분의 1, 힘·운동량은 16분의 1, 압력은 4분의 1이며 밀도와 중력상수 단위는 불변이다.",
+          "status": "정확한 배율 관계"
+        },
+        {
+          "title": "추가 역학 환산",
+          "description": "곡률 \\(2.14237\\,\\mathrm{m}^{-1}\\), 저크 \\(15.876\\,\\mathrm{m}/\\mathrm{s}^3\\), 주파수 \\(\\mathrm{Hz}_{\\mathfrak{l}}=3.24\\,\\mathrm{Hz}\\), 각속도 \\(3.24\\,\\mathrm{rad}/\\mathrm{s}\\), 각가속도 \\(10.4976\\,\\mathrm{rad}/\\mathrm{s}^2\\), 충격량 \\(153.805\\,\\mathrm{N}\\cdot\\mathrm{s}\\), 작용량 \\(71.7919\\,\\mathrm{J}\\cdot\\mathrm{s}\\), 비에너지 \\(2.28719\\,\\mathrm{J}/\\mathrm{kg}\\), 비일률 \\(7.41049\\,\\mathrm{W}/\\mathrm{kg}\\).",
+          "status": "작가용 환산 / 기준 밀도 근사"
+        },
+        {
+          "title": "유체역학·재료역학 환산",
+          "description": "밀도 \\(1000\\,\\mathrm{kg}/\\mathrm{m}^3\\), 비체적 \\(0.001\\,\\mathrm{m}^3/\\mathrm{kg}\\), 체적 유량 \\(0.329506\\,\\mathrm{m}^3/\\mathrm{s}\\), 질량 유량 \\(329.506\\,\\mathrm{kg}/\\mathrm{s}\\), 점성계수 \\(705.923\\,\\mathrm{Pa}\\cdot\\mathrm{s}\\), 동점성계수 \\(0.705923\\,\\mathrm{m}^2/\\mathrm{s}\\), 표면장력·용수철 상수 \\(1067.60\\,\\mathrm{N}/\\mathrm{m}\\), 응력·탄성계수 \\(2287.19\\,\\mathrm{Pa}\\).",
+          "status": "작가용 환산 / 기준 밀도 근사"
         }
       ]
     },
@@ -110,27 +134,32 @@
         {
           "title": "에너지 차원의 온도",
           "description": "온도를 전체 내부에너지와 혼동하지 않는다. 거시적인 이상기체 관계 \\[pV=mR_sT\\]를 이용해 온도 척도를 구성하며 볼츠만 상수, 입자수, 아보가드로 상수 또는 플랑크 온도의 발견을 전제하지 않는다. 상태방정식만으로 \\(R_s\\)와 \\(T\\)의 개별 절대 척도를 역산할 수 없으므로 기준 기체와 질량비의 규약으로 정규화한다.",
-          "status": "에너지 차원 잠정 채택 / 척도 세부 미정"
+          "status": "에너지 차원 및 기준 기체 채택 / 정밀 표준 조건 미정"
         },
         {
-          "title": "기준 기체와 절대온도",
-          "description": "기준 기체에 대하여 \\[\\mathcal{T}=m_0\\lim_{p\\to0}\\frac{pV}{m},\\quad m_0=\\beta M_{\\mathfrak{l}}\\]로 정하고, 다른 기체는 \\[pV=\\frac{m}{m_0}K_g\\mathcal{T}\\]로 표현한다. \\(K_g\\)는 무차원이며 기준 기체에서 1이다. 수증기는 질량 표준과 동일한 물질이라는 점에서 유력하나 응결·흡착 문제가 있어 질소 등도 후보로 유지한다. \\(\\beta=10^{-2}\\) 및 \\(E_{\\mathfrak{l}}\\)를 사용한 예에서는 수증기 기준으로 현세 \\(1\\,\\mathrm{K}\\)당 약 \\(0.505\\,E_{\\mathfrak{l}}\\)이나 이는 선택 확정이 아니다.",
-          "status": "기체·질량비·배율 미정 / 정의 방식 잠정 채택"
+          "title": "헬륨 기준 기체와 절대온도",
+          "description": "기준 기체는 헬륨으로 확정한다. 화학적 안정성 및 낮은 온도에서도 기체 상태를 유지하는 성질을 활용하되, 실제 기체는 영밀도 극한으로 외삽한다. 원자론·전자 구조 지식은 전제하지 않는다. 기준 질량 및 학술적 절대온도는 \\[m_0=10^{-3}\\,\\mathrm{kg}_{\\mathfrak{l}}=1\\,\\mathrm{g}_{\\mathfrak{l}}\\approx0.10169935\\,\\mathrm{kg}\\] \\[\\mathcal{T}=m_0\\lim_{p\\to0}\\frac{pV}{m}\\]이다. 다른 기체는 \\[pV=\\frac{m}{m_0}K_g\\mathcal{T}\\]로 표현하며 \\(K_g\\)는 무차원이고 헬륨에서 1이다. 현세 헬륨의 비기체상수 \\(R_{\\text{He}}\\approx2077.26\\,\\mathrm{J}/(\\mathrm{kg}\\cdot\\mathrm{K})\\)를 사용한 환산은 \\[\\frac{\\mathcal{T}}{\\mathrm{J}_{\\mathfrak{l}}}\\approx0.908217\\frac{T_{\\text{SI}}}{\\mathrm{K}}\\]이다. 따라서 한 온도 눈금은 현세 약 \\(1.10106\\,\\mathrm{K}\\)에 해당한다. 헬륨의 순도·동위원소 조성 및 표준 장치의 세부는 미정이다.",
+          "status": "헬륨·기준 질량·에너지 눈금 확정 / 정밀 재현 조건 미정"
         },
         {
           "title": "생활온도 원점",
-          "description": "생활온도는 기준 압력에서 기준 물의 어는점을 0으로 삼고, 학술적 절대온도는 절대영도를 0으로 삼는다. 두 척도의 간격은 동일하며 생활온도는 절대온도에서 어는점 값을 뺀 값이다. 절대온도가 에너지 차원을 가지며, 생활온도는 필요에 따라 별도의 명명된 십진 배율을 사용한다. 기준 압력 및 배율의 정확한 선택은 미정이다.",
-          "status": "원점과 척도 관계 잠정 채택 / 기준 상태 미정"
+          "description": "생활온도는 기준 압력에서 기준 물의 어는점을 0으로 삼고 학술 절대온도는 절대영도를 0으로 삼는다. 온도 차원은 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-2}\\)이고 기본 에너지 단위 \\(\\mathrm{J}_{\\mathfrak{l}}\\) 하나가 한 눈금이다. 별개의 기본 온도 차원 또는 독립 켈빈 단위는 추가하지 않는다. 생활온도의 표시값은 \\[t_{\\mathfrak{l}}=\\frac{\\mathcal{T}-\\mathcal{T}_{\\text{freeze}}}{\\mathrm{J}_{\\mathfrak{l}}}\\]이다. 현세 섭씨 영점을 기준 물 어는점으로 근사하면 \\(t_{\\mathfrak{l}}\\approx0.908217\\,t_{\\text{C}}\\)이다. 절대영도는 약 \\(-248.079\\), 현세 섭씨 100도는 약 \\(90.822\\)에 해당한다. 정확한 원점의 기준 압력과 고유 명칭은 미정이다.",
+          "status": "원점·눈금 관계 확정 / 기준 압력·명칭 미정"
         },
         {
           "title": "순환 정의의 해소",
-          "description": "\\[E_{\\mathfrak{l}}=\\frac{M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2}{T_{\\mathfrak{l}}^2}\\]에서 \\[\\frac{\\mathcal{T}}{E_{\\mathfrak{l}}}=\\beta\\frac{T_{\\mathfrak{l}}^2}{L_{\\mathfrak{l}}^2}\\lim_{p\\to0}\\frac{pV}{m}\\]이므로 \\(M_{\\mathfrak{l}}\\)가 소거된다. 이상적 피스톤에서는 \\[\\frac{pV}{m}=\\frac{m_w}{m}g\\frac{V}{A}\\]로 질량비·기하·중력만으로 측정할 수 있어 기본 질량 확정 전에 온도의 수치 척도를 구성할 수 있다. 기준 물의 압력은 독립적으로 재현 가능한 자연 대기압 또는 상평형 같은 조건을 이용해야 한다. 물의 삼중점은 유력한 재현 후보이며 최종 선택은 아니다.",
+          "description": "기준 기체 질량비 \\(\\beta=10^{-3}\\)에 대해 \\[\\frac{\\mathcal{T}}{\\mathrm{J}_{\\mathfrak{l}}}=\\beta\\frac{\\mathrm{s}_{\\mathfrak{l}}^2}{\\mathrm{m}_{\\mathfrak{l}}^2}\\lim_{p\\to0}\\frac{pV}{m}\\]이므로 기본 질량 단위가 소거된다. 이상적 피스톤에서는 \\[\\frac{pV}{m}=\\frac{m_w}{m}g\\frac{V}{A}\\]로 질량비·기하·중력만으로 측정하여 질량 단위 확정 전에 온도의 수치 척도를 구성할 수 있다. 기준 물의 압력은 독립적으로 재현 가능한 자연 대기압 또는 상평형 같은 조건을 이용해야 한다. 물의 삼중점은 후보이며 최종 선택은 아니다.",
           "status": "순환 회피 방법 잠정 채택 / 실제 표준 장치·압력 미정"
         },
         {
           "title": "열역학의 정규화",
-          "description": "선택한 온도 척도에 맞춰 \\[dS=\\frac{\\delta Q_{\\mathrm{rev}}}{\\mathcal{T}}\\]로 엔트로피를 정규화하면 엔트로피와 열용량은 무차원, 비열은 \\(M^{-1}\\)이다. \\[dU=\\mathcal{T}\\,dS-p\\,dV\\] 형태가 유지된다. 이 무차원 엔트로피는 미시적 상태 수의 로그와 수치가 반드시 같은 것은 아니다.",
+          "description": "선택한 온도 척도에 맞춰 \\[dS=\\frac{\\delta Q_{\\mathrm{rev}}}{\\mathcal{T}}\\]로 엔트로피를 정규화하면 엔트로피와 열용량은 무차원, 비열의 차원은 \\(M_{\\mathfrak{l}}^{-1}\\)이다. \\[dU=\\mathcal{T}\\,dS-p\\,dV\\]가 유지된다. 이 무차원 엔트로피는 미시적 상태 수의 로그와 반드시 같은 수치는 아니다.",
           "status": "거시 열역학 잠정 방향"
+        },
+        {
+          "title": "열역학 파생량의 환산",
+          "description": "온도를 에너지 차원으로 표시할 때 비열 \\(M_{\\mathfrak{l}}^{-1}\\)의 기본 단위는 \\(0.00983290\\,\\mathrm{kg}^{-1}\\), 체적 열용량 \\(L_{\\mathfrak{l}}^{-3}\\)은 \\(9.83290\\,\\mathrm{m}^{-3}\\), 열전도율 \\(L_{\\mathfrak{l}}^{-1}T_{\\mathfrak{l}}^{-1}\\)은 \\(6.94127\\,\\mathrm{m}^{-1}\\mathrm{s}^{-1}\\), 열전달계수 \\(L_{\\mathfrak{l}}^{-2}T_{\\mathfrak{l}}^{-1}\\)은 \\(14.8708\\,\\mathrm{m}^{-2}\\mathrm{s}^{-1}\\), 열확산율 \\(L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-1}\\)은 \\(0.705923\\,\\mathrm{m}^2/\\mathrm{s}\\)이다. 켈빈 차원의 현세 단위로 환산할 때는 헬륨 온도 척도의 에너지/켈빈 변환을 추가한다.",
+          "status": "작가용 환산 / 기준 밀도 근사"
         }
       ]
     },
@@ -140,7 +169,7 @@
       "items": [
         {
           "title": "인력·척력의 거시적 분류",
-          "description": "정전기와 자석의 작용을 물질이 갖는 인력과 척력의 성질로 분류하는 시대일 가능성을 검토한다. 전자 발견이나 독립적인 전자기학의 정립을 전제하지 않는다. 거시적 역제곱 법칙이 발견된다면 \\[F=\\frac{q_1q_2}{r^2}\\]의 정규화로 전하량의 파생 차원을 \\(M^{1/2}L^{3/2}T^{-1}\\), 전류를 \\(q/t\\)로 정의할 수 있다. 이 가우스형 방식과 자기 쌍극자 등은 검토 후보이며 자석의 양극을 실제 독립 자기 전하로 간주하지 않는다. 전자의 존재가 밝혀진다면 전자를 양전하로 지정하여 금속에서 전자 이동과 관습적 전류 방향을 통일하는 원칙을 검토한다.",
+          "description": "정전기와 자석의 작용을 물질이 갖는 인력과 척력의 성질로 분류하는 시대일 가능성을 검토한다. 전자 발견이나 독립적인 전자기학의 정립을 전제하지 않는다. 거시적 역제곱 법칙이 발견된다면 \\[F=\\frac{q_1q_2}{r^2}\\]의 정규화로 전하량의 파생 차원을 \\(M_{\\mathfrak{l}}^{1/2}L_{\\mathfrak{l}}^{3/2}T_{\\mathfrak{l}}^{-1}\\), 전류를 \\(q/t\\)로 정의할 수 있다. 이 가우스형 방식과 자기 쌍극자 등은 검토 후보이며 자석의 양극을 실제 독립 자기 전하로 간주하지 않는다. 전자의 존재가 밝혀진다면 전자를 양전하로 지정하여 금속에서 전자 이동과 관습적 전류 방향을 통일하는 원칙을 검토한다.",
           "status": "별도 기본 차원 미채택 / 전자기학·전하·자기량 정의 유보"
         },
         {
@@ -150,13 +179,49 @@
         },
         {
           "title": "광도와 복사측정",
-          "description": "광도는 별도 기본 차원으로 채택하지 않는다. 복사속은 \\(ML^2T^{-3}\\), 복사강도는 \\(ML^2T^{-3}\\Theta^{-2}\\), 복사조도는 \\(MT^{-3}\\)이다. 조명이 필요할 경우 엘로이족 시감도를 반영한 무차원 가중치를 적용한 측광량을 별도로 사용할 수 있으나 종족의 시감도나 서클의 광량은 미정이다.",
+          "description": "광도는 별도 기본 차원으로 채택하지 않는다. 복사속은 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-3}\\), 복사강도는 \\(M_{\\mathfrak{l}}L_{\\mathfrak{l}}^2T_{\\mathfrak{l}}^{-3}\\Theta_{\\mathfrak{l}}^{-2}\\), 복사조도는 \\(M_{\\mathfrak{l}}T_{\\mathfrak{l}}^{-3}\\)이다. 기본 단위의 현세 환산은 복사속 \\(753.642\\,\\mathrm{W}\\), 복사강도 \\(753.642\\,\\mathrm{W}/\\mathrm{sr}\\), 복사조도 \\(3459.02\\,\\mathrm{W}/\\mathrm{m}^2\\), 복사휘도 \\(3459.02\\,\\mathrm{W}/(\\mathrm{m}^2\\cdot\\mathrm{sr})\\)이다. 필요할 때 엘로이족 시감도를 반영한 무차원 가중치로 측광량을 정의할 수 있으나 시감도 및 서클의 광량은 미정이다.",
           "status": "독립 차원 미채택 / 측광 규격 미정"
         },
         {
           "title": "남은 설계 질문",
-          "description": "기준 물의 재현 가능한 온도·압력 조건, 기준 대기압, 수증기 등 기준 기체와 질량비 \\(\\beta\\) 및 생활온도 배율, 단위의 고유 명칭·십진 접두어, 복소수 계열 명명, 미시물리학 및 거시 전자기학의 역사적 수준, 단위 서클의 빛 에너지와 마력 관계를 추후 결정한다. 실제 게임 MVP에 필요한 마력학만 우선 확장한다.",
+          "description": "기준 물의 재현 가능한 온도·압력 조건, 기준 대기압, 헬륨의 순도·동위원소 조성·표준 장치 세부, 단위의 고유 명칭·십진 접두어, 복소수 계열 명명, 미시물리학 및 거시 전자기학의 역사적 수준, 단위 서클의 빛 에너지와 마력 관계를 추후 결정한다. 헬륨과 기준 질량비 \\(10^{-3}\\) 및 에너지 눈금은 확정 사항이다. 게임 MVP에 필요한 마력학만 우선 확장한다.",
           "status": "미정"
+        }
+      ]
+    },
+    {
+      "id": "metrology-quick-reference",
+      "title": "현세 단위와의 실용 어림 환산",
+      "items": [
+        {
+          "title": "접두어와 비교 원칙",
+          "description": "현세 접두어를 작가용으로 차용한다. 킬로 \\(\\mathrm{k}=10^3\\), 데카 \\(\\mathrm{da}=10\\), 데시 \\(\\mathrm{d}=10^{-1}\\), 센티 \\(\\mathrm{c}=10^{-2}\\), 밀리 \\(\\mathrm{m}=10^{-3}\\), 마이크로 \\(\\mathrm{μ}=10^{-6}\\)를 사용한다. 접두어만으로 가깝지 않으면 작은 계수를 함께 쓴다. 질량의 접두어는 \\(\\mathrm{g}_{\\mathfrak{l}}=10^{-3}\\mathrm{kg}_{\\mathfrak{l}}\\)에 붙이고, 부피 비교에는 리터 대응 기호 \\(\\mathrm{L}_{\\mathfrak{l}}=10^{-3}\\mathrm{m}_{\\mathfrak{l}}^3\\)를 사용한다. 면적·부피는 접두어가 붙은 길이 단위 자체를 제곱·세제곱한다. 이 표는 고유 명칭을 정한 것이 아니라 빠른 현세 환산용이다.",
+          "status": "작가용 근사 / 고유 명칭 미정"
+        },
+        {
+          "title": "시간 · 각도",
+          "description": "현세 1초 \\(\\approx3\\,\\mathrm{s}_{\\mathfrak{l}}\\) (실제 약 \\(0.926\\,\\mathrm{s}\\)), 현세 1분 \\(\\approx0.9\\) 엘로이 생활 분, 현세 1시간 \\(=1.5\\) 엘로이 생활 시간, 하루는 동일하다. 현세 \\(1\\,\\mathrm{Hz}\\approx0.3\\,\\mathrm{Hz}_{\\mathfrak{l}}\\), \\(1\\,\\mathrm{rad}=1\\,\\mathrm{rad}_{\\mathfrak{l}}\\), 현세 각도 1도 \\(\\approx17.45\\,\\mathrm{mrad}_{\\mathfrak{l}}\\).",
+          "status": "작가용 근사 / 고유 명칭 미정"
+        },
+        {
+          "title": "길이 · 넓이",
+          "description": "현세 길이의 약 0.934배가 되는 간단한 어림이다. \\[1\\,\\mathrm{mm}\\approx2\\,\\mathrm{mm}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{cm}\\approx2\\,\\mathrm{cm}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{m}\\approx2\\,\\mathrm{m}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{km}\\approx2\\,\\mathrm{km}_{\\mathfrak{l}}\\] 더 정확한 길이 계수는 약 2.14237이다. 넓이는 \\(1\\,\\mathrm{m}^2\\approx4.6\\,\\mathrm{m}_{\\mathfrak{l}}^2\\), \\(1\\,\\mathrm{cm}^2\\approx4.6\\,\\mathrm{cm}_{\\mathfrak{l}}^2\\)이며 암산에서는 5로 둬도 된다.",
+          "status": "작가용 근사 / 고유 명칭 미정"
+        },
+        {
+          "title": "질량 · 부피",
+          "description": "질량과 부피는 다음 어림에서 현세 값보다 약 1.7% 크다. \\[1\\,\\mathrm{g}\\approx1\\,\\mathrm{cg}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{kg}\\approx10\\,\\mathrm{g}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{t}\\approx10\\,\\mathrm{kg}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{mL}\\approx1\\,\\mathrm{cL}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{L}\\approx10\\,\\mathrm{L}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{m}^3\\approx10\\,\\mathrm{m}_{\\mathfrak{l}}^3\\] 질량·부피의 더 정확한 공통 어림 계수는 위 값의 약 0.98329배이다.",
+          "status": "작가용 근사 / 고유 명칭 미정"
+        },
+        {
+          "title": "속도 · 힘 · 에너지 · 일률 · 압력",
+          "description": "현세 단위에서 엘로이 단위로 빠르게 어림한다. \\[1\\,\\mathrm{m}/\\mathrm{s}\\approx0.66\\,\\frac{\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\] \\[1\\,\\mathrm{N}\\approx2\\,\\mathrm{mN}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{J}\\approx4.3\\,\\mathrm{mJ}_{\\mathfrak{l}},\\quad 1\\,\\mathrm{kJ}\\approx4.3\\,\\mathrm{J}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{W}\\approx1.3\\,\\mathrm{mW}_{\\mathfrak{l}},\\quad 1\\,\\mathrm{kW}\\approx1.3\\,\\mathrm{W}_{\\mathfrak{l}}\\] \\[1\\,\\mathrm{Pa}\\approx0.44\\,\\mathrm{mPa}_{\\mathfrak{l}},\\quad 1\\,\\mathrm{kPa}\\approx0.44\\,\\mathrm{Pa}_{\\mathfrak{l}}\\] 현세 1기압은 약 \\(44.3\\,\\mathrm{Pa}_{\\mathfrak{l}}\\)에 해당한다. 이는 평원의 기준 대기압을 확정한 값은 아니다.",
+          "status": "작가용 근사 / 고유 명칭 미정"
+        },
+        {
+          "title": "온도",
+          "description": "물의 어는점을 0으로 근사하는 생활온도는 현세 섭씨의 약 0.908배, 현세 섭씨는 엘로이 생활온도의 약 1.101배이다. 암산에서는 각각 0.9배, 1.1배로 계산한다. 현세 섭씨 20도는 약 18.16, 36.5도는 약 33.15, 100도는 약 90.82이다. 온도 차이 \\(1\\,\\mathrm{K}\\)는 에너지 척도 약 \\(0.908217\\,\\mathrm{J}_{\\mathfrak{l}}\\)에 해당한다. 절대온도와 생활온도는 원점을 구별한다.",
+          "status": "작가용 근사 / 고유 명칭 미정"
         }
       ]
     }
