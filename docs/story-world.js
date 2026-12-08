@@ -200,7 +200,7 @@ export function renderStoryWorld(n = {}, index = { documents: [], legacy: {} }, 
       else if (s.kind === 'causal') body = causalLoop(s.items);
       else if (s.kind === 'restoration') body = restorationCycle(s.items);
       else if (s.kind === 'conflict') body = conflictDiagram(s.items);
-      else if (s.kind === 'table') body = '<div style="overflow-x:auto"><table class="table wiki-reference-table"><thead><tr><th scope="col">항목</th><th scope="col">현세 단위</th><th scope="col">엘로이 단위</th><th scope="col">기준·비고</th></tr></thead><tbody>' + s.items.map(item => '<tr><th scope="row">' + escapeHtml(item.title) + '</th><td>' + rich(item.description) + '</td><td>' + rich(item.comparison) + '</td><td>' + escapeHtml(item.status || '') + '</td></tr>').join('') + '</tbody></table></div>';
+      else if (s.kind === 'table') body = '<div style="overflow-x:auto"><table class="table wiki-reference-table"><thead><tr><th scope="col">항목</th><th scope="col">엘로이 단위</th><th scope="col">현세 단위</th><th scope="col">기준·비고</th></tr></thead><tbody>' + s.items.map(item => '<tr><th scope="row">' + escapeHtml(item.title) + '</th><td>' + rich(item.comparison) + '</td><td>' + rich(item.description) + '</td><td>' + escapeHtml(item.status || '') + '</td></tr>').join('') + '</tbody></table></div>';
       else body = s.items.map(item => `<div class="wiki-entry">${item.status ? `<p class="wiki-status">${escapeHtml(item.status)}</p>` : ''}<h3>${escapeHtml(item.title)}</h3><p>${rich(item.description)}</p></div>`).join('');
       return `<section id="${s.id}" class="wiki-section" tabindex="-1"><h2>${escapeHtml(s.title)}</h2>${body}</section>`;
     }).join('');
