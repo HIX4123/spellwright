@@ -39,6 +39,11 @@ test('all ElOI metrology expressions are supported and rendered without fallback
   assert.ok(isWikiDocument(article, index));
   const html = renderStoryWorld({}, index, { tab: 'wiki', article: article.id }, article);
   assert.match(html, /<table class="table wiki-reference-table">/);
+  assert.match(html, /<th scope="col">항목<\/th><th scope="col">엘로이 단위<\/th><th scope="col">현세 단위<\/th>/);
+  const height = html.match(/<tr><th scope="row">평균 성체 신장<\/th>[\s\S]*?<\/tr>/)?.[0] || '';
+  assert.ok(height.includes('140.032'));
+  assert.ok(height.indexOf('3\\,\\mathrm{m}_{\\mathfrak{l}}') >= 0);
+  assert.ok(height.indexOf('3\\,\\mathrm{m}_{\\mathfrak{l}}') < height.indexOf('140.032'));
   assert.match(html, /<th scope="row">평균 성체 신장<\/th>/);
   assert.match(html, /<th scope="row">하루<\/th>/);
   const broken = structuredClone(article);
