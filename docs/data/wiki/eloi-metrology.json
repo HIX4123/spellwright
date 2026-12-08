@@ -259,6 +259,18 @@
           "status": "체형 설계 참고 범위; 실제 분포·건강 기준 미정"
         },
         {
+          "title": "신체 성장 완료·사회적 성인 인정",
+          "description": "\\(3888\\,\\text{일}\\approx10.645\\,\\text{현세 년}\\)",
+          "comparison": "\\(18\\,\\text{년}\\)",
+          "status": "신체 성장 완료 및 성인 인정 관습"
+        },
+        {
+          "title": "인격적 형성 완료",
+          "description": "\\(6480\\,\\text{일}\\approx17.742\\,\\text{현세 년}\\)",
+          "comparison": "\\(30\\,\\text{년}\\)",
+          "status": "전대 기억의 영향과 현생의 성격 융화; 독립 인격 유지"
+        },
+        {
           "title": "평균 생물학적 수명",
           "description": "\\(46656\\,\\text{일}\\approx127.74\\,\\text{현세 년}\\)",
           "comparison": "\\(216\\,\\text{년}=6^{13}\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
