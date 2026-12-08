@@ -96,6 +96,11 @@
           "status": "분할 잠정 채택 / 명칭·시각 표기 미정"
         },
         {
+          "title": "일·주·월·년의 고정 시간 배율",
+          "description": "하루에서 기존 6배율을 연장한다. 주 \\(6^8\\,\\mathrm{s}_{\\mathfrak{l}}=6\\,\\text{일}\\), 월 \\(6^9\\,\\mathrm{s}_{\\mathfrak{l}}=36\\,\\text{일}\\), 년 \\(6^{10}\\,\\mathrm{s}_{\\mathfrak{l}}=216\\,\\text{일}\\)이다. 날짜의 기본 구성은 일·월·년으로 하며, 태양년이나 삭망월과 일치시키는 윤일·윤달을 두지 않는다. 표준일은 86,400 현세 초이며 천문학적 태양일과 장기간에 걸쳐 어긋날 수 있다.",
+          "status": "고정 시간 배율 채택 / 고유 명칭·연호 세부는 별도 관리"
+        },
+        {
           "title": "역학적 파생 단위",
           "description": "현세 단위 기호에 같은 아래 첨자를 붙인다. 기본 넓이 \\[1\\,\\mathrm{m}_{\\mathfrak{l}}^2\\approx0.217877\\,\\mathrm{m}^2\\] 부피 \\[1\\,\\mathrm{m}_{\\mathfrak{l}}^3\\approx0.101699350\\,\\mathrm{m}^3\\] 속도 \\[1\\,\\frac{\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\approx1.512346\\,\\mathrm{m}/\\mathrm{s}\\] 가속도 \\[1\\,\\frac{\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}^2}=4.9\\,\\mathrm{m}/\\mathrm{s}^2\\] 힘 \\[\\mathrm{N}_{\\mathfrak{l}}=\\frac{\\mathrm{kg}_{\\mathfrak{l}}\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}^2}\\approx498.327\\,\\mathrm{N}\\] 에너지 \\[\\mathrm{J}_{\\mathfrak{l}}=\\frac{\\mathrm{kg}_{\\mathfrak{l}}\\mathrm{m}_{\\mathfrak{l}}^2}{\\mathrm{s}_{\\mathfrak{l}}^2}\\approx232.606\\,\\mathrm{J}\\] 일률 \\[\\mathrm{W}_{\\mathfrak{l}}=\\frac{\\mathrm{J}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\approx753.642\\,\\mathrm{W}\\] 압력 \\[\\mathrm{Pa}_{\\mathfrak{l}}=\\frac{\\mathrm{J}_{\\mathfrak{l}}}{\\mathrm{m}_{\\mathfrak{l}}^3}\\approx2287.19\\,\\mathrm{Pa}\\] 운동량 \\[1\\,\\frac{\\mathrm{kg}_{\\mathfrak{l}}\\mathrm{m}_{\\mathfrak{l}}}{\\mathrm{s}_{\\mathfrak{l}}}\\approx153.805\\,\\mathrm{kg}\\cdot\\mathrm{m}/\\mathrm{s}\\] 질량 의존 환산값은 기준 밀도 \\(1000\\,\\mathrm{kg}/\\mathrm{m}^3\\) 근사이다.",
           "status": "파생 관계 유지 / 1배율 기준 재계산"
@@ -249,6 +254,12 @@
           "status": "체형 설계 참고 범위; 실제 분포·건강 기준 미정"
         },
         {
+          "title": "평균 생물학적 수명",
+          "description": "\\(46656\\,\\text{일}\\approx127.74\\,\\text{현세 년}\\)",
+          "comparison": "\\(216\\,\\text{년}=6^{13}\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "평균값 확정; 개체별 편차 미정"
+        },
+        {
           "title": "대표 정상 체온 (생활온도)",
           "description": "\\(36.885\\,\\text{섭씨 도}\\)",
           "comparison": "\\(33.5\\) 눈금",
@@ -307,6 +318,24 @@
           "description": "\\(24\\,\\text{현세 시간}\\)",
           "comparison": "\\(6^7\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
           "status": "6 나절"
+        },
+        {
+          "title": "주",
+          "description": "6 현세 일",
+          "comparison": "\\(6^8\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "6일"
+        },
+        {
+          "title": "월",
+          "description": "36 현세 일",
+          "comparison": "\\(6^9\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "6주 · 36일"
+        },
+        {
+          "title": "년",
+          "description": "216 현세 일",
+          "comparison": "\\(6^{10}\\,\\mathrm{s}_{\\mathfrak{l}}\\)",
+          "status": "6개월 · 216일"
         }
       ]
     }
