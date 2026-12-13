@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, cpSync, rmSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { ROOT, snapshot, pending, syncIndex, validate } from '../scripts/content-freshness.mjs';
+import { ROOT, snapshot, pending, syncIndex, validate, validateCatalog } from '../scripts/content-freshness.mjs';
 import { freshnessPageId, freshnessMarkup } from '../docs/freshness.js';
 
 function fixture(t) {
@@ -17,10 +17,10 @@ function edit(root,path,fn) {
   fn(value); writeFileSync(file,JSON.stringify(value,null,2)+'\n');
 }
 
-test('actual catalog and committed review fingerprints cover all pages', () => {
-  assert.deepEqual(validate(), []);
+test('actual catalog and current dependency map cover all pages without requiring fresh review receipts', () => {
+  assert.deepEqual(validateCatalog(), []);
   const pages=snapshot().pages;
-  for(const id of ['overview','story','systems','character','attributes','projections','questions','archive','attributes/wiki/rules','attributes/wiki/haeri','story/wiki/chronology']) assert.ok(pages[id],id);
+  for(const id of ['overview','story','systems','character','attributes','projections','questions','archive','attributes/wiki/rules','attributes/wiki/haeri','story/wiki/chronology','story/wiki/eloi-metrology']) assert.ok(pages[id],id);
 });
 
 test('editing an event invalidates its chronology, referring articles and open questions even within the same timestamp', t => {
@@ -30,6 +30,7 @@ test('editing an event invalidates its chronology, referring articles and open q
   for(const id of ['story/wiki/event-third-final-battle','story/wiki/chronology','story/wiki/third-act','story','questions']) assert.ok(ids.includes(id), id);
   assert.ok(!ids.includes('projections'));
   assert.ok(validate(root).some(error=>error.includes('review required')));
+  assert.deepEqual(validateCatalog(root), []); // pending semantic review must not block ordinary tests
 });
 
 test('title/summary edits cannot bypass preview synchronization; aliases survive sync', t => {
@@ -38,6 +39,7 @@ test('title/summary edits cannot bypass preview synchronization; aliases survive
   const oldAliases=oldIndex.documents.find(d=>d.id==='event-kai-dissociation').aliases;
   edit(root,'docs/data/wiki/event-kai-dissociation.json',doc => {doc.summary='새 요약';doc.aliases.push('새 별칭');});
   assert.ok(validate(root).some(error=>error.includes('index summary drift')));
+  assert.ok(validateCatalog(root).some(error=>error.includes('index summary drift')));
   syncIndex(root);
   const index=JSON.parse(readFileSync(join(root,'docs/data/wiki/index.json'),'utf8'));
   const entry=index.documents.find(d=>d.id==='event-kai-dissociation');

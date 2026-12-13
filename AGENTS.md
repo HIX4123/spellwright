@@ -30,10 +30,9 @@
 - Gochak graph edges are metaphysical references, not physical shortcuts between spaces. Topos's cutting/rejoining of spacetime is distinct from the magic graph.
 - Banchu's representation, sensory and mental expansion is pending; preserve the canonical magical action-history scope until explicitly redesigned.
 
-## Change propagation and freshness gate
+## Change propagation and on-demand freshness review
 
-- Every dashboard update MUST follow `maintenance/content-updates.md`. Before editing, run `node scripts/content-freshness.mjs --status` and read the affected pages' timestamps and review notes in `docs/data/freshness.json`.
-- An article edit is not complete until index previews, chronology lists/world time/personal time/flow, referring articles, and open questions are checked. Search IDs, titles and old aliases beyond explicit links. Preserve confirmed/proposed/unresolved status.
-- Run `--sync-index`; article title/summary/category are canonical. Keep historical search aliases. Do not hand-maintain competing index summaries.
-- After reviewing each affected page, record `--review PAGE_ID "specific changes or reason already consistent"`. Never bulk-stamp approvals or reset the initial baseline to bypass missing reviews. Unknown historical reviews remain null.
-- Finish with `node scripts/content-freshness.mjs --check` and all tests. Report propagation coverage and unresolved semantic questions, not just the edited article. Hash checks enforce input freshness, not factual truth.
+- Ordinary content updates preserve canonical data, stable IDs, status distinctions, valid references and synchronized index previews. Use `--sync-index` when changing article metadata; keep historical search aliases. Run normal regression tests, and fix structural failures.
+- The owner requests a full semantic change-propagation/freshness review only when needed (e.g. noticeable divergence between documents). Do not run or require the freshness audit or review receipts on each commit or PR. Unreviewed changes are not a merge blocker.
+- When explicitly requested, follow `maintenance/content-updates.md`: run `--status`, inspect affected pages and chronology, record each actual `--review PAGE_ID "specific outcome"`, and finish with `--check`. Never bulk-stamp approvals, erase the baseline, or invent review records. Keep historical timestamps as last recorded snapshots until a real review.
+- Automatic CI retains ordinary code/data regression tests, including structural catalog checks. The strict freshness audit is available on demand via CLI or manual workflow dispatch; it must not prevent ordinary tests from running.

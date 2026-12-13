@@ -112,7 +112,7 @@ function sourceTime(root, paths) {
   return times.sort().at(-1) || null;
 }
 
-export function validate(root = ROOT) {
+export function validateCatalog(root = ROOT) {
   const { index, docs } = catalog(root);
   const errors = [];
   for (const doc of docs) {
@@ -120,6 +120,11 @@ export function validate(root = ROOT) {
     for (const key of ['title','summary','category']) if (entry?.[key] !== doc[key]) errors.push(`${doc.id}: index ${key} drift`);
     for (const alias of doc.aliases) if (!entry?.aliases.includes(alias)) errors.push(`${doc.id}: missing alias ${alias}`);
   }
+  return errors;
+}
+
+export function validate(root = ROOT) {
+  const errors = validateCatalog(root);
   const saved = json(root, MANIFEST);
   const current = snapshot(root);
   for (const item of pending(current, saved)) errors.push(`${item.id}: review required (${item.changed.join(', ') || 'reference set changed'})`);
