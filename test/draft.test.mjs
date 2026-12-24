@@ -98,3 +98,12 @@ test('archive updates the draft badge immediately and dates match KST before 09:
   assert.equal(data.decisions[0].date, '2026-12-24');
   assert.equal(data.project.updatedAt, data.decisions[0].date);
 });
+
+test('unassigned story questions in a draft stay visible', async () => {
+  const { element, upload } = await dashboard('#questions');
+  const data = JSON.parse(read('data/project.json'));
+  data.narrative.unresolved.push('미배정 질문 73');
+  await upload(data);
+  assert.match(element('#view').innerHTML, /미분류 · 1개/);
+  assert.match(element('#view').innerHTML, /미배정 질문 73/);
+});

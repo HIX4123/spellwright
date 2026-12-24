@@ -125,6 +125,11 @@
           "status": "현재 구상"
         },
         {
+          "title": "현세 이후 · 자연적 대멸종과 환경 재건",
+          "description": "먼 미래의 지구에서 자연적 대멸종이 일어난 뒤 육환신수가 엘로이 문명의 터전을 재건한다.",
+          "status": "대멸종과 재건 채택 / 현세에서 약 6000만 년 후는 후보 · 정확한 연대 미정"
+        },
+        {
           "title": "엘로이 문명 · 약 200만 년",
           "description": "이상낙원은 실제로 장기간 존속하고 마력·순수 회로의 기반이 된다.",
           "status": "현재 설정"
@@ -171,6 +176,7 @@
     "hyundan",
     "bori",
     "martial-lineage",
+    "eloi-civilization",
     "pharos",
     "zoradein",
     "ieumsae"

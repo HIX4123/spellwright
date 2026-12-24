@@ -3,7 +3,7 @@ import { escapeHtml, section } from './html.js';
 import { renderMagicTrials } from './magic-trials-view.js?v=magic-trials-20261024-1';
 import { attributeLocation, renderAttributeReference } from './attributes-view.js?v=gochak-rmt-20261024-1';
 import { resolveSystem } from './system-resolver.mjs?v=20261011';
-import { isNarrativeData, renderStoryWorld, storyLocation, isWikiIndex, isWikiDocument } from './story-world.js?v=wiki-table-20261208-2';
+import { isNarrativeData, renderStoryWorld, storyLocation, isWikiIndex, isWikiDocument } from './story-world.js?v=dashboard-20261224-1';
 import { CATEGORY_ORDER, buildGraphModel, edgePath, layoutGraph } from './graph-model.mjs?v=stat-panel-20260831-1';
 import { mountProjectionSelector } from './projection-selector.js?v=solid-origins-20261020-1';
 import { mountProjectionPeriodicTable } from './projection-periodic-table.js?v=periodic-grouping-20261020-1';
@@ -591,11 +591,15 @@ function renderArchive() {
 function renderQuestions() {
   const narrative = data.narrative || {};
   const worldQuestions = narrative.unresolved || [];
+  const groups = [...(narrative.questionGroups || [])];
+  const grouped = new Set(groups.flatMap(group => group.indices));
+  const missing = worldQuestions.map((_, i) => i).filter(i => !grouped.has(i));
+  if (missing.length && groups.length) groups.push({ title:'미분류', indices:missing });
   view.innerHTML = `${section('Open questions','게임 시스템과 세계관의 미결정 사항을 통합 관리')}
     ${section('Game systems', `${data.openQuestions.length}개`)}
     <div class="question-list">${data.openQuestions.map((q,i)=>`<div class="question"><span class="muted">${String(i+1).padStart(2,'0')}</span> &nbsp;${escapeHtml(q)}</div>`).join('')}</div>
     ${section('Story & World', `${worldQuestions.length}개`)}
-    ${(narrative.questionGroups || []).map(group => `<details class="card question-group">
+    ${groups.map(group => `<details class="card question-group">
       <summary>${escapeHtml(group.title)} · ${group.indices.length}개</summary>
       <ol>${group.indices.map(index=>`<li>${escapeHtml(worldQuestions[index])}</li>`).join('')}</ol>
     </details>`).join('') || `<div class="question-list">${worldQuestions.map(q=>`<div class="question">${escapeHtml(q)}</div>`).join('')}</div>`}`;
