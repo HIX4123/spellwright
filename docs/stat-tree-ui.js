@@ -35,18 +35,8 @@ function decorateStatPanel(map) {
   frame.style.height = `${parseFloat(last.style.top) + parseFloat(last.style.height) - parseFloat(root.style.top)}px`;
 }
 
-function removeRedundantRelationNotes() {
-  document.querySelectorAll('.map-note').forEach(note => {
-    const text = note.textContent || '';
-    if (text.includes('실선 =') || text.includes('점선 =') || text.includes('파선 =')) {
-      note.remove();
-    }
-  });
-}
-
 function refreshDashboardDecorations() {
   document.querySelectorAll('.compact-map').forEach(decorateStatPanel);
-  removeRedundantRelationNotes();
 }
 
 document.addEventListener('click', event => {

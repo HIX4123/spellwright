@@ -289,14 +289,6 @@
   letter-spacing: .04em;
 }
 
-.map-note {
-  align-items: center;
-  justify-content: flex-start;
-  gap: 18px;
-}
-.map-note span { white-space: nowrap; }
-.map-note span:first-child { color: var(--text); }
-
 @media (max-width: 900px) {
   .compact-legend { align-items: flex-start; flex-direction: column; }
   .compact-map-scroll {
@@ -308,6 +300,4 @@
     -webkit-overflow-scrolling: touch;
   }
   .compact-node { touch-action: manipulation; }
-  .map-note { align-items: flex-start; }
-  .map-note span { white-space: normal; }
 }

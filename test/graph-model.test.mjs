@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { buildGraphModel, edgePath, layoutGraph } from '../docs/graph-model.mjs';
+import { CATEGORY_ORDER, buildGraphModel, edgePath, layoutGraph } from '../docs/graph-model.mjs';
 
 const systems = [
   { id: 'circle', category: 'magic', dependencies: [] },
@@ -93,11 +93,27 @@ test('uses subtree space and routes the current structural graph without ambiguo
   assert.ok(new Set(bottomGaps).size > 1);
 
   const routed = model.edges
-    .filter(edge => !edge.layoutNeutral)
     .map((edge, index) => ({
       edge,
       segments: pathSegments(edgePath(edge, layout, index))
     }));
+  for (const category of ['', ...CATEGORY_ORDER, 'confirmed']) {
+    const selected = active.filter(s => !category || s.category === category || s.status === category);
+    const graph = buildGraphModel(selected, graphRelationships);
+    const positions = layoutGraph(graph);
+    assert.deepEqual([...positions.nodes], [...layoutGraph(graph).nodes]);
+    for (const [i, edge] of graph.edges.entries()) {
+      const path = edgePath(edge, positions, i);
+      for (const [id, n] of positions.nodes) {
+        if (id === edge.from || id === edge.to) continue;
+        for (const {axis, fixed, start, end} of pathSegments(path)) {
+          const [x, y, w, h] = axis === 'H' ? [n.x,n.y,n.w,n.h] : [n.y,n.x,n.h,n.w];
+          assert.ok(fixed <= y || fixed >= y + h || end <= x || start >= x + w,
+            `${category}: ${edge.from}->${edge.to} runs through ${id}`);
+        }
+      }
+    }
+  }
   routed.forEach((left, leftIndex) => routed.slice(leftIndex + 1).forEach(right => {
     const sharesNode = [left.edge.from, left.edge.to]
       .some(id => id === right.edge.from || id === right.edge.to);

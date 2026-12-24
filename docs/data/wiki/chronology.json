@@ -412,7 +412,7 @@
         "id": "hero-circuit",
         "title": "사고·회로 전달",
         "era": "1부 프롤로그",
-        "x": 1595,
+        "x": 1680,
         "y": 648,
         "lane": "heroine",
         "href": "#story/wiki/event-prologue"
@@ -617,9 +617,9 @@
         "to": "kai-childhood",
         "lane": "join",
         "kind": "join",
-        "path": "M 1595 610 C 1610 470 1590 310 1535 265",
+        "path": "M 1680 610 C 1680 470 1590 310 1535 265",
         "label": "회로 전달",
-        "labelX": 1655,
+        "labelX": 1710,
         "labelY": 385
       }
     ]

@@ -145,6 +145,18 @@ function crossLinkPath(edge, layout) {
   const to = layout.nodes.get(edge.to);
   if (!from || !to) return '';
 
+  // Use the two empty tracks above the hierarchy. A lower source approaches
+  // the far side of the panel so it never crosses the top row's stat links.
+  const panel = layout.statGroup;
+  if (panel?.childIds.includes(edge.to) && from.x < panel.x) {
+    const outer = from.y > panel.y;
+    const laneY = panel.y * (outer ? 1 / 3 : 2 / 3);
+    const portX = outer ? to.x + to.w : to.x;
+    const laneX = portX + (outer ? 12 : -10);
+    const exitX = from.x + from.w * (outer ? 0.25 : 0.5);
+    return `M ${exitX} ${from.y} V ${laneY} H ${laneX} V ${to.y + to.h / 2} H ${portX}`;
+  }
+
   const fromCenterX = from.x + from.w / 2;
   const toCenterX = to.x + to.w / 2;
   const towardRight = toCenterX >= fromCenterX;

@@ -153,3 +153,14 @@ test('chronology shows only the original full-width cross-time graph by default'
  for(const node of byId.get('chronology').flow.nodes) assert.ok(html.includes('href="'+node.href+'"'),node.id);
  assert.doesNotMatch(page('kar'),/wiki-article--chronology/);
 });
+
+test('timeline cards leave room for the arrows between events on each lane', () => {
+  const html = page('chronology');
+  const boxes = [...html.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="68"/g)]
+    .map(([, x, y, width]) => ({x:Number(x), y:Number(y), width:Number(width)}));
+  assert.equal(boxes.length, byId.get('chronology').flow.nodes.length);
+  for (const [i,a] of boxes.entries()) for (const b of boxes.slice(i + 1)) {
+    if (a.y === b.y) assert.ok(a.x + a.width < b.x || b.x + b.width < a.x,
+      `timeline overlap at y=${a.y}, x=${a.x} and ${b.x}`);
+  }
+});

@@ -4,7 +4,7 @@ import { renderMagicTrials } from './magic-trials-view.js?v=magic-trials-2026102
 import { attributeLocation, renderAttributeReference } from './attributes-view.js?v=dashboard-20261224-1';
 import { resolveSystem } from './system-resolver.mjs?v=20261011';
 import { isNarrativeData, renderStoryWorld, storyLocation, isWikiIndex, isWikiDocument } from './story-world.js?v=dashboard-20261224-1';
-import { CATEGORY_ORDER, buildGraphModel, edgePath, layoutGraph } from './graph-model.mjs?v=stat-panel-20260831-1';
+import { CATEGORY_ORDER, buildGraphModel, edgePath, layoutGraph } from './graph-model.mjs?v=dashboard-20261224-1';
 import { mountProjectionSelector } from './projection-selector.js?v=dashboard-20261224-1';
 import { mountProjectionPeriodicTable } from './projection-periodic-table.js?v=dashboard-20261224-1';
 import { dashboardViewFromHash, dashboardViewHref } from './dashboard-routing.js?v=attributes-20261020-1';
@@ -322,7 +322,6 @@ function renderSystems() {
       <select id="statusFilter"><option value="">모든 상태</option>${data.statuses.filter(s=>s.id!=='rejected').map(s=>`<option value="${escapeHtml(s.id)}">${escapeHtml(s.icon)} ${escapeHtml(s.label)}</option>`).join('')}</select>
       <select id="categoryFilter"><option value="">모든 카테고리</option>${CATEGORY_ORDER.map(c=>`<option value="${c}">${categoryLabel(c)}</option>`).join('')}</select>
     </div>
-    <div class="map-note"><span>위 → 아래 = 관계 흐름</span><span>실선 = 상하위 · 점선 = 기능 의존 · 파선 = 단계 순서</span></div>
     <div id="systemMap"></div>
     ${section('마법 재현 검증', '외부 작품 기술 9건 · 펼쳐서 연산과 미결 사항 확인')}
     ${renderMagicTrials(data.magicTrials || [])}
