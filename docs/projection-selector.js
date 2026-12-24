@@ -2,6 +2,7 @@ import { escapeHtml } from './html.js';
 import {
   clamp,
   dragProgress,
+  frameRotationAngle,
   geometryForSolid,
   interpolateFrames,
   nearestSymmetryEquivalentFrame,
@@ -13,10 +14,10 @@ import {
   swipeDirection,
   viewFrame,
   wrapIndex
-} from './projection-core.js?v=minimal-symmetry-rotation-20261002-2';
-import { analyzeProjectionStructure } from './projection-geometry-analysis.js?v=ponytail-20260928-1';
-import { renderProjectionFeatureTags } from './projection-features.js?v=ponytail-20260928-1';
-import { mountProjectionFeatureGuides, updateProjectionFeatureGuides } from './projection-feature-guides.js?v=audit-20261019-1';
+} from './projection-core.js?v=dashboard-20261224-1';
+import { analyzeProjectionStructure } from './projection-geometry-analysis.js?v=dashboard-20261224-1';
+import { renderProjectionFeatureTags } from './projection-features.js?v=dashboard-20261224-1';
+import { mountProjectionFeatureGuides, updateProjectionFeatureGuides } from './projection-feature-guides.js?v=dashboard-20261224-1';
 
 const SELECTOR_ID = 'projectionSelectorPrototype';
 const TAU = Math.PI * 2;
@@ -24,6 +25,7 @@ export const DEFAULT_TRANSITION_DURATION_MS = 500;
 
 export function filteredProjectionIndices(classes, classifications = new Map(), filters = {}, query = '') {
   const term = query.trim().toLocaleLowerCase();
+  const serial = /^\d{3}$/.test(term) ? '#' + term : term;
   const expected = {
     radialLayers: filters.radialLayers === '' || filters.radialLayers == null ? null : Number(filters.radialLayers),
     convexHullLayers: filters.convexHullLayers === '' || filters.convexHullLayers == null ? null : Number(filters.convexHullLayers),
@@ -35,15 +37,17 @@ export function filteredProjectionIndices(classes, classifications = new Map(), 
     const structure = classifications.get(item.id);
     const matchesStructure = Object.entries(expected).every(([key, value]) =>
       value === null || structure?.[key] === value);
+    if (!matchesStructure) return [];
+    if (!term) return [index];
+    if (serial.startsWith('#')) return structure?.serial?.startsWith(serial) ? [index] : [];
     const haystack = [
-      item.id,
       item.role.name,
       item.role.structure,
       item.role.description,
       item.role.example,
       structure ? `동심차수 ${structure.radialLayers}층 Convex Hull ${structure.convexHullLayers}층 대칭축 ${structure.symmetryAxes} 대칭차수 ${structure.rotationalOrder}차 Euler Trail ${structure.eulerTrail ? '가능' : '불가'}` : ''
     ].join(' ').toLocaleLowerCase();
-    return matchesStructure && (!term || haystack.includes(term)) ? [index] : [];
+    return haystack.includes(term) ? [index] : [];
   });
 }
 
@@ -209,33 +213,6 @@ function isProjectionData(value) {
           .every(key => typeof item.role?.[key] === 'string'))));
 }
 
-let selectorDataPromise;
-async function loadSelectorData() {
-  if (!selectorDataPromise) {
-    selectorDataPromise = Promise.all([
-      fetch('./data/project.json', { cache: 'no-store' }),
-      fetch('./data/projections.json', { cache: 'no-store' }),
-      fetch('./data/projection-views.json', { cache: 'no-store' })
-    ]).then(async ([projectResponse, projectionResponse, viewResponse]) => {
-      if (!projectResponse.ok || !projectionResponse.ok || !viewResponse.ok) {
-        throw new Error('Failed to load projection simulation data');
-      }
-      const [project, projectionData, viewData] = await Promise.all([
-        projectResponse.json(),
-        projectionResponse.json(),
-        viewResponse.json()
-      ]);
-      if (!isProjectionData(projectionData)) throw new Error('Invalid projection data');
-      return {
-        elements: project.elements || [],
-        solids: projectionData.solids || [],
-        viewSolids: viewData.solids || []
-      };
-    });
-  }
-  return selectorDataPromise;
-}
-
 export function formatProjectionSerial(serial) {
   return '#' + String(Math.max(0, Math.min(999, Math.round(Number(serial) || 0)))).padStart(3, '0');
 }
@@ -335,16 +312,12 @@ function globalProjectionKey(solidId, classId) {
   return solidId + ':' + classId;
 }
 
-function symmetryReducedFrameDistance(first, second) {
+function symmetryReducedFrameDistance(firstFrames, secondFrames) {
   let best = Infinity;
-  for (const rotation of first.symmetryRotations) {
-    const source = rotateFrame(first.frame, rotation);
-    const candidate = nearestSymmetryEquivalentFrame(
-      source,
-      second.frame,
-      second.symmetryRotations
-    ).angle;
-    if (candidate < best) best = candidate;
+  for (const source of firstFrames) {
+    for (const target of secondFrames) {
+      best = Math.min(best, frameRotationAngle(source, target));
+    }
   }
   return best;
 }
@@ -430,10 +403,13 @@ export function globalProjectionSerialLayout(solids, viewSolids) {
   });
 
   const count = nodes.length;
+  // Reuse the same rotated frames across all pairs involving a class.
+  const equivalentFrames = nodes.map(({ frame, symmetryRotations }) =>
+    symmetryRotations.map(rotation => rotateFrame(frame, rotation)));
   const distances = Array.from({ length: count }, () => Array(count).fill(0));
   for (let first = 0; first < count; first += 1) {
     for (let second = first + 1; second < count; second += 1) {
-      const distance = symmetryReducedFrameDistance(nodes[first], nodes[second]);
+      const distance = symmetryReducedFrameDistance(equivalentFrames[first], equivalentFrames[second]);
       distances[first][second] = distance;
       distances[second][first] = distance;
     }
@@ -577,10 +553,6 @@ function selectorEntries(elements, solids, viewSolids) {
       geometry,
       symmetryRotations
     );
-    const serialsByClass = new Map(solid.classes.map(item => [
-      item.id,
-      globalSerials.get(globalProjectionKey(solid.id, item.id))
-    ]));
     const orderedSolid = { ...solid, classes: orderedClasses };
     const classificationsByClass = new Map(orderedClasses.map(item => {
       const view = viewsByClass.get(item.id);
@@ -590,6 +562,7 @@ function selectorEntries(elements, solids, viewSolids) {
         viewFrame(view.viewDirection, view.rollDegrees)
       );
       return [item.id, {
+        serial: formatProjectionSerial(globalSerials.get(globalProjectionKey(solid.id, item.id))),
         structure,
         radialLayers: structure.layers.length,
         convexHullLayers: structure.convexHullLayers.length,
@@ -602,7 +575,6 @@ function selectorEntries(elements, solids, viewSolids) {
       element,
       solid: orderedSolid,
       viewsByClass,
-      serialsByClass,
       geometry,
       symmetryRotations,
       classificationsByClass
@@ -677,8 +649,8 @@ function createSelector(entries) {
           </select>
         </label>
       </div>
-      <label class="projection-filter-label" for="projectionSearch">이름·역할 검색</label>
-      <input id="projectionSearch" class="projection-filter-search" type="search" placeholder="역할 검색" />
+      <label class="projection-filter-label" for="projectionSearch">사영 번호·이름·역할 검색</label>
+      <input id="projectionSearch" class="projection-filter-search" type="search" placeholder="#000 또는 정립" />
       <div class="projection-filter-count" aria-live="polite"></div>
       <div class="projection-class-rail" role="group" aria-label="사영도 바로 선택"></div>
     </aside>
@@ -713,7 +685,7 @@ function createSelector(entries) {
     <section class="projection-role-details" aria-label="선택한 사영도의 역할">
       <div class="projection-role-heading">
         <div>
-          <span class="detail-kicker">역할 가설 · <span data-role="structure"></span></span>
+          <span class="detail-kicker"><span data-role="status"></span> · <span data-role="structure"></span></span>
           <h3 data-role="name"></h3>
         </div>
         <a data-projection-source target="_blank" rel="noopener">원본 사영도 ↗</a>
@@ -722,7 +694,7 @@ function createSelector(entries) {
         <div><dt>마법적 해석</dt><dd data-role="description"></dd></div>
         <div><dt>예시</dt><dd data-role="example"></dd></div>
       </dl>
-      <p class="muted">사영도의 구조적 차이를 마법 연산으로 번역한 1차 가설이며, 최종 능력은 전투 프로토타입 검증 후 확정한다.</p>
+      <p class="muted" data-role="note"></p>
     </section>
     <p class="projection-selector-note">원근법 없는 정투영. 좌우 드래그·버튼·키보드는 인접 사영으로 이동하고, 사영 번호를 직접 선택하면 중간 사영을 거치지 않고 목표 사영으로 바로 회전한다.</p>
     <span class="projection-selector-live" aria-live="polite"></span>
@@ -763,8 +735,6 @@ function createSelector(entries) {
   const currentClasses = () => currentEntry().solid.classes;
   const currentIndex = () => state.selectedBySolid.get(state.solidIndex) || 0;
   const currentClassification = index => currentEntry().classificationsByClass.get(currentClasses()[index].id);
-  const currentSerial = index => currentEntry().serialsByClass.get(currentClasses()[index].id);
-  const targetSerial = target => targetEntry(target).serialsByClass.get(targetItem(target).id);
   const activeEntryIndices = () => activeProjectionEntryIndices(
     entries.length,
     [...state.selectedSolidIndices]
@@ -867,7 +837,7 @@ function createSelector(entries) {
       <button type="button" class="projection-class-chip${active ? ' active' : ''}"
         data-solid-index="${target.entryIndex}" data-class-index="${target.classIndex}"
         data-class-id="${item.id}" aria-pressed="${active}">
-        <span>${escapeHtml(entry.element.name)} · ${formatProjectionSerial(targetSerial(target))} · ${escapeHtml(item.role.name)}</span>
+        <span>${escapeHtml(entry.element.name)} · ${classification.serial} · ${escapeHtml(item.role.name)}</span>
         <small>동심차수 ${classification.radialLayers}층 · Convex Hull ${classification.convexHullLayers}층 · 대칭축 ${classification.symmetryAxes}개 · ${classification.rotationalOrder}차 · Euler Trail ${classification.eulerTrail ? '가능' : '불가'}</small>
       </button>`;
     }).join('') || '<p class="projection-filter-empty">검색 결과가 없습니다.</p>';
@@ -877,6 +847,7 @@ function createSelector(entries) {
     const entry = currentEntry();
     const classes = currentClasses();
     const item = classes[currentIndex()];
+    const classification = currentClassification(currentIndex());
     const visible = visibleTargets();
     const currentPosition = visible.findIndex(target => targetEquals(target, currentTarget()));
     const hasFilters = state.selectedSolidIndices.size
@@ -888,7 +859,7 @@ function createSelector(entries) {
       || search.value.trim();
 
     kicker.textContent = `${entry.element.name} · ${entry.solid.name}`;
-    title.textContent = `${formatProjectionSerial(currentSerial(currentIndex()))} · ${item.role.name}`;
+    title.textContent = `${classification.serial} · ${item.role.name}`;
     position.textContent = currentPosition >= 0
       ? hasFilters
         ? `${currentPosition + 1} / ${visible.length} · 전체 ${totalActiveClasses()}`
@@ -901,14 +872,18 @@ function createSelector(entries) {
     for (const field of ['structure', 'name', 'description', 'example']) {
       root.querySelector(`[data-role="${field}"]`).textContent = item.role[field];
     }
+    const confirmed = item.role.status === 'confirmed';
+    root.querySelector('[data-role="status"]').textContent = confirmed ? '개시 연산 확정' : '역할 가설';
+    root.querySelector('[data-role="note"]').textContent = confirmed
+      ? '기본 개시 연산이 확정되었습니다. 예시의 세부 효과와 비용은 미정입니다.'
+      : '검토 중인 역할 가설입니다. 이 사영도의 개시 연산은 아직 확정되지 않았습니다.';
     root.querySelector('[data-projection-source]').href = item.image;
 
     stage.setAttribute('aria-valuemax', String(Math.max(1, visible.length)));
     stage.setAttribute('aria-valuenow', String(Math.max(1, currentPosition + 1)));
-    const classification = currentClassification(currentIndex());
     stage.setAttribute(
       'aria-valuetext',
-      `${entry.element.name}, 사영 번호 ${formatProjectionSerial(currentSerial(currentIndex()))}, ${item.role.name}, 동심차수 ${classification.radialLayers}층, Convex Hull ${classification.convexHullLayers}층, 대칭축 ${classification.symmetryAxes}개, ${classification.rotationalOrder}차 대칭, Euler Trail ${classification.eulerTrail ? '가능' : '불가'}`
+      `${entry.element.name}, 사영 번호 ${classification.serial}, ${item.role.name}, 동심차수 ${classification.radialLayers}층, Convex Hull ${classification.convexHullLayers}층, 대칭축 ${classification.symmetryAxes}개, ${classification.rotationalOrder}차 대칭, Euler Trail ${classification.eulerTrail ? '가능' : '불가'}`
     );
     stage.setAttribute('aria-disabled', String(visible.length < 2));
     root.querySelector('.projection-step-prev').disabled = visible.length < 2;
@@ -928,7 +903,7 @@ function createSelector(entries) {
     renderProjectionFeatureTags(root, entry.geometry, frame, classification.structure);
     updateProjectionFeatureGuides(root, entry.geometry, frame, classification.structure);
     if (announce) {
-      live.textContent = `${entry.element.name} ${entry.solid.name}, 사영 번호 ${formatProjectionSerial(currentSerial(currentIndex()))} ${item.role.name}, 동심차수 ${classification.radialLayers}층, Convex Hull ${classification.convexHullLayers}층, 대칭축 ${classification.symmetryAxes}개, ${classification.rotationalOrder}차 대칭, Euler Trail ${classification.eulerTrail ? '가능' : '불가'}`;
+      live.textContent = `${entry.element.name} ${entry.solid.name}, 사영 번호 ${classification.serial} ${item.role.name}, 동심차수 ${classification.radialLayers}층, Convex Hull ${classification.convexHullLayers}층, 대칭축 ${classification.symmetryAxes}개, ${classification.rotationalOrder}차 대칭, Euler Trail ${classification.eulerTrail ? '가능' : '불가'}`;
     }
   }
 
@@ -1135,10 +1110,10 @@ function createSelector(entries) {
     const solidId = String(event.detail?.solidId || '');
     const classId = Number(event.detail?.classId);
     const entryIndex = entries.findIndex(entry => entry.solid.id === solidId);
-    if (entryIndex < 0 || !Number.isInteger(classId)) return;
+    if (entryIndex < 0 || !Number.isInteger(classId)) return event.preventDefault();
 
     const classIndex = entries[entryIndex].solid.classes.findIndex(item => item.id === classId);
-    if (classIndex < 0) return;
+    if (classIndex < 0) return event.preventDefault();
 
     cancelAnimationFrame(state.animationFrame);
     state.animationFrame = 0;
@@ -1168,34 +1143,37 @@ function createSelector(entries) {
   return root;
 }
 
-export async function mountProjectionSelector() {
+export function mountProjectionSelector(elements, projectionReference) {
   const container = document.getElementById('projectionSimulation');
   if (!container) return false;
   if (container.querySelector(`#${SELECTOR_ID}`)) return true;
 
+  if (!projectionReference) {
+    container.textContent = '사영도와 역할 설명을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.';
+    return false;
+  }
   try {
-    const { elements, solids, viewSolids } = await loadSelectorData();
-    if (!container.isConnected || container.querySelector(`#${SELECTOR_ID}`)) return false;
-    const entries = selectorEntries(elements, solids, viewSolids);
+    const { projectionData, viewData } = projectionReference;
+    if (!isProjectionData(projectionData) || !Array.isArray(viewData?.solids)) {
+      throw new Error('Missing or invalid projection data');
+    }
+    const entries = selectorEntries(elements, projectionData.solids, viewData.solids);
     if (!entries.length) throw new Error('Projection simulation has no complete solid/view entries');
     container.appendChild(createSelector(entries));
     return true;
   } catch (error) {
     console.warn('[projection-selector] failed to mount simulation', error);
-    if (container.isConnected) container.textContent = '사영도와 역할 설명을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.';
+    container.textContent = '사영도와 역할 설명을 표시할 수 없습니다. 사영 자료를 확인해 주세요.';
     return false;
   }
 }
 
-export async function selectProjectionTarget(solidId, classId) {
-  const mounted = await mountProjectionSelector();
-  if (!mounted) return false;
-
+export function selectProjectionTarget(solidId, classId) {
   const root = document.getElementById(SELECTOR_ID);
   if (!root) return false;
 
-  root.dispatchEvent(new CustomEvent('projection-target-request', {
+  return root.dispatchEvent(new CustomEvent('projection-target-request', {
+    cancelable: true,
     detail: { solidId, classId }
   }));
-  return true;
 }

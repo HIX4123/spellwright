@@ -125,6 +125,11 @@
           "status": "현재 구상"
         },
         {
+          "title": "현세 이후 · 자연적 대멸종과 환경 재건",
+          "description": "먼 미래의 지구에서 자연적 대멸종이 일어난 뒤 육환신수가 엘로이 문명의 터전을 재건한다.",
+          "status": "대멸종과 재건 채택 / 현세에서 약 6000만 년 후는 후보 · 정확한 연대 미정"
+        },
+        {
           "title": "엘로이 문명 · 약 200만 년",
           "description": "이상낙원은 실제로 장기간 존속하고 마력·순수 회로의 기반이 된다.",
           "status": "현재 설정"
@@ -171,6 +176,7 @@
     "hyundan",
     "bori",
     "martial-lineage",
+    "eloi-civilization",
     "pharos",
     "zoradein",
     "ieumsae"
@@ -406,7 +412,7 @@
         "id": "hero-circuit",
         "title": "사고·회로 전달",
         "era": "1부 프롤로그",
-        "x": 1595,
+        "x": 1680,
         "y": 648,
         "lane": "heroine",
         "href": "#story/wiki/event-prologue"
@@ -611,9 +617,9 @@
         "to": "kai-childhood",
         "lane": "join",
         "kind": "join",
-        "path": "M 1595 610 C 1610 470 1590 310 1535 265",
+        "path": "M 1680 610 C 1680 470 1590 310 1535 265",
         "label": "회로 전달",
-        "labelX": 1655,
+        "labelX": 1710,
         "labelY": 385
       }
     ]

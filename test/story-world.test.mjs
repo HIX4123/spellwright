@@ -1,10 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { isNarrativeData, isWikiIndex, isWikiDocument, renderStoryWorld, storyLocation, linkText } from '../docs/story-world.js';
+import { isNarrativeData, isWikiIndex, isWikiDocument, renderStoryWorld, storyLocation, linkText, wikiTermIds } from '../docs/story-world.js';
 
 const read = async path => JSON.parse(await readFile(new URL('../docs/data/' + path, import.meta.url), 'utf8'));
-const { narrative } = await read('project.json');
+const project = await read('project.json');
+const { narrative } = project;
 const index = await read('wiki/index.json');
 const documents = await Promise.all(index.documents.map(d => read('wiki/' + d.id + '.json')));
 const byId = new Map(documents.map(d => [d.id, d]));
@@ -78,6 +79,43 @@ test('text links are longest-first, do not link to self, and never interpret use
   assert.equal(isWikiDocument({...byId.get('chronology'),flow:{nodes:[],edges:[{}]}},index),false);
 });
 
+test('Korean term links preserve particles, distinguish compounds and include single-character titles', () => {
+  const plain = '카르마와 유마거사, 헨리. 실제로 억제로 삭제로';
+  assert.equal(linkText(plain, index), plain);
+  assert.deepEqual([...wikiTermIds(plain + ' 헨의 엘로이 문명과 카르', index)], ['zero', 'eloi-civilization', 'kar']);
+  assert.match(linkText('카르와의 대화', index), /href="#story\/wiki\/kar">카르<\/a>와의/);
+  assert.match(linkText('제로와 헨', index), /href="#story\/wiki\/zero">제로<\/a>와/);
+  assert.equal(linkText('헨은', index, 'zero'), '헨은');
+  assert.match(page('six-beasts'), /href="#story\/wiki\/zero">헨<\/a>은/);
+  assert.match(page('topos'), /href="#story\/wiki\/zero">헨<\/a>의/);
+  assert.match(page('kanha'), /유마거사 모티프를 가진 <a [^>]*href="#story\/wiki\/rakir">유마<\/a>와/);
+  for (const id of ['martial-lineage', 'eloi-metrology']) assert.match(page(id), /카르마/);
+  assert.doesNotMatch(JSON.stringify([project, ...documents]), /실헨|억헨|삭헨|헨가|아난타과/);
+});
+
+test('the causal loop diagram describes the same four events as its source', () => {
+  const steps = byId.get('causal-loop').sections.find(s => s.kind === 'causal').items;
+  const label = page('causal-loop').match(/<svg[^>]*aria-label="([^"]+)"/)[1];
+  assert.ok(label.includes(steps.map(item => item.title).join(' → ')));
+  assert.doesNotMatch(label, /희생 제안/);
+});
+
+test('the Eloi rebuilding follows the modern era with no fixed date or change to personal time', () => {
+  const chronology = byId.get('chronology');
+  const world = chronology.sections.find(s => s.id === 'worldchronology-0').items;
+  const i = world.findIndex(e => e.title.includes('자연적 대멸종'));
+  assert.match(world[i - 1].title, /1부 · 희생과 종장/);
+  assert.match(world[i + 1].title, /엘로이 문명/);
+  assert.match(world[i].description, /육환신수.*엘로이 문명.*재건/);
+  assert.match(world[i].status, /6000만 년.*후보.*미정/);
+  assert.ok(chronology.related.includes('eloi-civilization'));
+  assert.ok(byId.get('eloi-civilization').related.includes('chronology'));
+  const eloi = narrative.questionGroups.find(group => group.title.startsWith('엘로이'));
+  for (const topic of ['평원의 원형 반경', '자연적 대멸종', '잔디 중심', '영양·수분 보충술', '인간형 내부 해부학']) {
+    assert.ok(eloi.indices.some(index => narrative.unresolved[index].includes(topic)), topic);
+  }
+});
+
 test('old text narrative imports remain valid and escaped, questions remain complete', () => {
   assert.ok(isNarrativeData(undefined));
   assert.ok(isNarrativeData({story:'old', worldbuilding:'old'}));
@@ -114,4 +152,15 @@ test('chronology shows only the original full-width cross-time graph by default'
  assert.doesNotMatch(html,/story-flow-fit|story-fit-|story-flow-expanded|<details class="story-flow-expanded"/);
  for(const node of byId.get('chronology').flow.nodes) assert.ok(html.includes('href="'+node.href+'"'),node.id);
  assert.doesNotMatch(page('kar'),/wiki-article--chronology/);
+});
+
+test('timeline cards leave room for the arrows between events on each lane', () => {
+  const html = page('chronology');
+  const boxes = [...html.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="68"/g)]
+    .map(([, x, y, width]) => ({x:Number(x), y:Number(y), width:Number(width)}));
+  assert.equal(boxes.length, byId.get('chronology').flow.nodes.length);
+  for (const [i,a] of boxes.entries()) for (const b of boxes.slice(i + 1)) {
+    if (a.y === b.y) assert.ok(a.x + a.width < b.x || b.x + b.width < a.x,
+      `timeline overlap at y=${a.y}, x=${a.x} and ${b.x}`);
+  }
 });

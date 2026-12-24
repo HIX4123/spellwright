@@ -1,6 +1,6 @@
 import { escapeHtml, section } from './html.js';
 import { renderMathText } from './wiki-math.js?v=20261208-1';
-import { storyFlow } from './story-flow.js?v=story-flow-original-20261028-1';
+import { storyFlow } from './story-flow.js?v=dashboard-20261224-1';
 
 export function isNarrativeData(n) {
   if (n === undefined) return true;
@@ -77,7 +77,7 @@ function causalLoop(items) {
   if (items?.length !== 4) return '';
   const positions = [[105, 52], [335, 52], [335, 232], [105, 232]];
   return `${section('히로인과 주인공의 인과 고리', '주인공과 히로인의 경험 순서가 다르다')}
-    <figure class="card world-loop"><svg viewBox="0 0 440 300" role="img" aria-label="회로 전달, 미래 재회, 전지와 희생 제안, 히로인의 과거행으로 이어지는 인과 고리. 카르는 회로 합일 순간에 엘린을 살리고자 과거행을 선택한다.">
+    <figure class="card world-loop"><svg viewBox="0 0 440 300" role="img" aria-label="${escapeHtml(items.map(item => item.title).join(' → '))} 순서로 이어지는 인과 고리">
       <defs><marker id="story-loop-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="currentColor"/></marker></defs>
       <g class="world-loop-arrows" marker-end="url(#story-loop-arrow)"><path d="M192 52H242"/><path d="M335 88V189"/><path d="M247 232H197"/><path d="M105 196V95"/></g>
       ${items.map((item, i) => { const [x, y] = positions[i]; return `<g><rect x="${x - 86}" y="${y - 34}" width="172" height="68" rx="12"/>
@@ -152,23 +152,40 @@ export function storyLocation(hash = '', index) {
 }
 
 const wikiHref = id => '#story/wiki/' + id;
-export function linkText(value, index, currentId = '') {
-  // Match plain text before escaping so imported text cannot inject markup or URLs.
+// A name can take a Korean particle or an episode suffix, but not an arbitrary word ending.
+const termEnd = /(?:들|편|전|명)?(?:으로부터|로부터|으로|로|에게서|에게|에서|에|처럼|보다|이나|나|와|과|이|가|을|를|이다|다|이며|지만|이라는|라는|된|한|만)?(?:은|는|의|도|만)?(?![\p{L}\p{N}_])/u;
+function* wikiTermMatches(text, index) {
   const terms = new Map();
   for (const doc of index.documents) {
-    for (const term of [doc.title, ...doc.aliases]) if (term.length > 1 && !terms.has(term)) terms.set(term, doc.id);
+    for (const term of [doc.title, ...doc.aliases]) {
+      if (term && (term === doc.title || term.length > 1) && !terms.has(term)) terms.set(term, doc.id);
+    }
   }
   const pattern = [...terms.keys()].sort((a,b) => b.length-a.length)
     .map(term => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
-  if (!pattern) return escapeHtml(value);
-  let result = '', start = 0;
-  for (const match of String(value).matchAll(new RegExp('(?<![\\p{L}\\p{N}_])(?:' + pattern + ')', 'gu'))) {
-    result += escapeHtml(String(value).slice(start, match.index));
-    const id = terms.get(match[0]), label = escapeHtml(match[0]);
-    result += id === currentId ? label : `<a class="wiki-term" href="${wikiHref(id)}">${label}</a>`;
-    start = match.index + match[0].length;
+  if (!pattern) return;
+  const matches = new RegExp('(?<![\\p{L}\\p{N}_])(?:' + pattern + ')(?=' + termEnd.source + ')', 'gu');
+  for (const match of text.matchAll(matches)) {
+    yield { id: terms.get(match[0]), term: match[0], offset: match.index };
   }
-  return result + escapeHtml(String(value).slice(start));
+}
+
+// Keep the content review dependencies in sync with the links a reader can follow.
+export function* wikiTermIds(value, index) {
+  for (const { id } of wikiTermMatches(String(value), index)) yield id;
+}
+
+export function linkText(value, index, currentId = '') {
+  // Match plain text before escaping so imported text cannot inject markup or URLs.
+  const text = String(value);
+  let result = '', start = 0;
+  for (const { id, term, offset } of wikiTermMatches(text, index)) {
+    result += escapeHtml(text.slice(start, offset));
+    const label = escapeHtml(term);
+    result += id === currentId ? label : `<a class="wiki-term" href="${wikiHref(id)}">${label}</a>`;
+    start = offset + term.length;
+  }
+  return result + escapeHtml(text.slice(start));
 }
 
 function articleLinks(ids, index, list = false) {

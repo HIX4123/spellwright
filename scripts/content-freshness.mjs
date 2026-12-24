@@ -1,8 +1,9 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { resolve, dirname, relative } from 'node:path';
+import { resolve, dirname, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { wikiTermIds } from '../docs/story-world.js';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const MANIFEST = 'docs/data/freshness.json';
@@ -40,10 +41,17 @@ function moduleSources(root, entry, visited = new Set()) {
   visited.add(entry);
   if (!/\.(?:js|mjs)$/.test(entry)) return visited;
   for (const match of read(root, entry).matchAll(/(?:from\s*|import\s*)['"](\.[^'"]+)['"]/g)) {
-    const path = relative(root, resolve(root, dirname(entry), match[1].split('?')[0]));
+    const path = posix.join(posix.dirname(entry), match[1].split('?')[0]);
     moduleSources(root, path, visited);
   }
   return visited;
+}
+
+function* textFields(value) {
+  if (typeof value === 'string') yield value;
+  else if (value && typeof value === 'object') {
+    for (const child of Object.values(value)) yield* textFields(child);
+  }
 }
 
 export function collectPages(root = ROOT) {
@@ -51,8 +59,19 @@ export function collectPages(root = ROOT) {
   const project = json(root, 'docs/data/project.json');
   const pages = {};
   const common = ['docs/index.html', 'docs/styles.css', 'docs/typography-scale.css', 'docs/freshness.js'];
+  // Page-specific assets loaded by index.html outside the app.js import graph.
+  const assets = {
+    systems: ['docs/graph-layout.css', 'docs/stat-tree-ui.js'],
+    projections: ['docs/projection-selector.css', 'docs/projection-features.css',
+      'docs/projection-periodic-table.css', 'docs/projection-feature-guides.css']
+  };
+  const modules = new Map();
+  const inputs = path => {
+    if (!modules.has(path)) modules.set(path, [...moduleSources(root, path)]);
+    return modules.get(path);
+  };
   const add = (id, title, own, refs = []) => {
-    const ownSources = [...new Set(own.flatMap(p => [...moduleSources(root, p)]).concat(common))].sort();
+    const ownSources = [...new Set(own.flatMap(inputs).concat(common))].sort();
     pages[id] = { title, ownSources, sources: [...new Set([...ownSources, ...refs])].sort() };
   };
   const data = names => names.map(n => 'docs/data/' + n + '.json');
@@ -60,7 +79,7 @@ export function collectPages(root = ROOT) {
     systems:['project','relationships','stats','projections'], character:['project','stats','classes'],
     attributes:['project','projections','projection-views'], projections:['projections','projection-views','project'],
     questions:['project'], archive:['project']})) {
-    add(id, id, [...data(names), 'docs/app.js']);
+    add(id, id, [...data(names), 'docs/app.js', ...(assets[id] || [])]);
   }
   for (const element of [...project.elements, {id:'rules', name:'개시 규칙'}]) {
     add('attributes/wiki/' + element.id, element.name,
@@ -68,13 +87,14 @@ export function collectPages(root = ROOT) {
   }
   // Direct references plus actual term mentions also catch documents without a curated related[] link.
   // shortcut: implicit conceptual links still need human review; this is not a semantic consistency proof.
+  const wikiIds = new Set(index.documents.map(entry => entry.id));
   for (const doc of docs) {
-    const text = JSON.stringify(doc.sections) + JSON.stringify(doc.flow || {});
-    const refs = new Set(doc.related || []);
-    for (const entry of index.documents) {
-      if (entry.id !== doc.id && ([entry.title, ...entry.aliases].some(term => term.length > 1 && text.includes(term))
-        || text.includes('"' + entry.id + '"') || text.includes('#story/wiki/' + entry.id))) refs.add(entry.id);
-    }
+    // Use the actual strings so JSON escapes such as \n cannot hide a word boundary.
+    const fields = [...textFields([doc.summary, doc.sections, doc.flow])];
+    const text = fields.join('\n');
+    const refs = new Set([...(doc.related || []), ...fields.filter(id => wikiIds.has(id)), ...wikiTermIds(text, index)]);
+    for (const [, id] of text.matchAll(/#story\/wiki\/([a-z0-9-]+)/g)) if (wikiIds.has(id)) refs.add(id);
+    refs.delete(doc.id);
     const sources = [...refs].map(id => 'docs/data/wiki/' + id + '.json');
     // Cross-domain glossary data can be referenced in narrative prose too.
     if (project.elements.some(e => text.includes(e.name))) sources.push('docs/data/project.json', 'docs/data/projections.json');
@@ -90,7 +110,7 @@ export function collectPages(root = ROOT) {
 export function snapshot(root = ROOT) {
   const pages = collectPages(root);
   const sources = Object.fromEntries([...new Set(Object.values(pages).flatMap(p => p.sources))].sort()
-    .map(path => [path, hash(read(root, path))]));
+    .map(path => [path, hash(read(root, path).replaceAll('\r\n', '\n'))]));
   for (const page of Object.values(pages)) {
     page.fingerprint = hash(JSON.stringify(page.sources.map(path => [path, sources[path]])));
   }
@@ -104,12 +124,10 @@ export function pending(current, saved) {
 }
 
 function sourceTime(root, paths) {
-  const times = paths.map(path => {
-    const dirty = execFileSync('git', ['status','--porcelain','--',path], {cwd:root, encoding:'utf8'}).trim();
-    if (dirty) return new Date().toISOString();
-    return execFileSync('git', ['log','-1','--format=%cI','--',path], {cwd:root, encoding:'utf8'}).trim();
-  }).filter(Boolean).map(s => new Date(s).toISOString());
-  return times.sort().at(-1) || null;
+  const git = (...args) => execFileSync('git', [...args, '--', ...paths], {cwd:root, encoding:'utf8'}).trim();
+  if (git('status', '--porcelain')) return new Date().toISOString();
+  const latest = git('log', '-1', '--format=%cI');
+  return latest ? new Date(latest).toISOString() : null;
 }
 
 export function validate(root = ROOT) {

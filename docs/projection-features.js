@@ -2,8 +2,8 @@ import { escapeHtml } from './html.js';
 import {
   projectVertices,
   projectionEvents
-} from './projection-core.js?v=ponytail-20260928-1';
-import { analyzeProjectionStructure, convexHullIndices, groupedRadiusBands } from './projection-geometry-analysis.js?v=ponytail-20260928-1';
+} from './projection-core.js?v=dashboard-20261224-1';
+import { analyzeProjectionStructure, convexHullIndices, groupedRadiusBands } from './projection-geometry-analysis.js?v=dashboard-20261224-1';
 
 const TAU = Math.PI * 2;
 const ANGLE_TOLERANCE = 0.012;

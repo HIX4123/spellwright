@@ -1,5 +1,5 @@
 import { escapeHtml, section } from './html.js';
-import { formatProjectionSerial, globalProjectionSerialLayout } from './projection-selector.js?v=solid-origins-20261020-1';
+import { formatProjectionSerial, globalProjectionSerialLayout } from './projection-selector.js?v=dashboard-20261224-1';
 
 const ROOT = '#attributes';
 const WIKI = '#attributes/wiki/';
@@ -142,7 +142,7 @@ function rootView(element, projectionReference) {
   const solids = projectionReference?.projectionData?.solids;
   const views = projectionReference?.viewData?.solids;
   if (!Array.isArray(solids) || !Array.isArray(views)) {
-    return '<section id="operators" class="attribute-article-section" tabindex="-1"><h3>${safe(element.name)}의 6대 연산</h3><p>사영도 데이터를 확인하려면 <a href="#projections">Projections</a>를 참조하세요.</p></section>';
+    return `<section id="operators" class="attribute-article-section" tabindex="-1"><h3>${safe(element.name)}의 6대 연산</h3><p>사영도 데이터를 확인하려면 <a href="#projections">Projections</a>를 참조하세요.</p></section>`;
   }
   const solidId = element.id === 'chojo' ? 'octahedron' : 'cube';
   const solid = solids.find(item => item.id === solidId);
