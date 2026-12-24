@@ -9,6 +9,7 @@ import {
   platonicRotationSymmetries,
   projectionBasis,
   projectionMetrics,
+  rotateFrame,
   swipeDirection,
   viewFrame,
   wrapIndex
@@ -335,12 +336,20 @@ test('default class order minimizes the symmetry-aware cyclic rotation path', ()
   }
 });
 
-
-
-
-
-
-
+test('precomputed rotations preserve all 903 original symmetry-reduced distances', () => {
+  const { nodes, distances } = globalProjectionSerialLayout(projections.solids, views.solids);
+  assert.equal(nodes.length, 43);
+  for (const [i, first] of nodes.entries()) {
+    for (let j = i + 1; j < nodes.length; j += 1) {
+      const second = nodes[j];
+      const reference = Math.min(...first.symmetryRotations.map(rotation =>
+        nearestSymmetryEquivalentFrame(rotateFrame(first.frame, rotation), second.frame, second.symmetryRotations).angle
+      ));
+      assert.equal(distances[i][j], reference, first.key + ' / ' + second.key);
+      assert.equal(distances[j][i], reference);
+    }
+  }
+});
 
 test('global projection serials assign all 43 views unique #000-#999 coordinates', () => {
   const layout = globalProjectionSerialLayout(projections.solids, views.solids);

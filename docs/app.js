@@ -506,8 +506,8 @@ function renderProjections() {
     ${section('Projection simulation','정다면체 선택 → 좌우 드래그 · 방향키 · #nnn 사영 번호로 전환')}
     <div id="projectionSimulation"></div>
     <p class="muted">사영 연산자와 관련된 마법 규칙은 <a href="#systems">Systems</a>에서 관리해요.</p>`;
-  mountProjectionPeriodicTable(data.elements);
-  mountProjectionSelector();
+  mountProjectionPeriodicTable(data.elements, projectionReference);
+  mountProjectionSelector(data.elements, projectionReference);
 }
 
 let characterDataPromise;

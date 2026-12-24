@@ -362,8 +362,8 @@ export function renderProjectionPeriodicTable(root, entries, mode = activePeriod
   });
 
   root.querySelectorAll('.projection-periodic-item[data-solid][data-class-id]').forEach(item => {
-    item.addEventListener('click', async () => {
-      const selected = await selectProjectionTarget(item.dataset.solid, Number(item.dataset.classId));
+    item.addEventListener('click', () => {
+      const selected = selectProjectionTarget(item.dataset.solid, Number(item.dataset.classId));
       if (!selected) return;
       document.getElementById('projectionSimulation')?.scrollIntoView({
         behavior: 'smooth',
@@ -373,25 +373,20 @@ export function renderProjectionPeriodicTable(root, entries, mode = activePeriod
   });
 }
 
-export async function mountProjectionPeriodicTable(elements = []) {
+export function mountProjectionPeriodicTable(elements, projectionReference) {
   const root = document.querySelector('#projectionPeriodicTable');
   if (!root) return;
 
-  root.innerHTML = '<div class="card projection-periodic-loading">Projection periodic table 계산 중…</div>';
-
+  if (!projectionReference) {
+    root.innerHTML = '<div class="card projection-periodic-loading is-error">주기율표를 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</div>';
+    return;
+  }
   try {
-    const [projectionResponse, viewResponse] = await Promise.all([
-      fetch('./data/projections.json', { cache: 'no-store' }),
-      fetch('./data/projection-views.json', { cache: 'no-store' })
-    ]);
-    if (!projectionResponse.ok || !viewResponse.ok) throw new Error('Failed to load projection periodic table data');
-
-    const projectionData = await projectionResponse.json();
-    const viewData = await viewResponse.json();
+    const { projectionData, viewData } = projectionReference;
     const entries = buildProjectionPeriodicEntries(projectionData, viewData, elements);
     renderProjectionPeriodicTable(root, entries);
   } catch (error) {
     console.error(error);
-    root.innerHTML = '<div class="card projection-periodic-loading is-error">Projection periodic table을 불러오지 못했습니다.</div>';
+    root.innerHTML = '<div class="card projection-periodic-loading is-error">주기율표를 표시할 수 없습니다. 사영 자료를 확인해 주세요.</div>';
   }
 }

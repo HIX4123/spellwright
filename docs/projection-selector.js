@@ -2,6 +2,7 @@ import { escapeHtml } from './html.js';
 import {
   clamp,
   dragProgress,
+  frameRotationAngle,
   geometryForSolid,
   interpolateFrames,
   nearestSymmetryEquivalentFrame,
@@ -212,33 +213,6 @@ function isProjectionData(value) {
           .every(key => typeof item.role?.[key] === 'string'))));
 }
 
-let selectorDataPromise;
-async function loadSelectorData() {
-  if (!selectorDataPromise) {
-    selectorDataPromise = Promise.all([
-      fetch('./data/project.json', { cache: 'no-store' }),
-      fetch('./data/projections.json', { cache: 'no-store' }),
-      fetch('./data/projection-views.json', { cache: 'no-store' })
-    ]).then(async ([projectResponse, projectionResponse, viewResponse]) => {
-      if (!projectResponse.ok || !projectionResponse.ok || !viewResponse.ok) {
-        throw new Error('Failed to load projection simulation data');
-      }
-      const [project, projectionData, viewData] = await Promise.all([
-        projectResponse.json(),
-        projectionResponse.json(),
-        viewResponse.json()
-      ]);
-      if (!isProjectionData(projectionData)) throw new Error('Invalid projection data');
-      return {
-        elements: project.elements || [],
-        solids: projectionData.solids || [],
-        viewSolids: viewData.solids || []
-      };
-    });
-  }
-  return selectorDataPromise;
-}
-
 export function formatProjectionSerial(serial) {
   return '#' + String(Math.max(0, Math.min(999, Math.round(Number(serial) || 0)))).padStart(3, '0');
 }
@@ -338,16 +312,12 @@ function globalProjectionKey(solidId, classId) {
   return solidId + ':' + classId;
 }
 
-function symmetryReducedFrameDistance(first, second) {
+function symmetryReducedFrameDistance(firstFrames, secondFrames) {
   let best = Infinity;
-  for (const rotation of first.symmetryRotations) {
-    const source = rotateFrame(first.frame, rotation);
-    const candidate = nearestSymmetryEquivalentFrame(
-      source,
-      second.frame,
-      second.symmetryRotations
-    ).angle;
-    if (candidate < best) best = candidate;
+  for (const source of firstFrames) {
+    for (const target of secondFrames) {
+      best = Math.min(best, frameRotationAngle(source, target));
+    }
   }
   return best;
 }
@@ -433,10 +403,13 @@ export function globalProjectionSerialLayout(solids, viewSolids) {
   });
 
   const count = nodes.length;
+  // Reuse the same rotated frames across all pairs involving a class.
+  const equivalentFrames = nodes.map(({ frame, symmetryRotations }) =>
+    symmetryRotations.map(rotation => rotateFrame(frame, rotation)));
   const distances = Array.from({ length: count }, () => Array(count).fill(0));
   for (let first = 0; first < count; first += 1) {
     for (let second = first + 1; second < count; second += 1) {
-      const distance = symmetryReducedFrameDistance(nodes[first], nodes[second]);
+      const distance = symmetryReducedFrameDistance(equivalentFrames[first], equivalentFrames[second]);
       distances[first][second] = distance;
       distances[second][first] = distance;
     }
@@ -1137,10 +1110,10 @@ function createSelector(entries) {
     const solidId = String(event.detail?.solidId || '');
     const classId = Number(event.detail?.classId);
     const entryIndex = entries.findIndex(entry => entry.solid.id === solidId);
-    if (entryIndex < 0 || !Number.isInteger(classId)) return;
+    if (entryIndex < 0 || !Number.isInteger(classId)) return event.preventDefault();
 
     const classIndex = entries[entryIndex].solid.classes.findIndex(item => item.id === classId);
-    if (classIndex < 0) return;
+    if (classIndex < 0) return event.preventDefault();
 
     cancelAnimationFrame(state.animationFrame);
     state.animationFrame = 0;
@@ -1170,34 +1143,37 @@ function createSelector(entries) {
   return root;
 }
 
-export async function mountProjectionSelector() {
+export function mountProjectionSelector(elements, projectionReference) {
   const container = document.getElementById('projectionSimulation');
   if (!container) return false;
   if (container.querySelector(`#${SELECTOR_ID}`)) return true;
 
+  if (!projectionReference) {
+    container.textContent = '사영도와 역할 설명을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.';
+    return false;
+  }
   try {
-    const { elements, solids, viewSolids } = await loadSelectorData();
-    if (!container.isConnected || container.querySelector(`#${SELECTOR_ID}`)) return false;
-    const entries = selectorEntries(elements, solids, viewSolids);
+    const { projectionData, viewData } = projectionReference;
+    if (!isProjectionData(projectionData) || !Array.isArray(viewData?.solids)) {
+      throw new Error('Missing or invalid projection data');
+    }
+    const entries = selectorEntries(elements, projectionData.solids, viewData.solids);
     if (!entries.length) throw new Error('Projection simulation has no complete solid/view entries');
     container.appendChild(createSelector(entries));
     return true;
   } catch (error) {
     console.warn('[projection-selector] failed to mount simulation', error);
-    if (container.isConnected) container.textContent = '사영도와 역할 설명을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.';
+    container.textContent = '사영도와 역할 설명을 표시할 수 없습니다. 사영 자료를 확인해 주세요.';
     return false;
   }
 }
 
-export async function selectProjectionTarget(solidId, classId) {
-  const mounted = await mountProjectionSelector();
-  if (!mounted) return false;
-
+export function selectProjectionTarget(solidId, classId) {
   const root = document.getElementById(SELECTOR_ID);
   if (!root) return false;
 
-  root.dispatchEvent(new CustomEvent('projection-target-request', {
+  return root.dispatchEvent(new CustomEvent('projection-target-request', {
+    cancelable: true,
     detail: { solidId, classId }
   }));
-  return true;
 }
