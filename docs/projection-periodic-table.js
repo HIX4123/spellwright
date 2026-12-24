@@ -14,7 +14,7 @@ import {
   formatProjectionSerial,
   globalProjectionSerialLayout,
   selectProjectionTarget
-} from './projection-selector.js?v=solid-origins-20261020-1';
+} from './projection-selector.js?v=dashboard-20261224-1';
 
 const VERTEX_HULL_TOLERANCE_FACTOR = 4e-5;
 

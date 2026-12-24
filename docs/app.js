@@ -1,12 +1,12 @@
 import { freshnessPageId, freshnessMarkup } from './freshness.js?v=freshness-20261029-1';
 import { escapeHtml, section } from './html.js';
 import { renderMagicTrials } from './magic-trials-view.js?v=magic-trials-20261024-1';
-import { attributeLocation, renderAttributeReference } from './attributes-view.js?v=gochak-rmt-20261024-1';
+import { attributeLocation, renderAttributeReference } from './attributes-view.js?v=dashboard-20261224-1';
 import { resolveSystem } from './system-resolver.mjs?v=20261011';
 import { isNarrativeData, renderStoryWorld, storyLocation, isWikiIndex, isWikiDocument } from './story-world.js?v=dashboard-20261224-1';
 import { CATEGORY_ORDER, buildGraphModel, edgePath, layoutGraph } from './graph-model.mjs?v=stat-panel-20260831-1';
-import { mountProjectionSelector } from './projection-selector.js?v=solid-origins-20261020-1';
-import { mountProjectionPeriodicTable } from './projection-periodic-table.js?v=periodic-grouping-20261020-1';
+import { mountProjectionSelector } from './projection-selector.js?v=dashboard-20261224-1';
+import { mountProjectionPeriodicTable } from './projection-periodic-table.js?v=dashboard-20261224-1';
 import { dashboardViewFromHash, dashboardViewHref } from './dashboard-routing.js?v=attributes-20261020-1';
 
 let freshness = null;

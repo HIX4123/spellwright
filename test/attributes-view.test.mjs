@@ -59,6 +59,14 @@ test('each term has one complete document, anchored headings and related links',
   }
 });
 
+test('operator headings keep the term name when projection data is unavailable', () => {
+  for (const element of project.elements.filter(item => item.rootFramework)) {
+    const html = renderAttributeReference(project, '#attributes/wiki/' + element.id, null);
+    assert.ok(html.includes(`<h3>${element.name}의 6대 연산</h3>`));
+    assert.ok(html.includes('href="#projections"'));
+  }
+});
+
 test('the shared rules own their open questions and resolve to one topic', () => {
   const html = renderAttributeReference(project, '#attributes/wiki/rules');
   assert.ok(html.includes(project.attributeRules.initiation));
