@@ -49,14 +49,25 @@ async function contentRevision(content) {
 }
 
 function isProjectData(value) {
-  return Boolean(value?.project
+  const strings = (item, keys) => keys.every(key => typeof item?.[key] === 'string');
+  return Boolean(strings(value?.project, ['name', 'version', 'phase'])
+    && Array.isArray(value?.priorities) && value.priorities.length
+    && value.priorities.every(p => Number.isInteger(p?.rank) && strings(p, ['title', 'description', 'status']))
     && isNarrativeData(value.narrative)
-    && ['statuses', 'systems', 'elements', 'priorities', 'openQuestions', 'mvp', 'decisions']
+    && ['statuses', 'systems', 'elements', 'openQuestions', 'mvp', 'decisions']
       .every(key => Array.isArray(value[key]))
-    && value.systems.every(system => typeof system?.id === 'string'
-      && typeof system.name === 'string'
-      && Array.isArray(system.dependencies)
-      && (system.statRef === undefined || typeof system.statRef === 'string'))
+    && ['confirmed','review','undecided'].every(id => value.statuses.some(s => s?.id === id))
+    && value.statuses.every(s => strings(s, ['id','label','icon']))
+    && value.mvp.every(row => strings(row, ['item','value']))
+    && value.decisions.every(d => strings(d, ['date','version','title','type','reason']))
+    && value.openQuestions.every(q => typeof q === 'string')
+    && (value.magicTrials === undefined || (Array.isArray(value.magicTrials) && value.magicTrials.every(t => strings(t, ['title','summary']))))
+    && value.systems.every(system => strings(system, ['id','name','status','category'])
+      && Array.isArray(system.dependencies) && system.dependencies.every(id => typeof id === 'string')
+      && (system.statRef === undefined || statsCatalog.has(system.statRef))
+      && (system.senses === undefined || (Array.isArray(system.senses) && system.senses.every(s => strings(s, ['label','definition']))))
+      && (system.previousTerms === undefined || Array.isArray(system.previousTerms)))
+    && new Set(value.systems.map(s => s.id)).size === value.systems.length
     && value.elements.every(element => ['name', 'solid', 'motto', 'loss', 'meaning']
       .every(key => typeof element?.[key] === 'string')
       && Number.isInteger(element.projectionClasses)
@@ -66,6 +77,13 @@ function isProjectData(value) {
       && element.motifIdeas.every(motif => typeof motif === 'string')
       && ['identity', 'attack', 'defense', 'limits'].every(key => typeof element.gameplay?.[key] === 'string'))
     && new Set(value.elements.map(element => element.id)).size === value.elements.length
+    && value.elements.every(({ rootFramework: frame, relationStudy: study }) =>
+      (!frame || (Array.isArray(frame.pairs) && frame.pairs.every(Boolean)))
+      && (!study || (study.philosophy && Array.isArray(study.rmt?.principles)
+        && study.rmt.principles.every(g => Array.isArray(g?.candidates) && g.candidates.every(Boolean))
+        && [study.representation?.details, study.representation?.primitives, study.candidateHistory?.core,
+            study.candidateHistory?.composite, study.candidateHistory?.decisions, study.openQuestions].every(Array.isArray)
+        && study.representation.primitives.every(Boolean))))
     && Array.isArray(value.attributeRules?.sequence)
     && ['initiation', 'adjacency', 'interpretation'].every(key => typeof value.attributeRules?.[key] === 'string')
     && Array.isArray(value.attributeRules?.open));
@@ -105,32 +123,30 @@ async function load() {
   relationships = await relationshipResponse.json();
   statsDocument = JSON.parse(statsSource);
   statsCatalog = new Map((statsDocument.stats || []).map(item => [item.id, item]));
-  if (!isProjectData(remote) || !isRelationshipData(relationships)
-    || remote.systems.some(system => system.statRef && !statsCatalog.has(system.statRef))) {
+  if (!isProjectData(remote) || !isRelationshipData(relationships)) {
     throw new Error('Invalid dashboard data');
   }
   repositoryRevision = await contentRevision(projectSource + '\n' + statsSource);
-  const draft = localStorage.getItem(DRAFT_KEY);
-
-  if (draft) {
-    try {
+  data = remote;
+  try {
+    const draft = localStorage.getItem(DRAFT_KEY);
+    if (draft) {
       const parsed = JSON.parse(draft);
-      data = parsed.revision === repositoryRevision && isProjectData(parsed.data) ? parsed.data : remote;
-      usingLocalDraft = data !== remote;
-      if (data === remote) {
-        localStorage.setItem(STALE_DRAFT_KEY, JSON.stringify(parsed.data || parsed));
+      if (parsed?.revision === repositoryRevision && isProjectData(parsed.data)) {
+        data = parsed.data;
+        usingLocalDraft = true;
+      } else {
+        localStorage.setItem(STALE_DRAFT_KEY, JSON.stringify(parsed?.data ?? parsed));
         localStorage.removeItem(DRAFT_KEY);
       }
-    } catch {
-      data = remote;
-      localStorage.removeItem(DRAFT_KEY);
     }
-  } else {
-    data = remote;
+  } catch {
+    // Keep the original intact, even if a second copy exceeds the storage quota.
+    $('#saveBtn').disabled = true;
+    toast('초안을 읽거나 백업하지 못해 덮어쓰기를 차단했습니다. 기존 초안은 보존됩니다.');
   }
 
-  $('#projectName').textContent = data.project.name;
-  $('#version').textContent = `${data.project.version} · ${data.project.phase}`;
+  renderHeader();
   currentView = dashboardViewFromHash(location.hash);
   renderNav();
   render();
@@ -146,6 +162,11 @@ async function load() {
     };
     document.querySelector('.sidebar-footer').prepend(btn);
   }
+}
+
+function renderHeader() {
+  $('#projectName').textContent = data.project.name;
+  $('#version').textContent = `${data.project.version} · ${data.project.phase}`;
 }
 
 function renderNav() {
@@ -555,14 +576,14 @@ function renderArchive() {
   $('#decisionForm').onsubmit = e => {
     e.preventDefault();
     data.decisions.unshift({
-      date:new Date().toISOString().slice(0,10),
+      date:todayKST(),
       version:data.project.version,
       title:$('#dTitle').value,
       type:$('#dType').value,
       reason:$('#dReason').value
     });
     markDirty();
-    renderArchive();
+    render();
   };
   bindSystemCards();
 }
@@ -636,6 +657,10 @@ function openEditor(id) {
   dialog.showModal();
 }
 
+for (const cancel of dialog.querySelectorAll('button[value="cancel"]')) {
+  cancel.onclick = () => dialog.close();
+}
+
 $('#editorForm').addEventListener('submit', e => {
   e.preventDefault();
   const item = data.systems.find(x=>x.id===$('#editId').value);
@@ -649,15 +674,19 @@ $('#editorForm').addEventListener('submit', e => {
   }
   item.category = $('#editCategory').value.trim();
   item.lastModified = $('#editVersion').value.trim() || data.project.version;
-  item.lastModifiedAt = new Date().toLocaleDateString('sv-SE');
+  item.lastModifiedAt = todayKST();
   markDirty();
   dialog.close();
   render();
 });
 
+function todayKST() {
+  return new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' });
+}
+
 function markDirty() {
   usingLocalDraft = true;
-  data.project.updatedAt = new Date().toLocaleDateString('sv-SE');
+  data.project.updatedAt = todayKST();
   dirty = true;
   $('#saveBtn').textContent = 'Save local draft *';
 }
@@ -671,7 +700,13 @@ function toast(message) {
 }
 
 $('#saveBtn').onclick = () => {
-  localStorage.setItem(DRAFT_KEY, JSON.stringify({ revision: repositoryRevision, data }));
+  if (!data || $('#saveBtn').disabled) return;
+  try {
+    localStorage.setItem(DRAFT_KEY, JSON.stringify({ revision: repositoryRevision, data }));
+  } catch {
+    toast('저장 공간을 확인하거나 Export JSON으로 초안을 보관하세요.');
+    return;
+  }
   dirty = false;
   $('#saveBtn').textContent = 'Save local draft';
   toast('Saved as local draft');
@@ -692,13 +727,23 @@ $('#importInput').onchange = async e => {
   try {
     const imported = JSON.parse(await file.text());
     if (!isProjectData(imported)) throw new Error('Invalid project data');
+    const previous = data;
     data = imported;
+    try {
+      render();
+    } catch (error) {
+      data = previous;
+      render();
+      throw error;
+    }
     markDirty();
-    renderNav();
-    render();
+    renderHeader();
+    if (currentView !== 'story') renderFreshness();
     toast('Imported — save as local draft or commit JSON');
   } catch {
-    toast('Invalid JSON');
+    toast('프로젝트 JSON을 확인하세요. 기존 데이터를 유지했습니다.');
+  } finally {
+    e.target.value = '';
   }
 };
 
@@ -720,4 +765,4 @@ window.addEventListener('beforeunload',e=>{
   }
 });
 
-load();
+await load();
