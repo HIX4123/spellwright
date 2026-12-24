@@ -5,11 +5,11 @@ import {
   projectionEvents,
   projectionScreenTransform,
   viewFrame
-} from './projection-core.js?v=ponytail-20260928-1';
+} from './projection-core.js?v=dashboard-20261224-1';
 import {
   analyzeProjectionStructure,
   convexHullIndices
-} from './projection-geometry-analysis.js?v=ponytail-20260928-1';
+} from './projection-geometry-analysis.js?v=dashboard-20261224-1';
 import {
   formatProjectionSerial,
   globalProjectionSerialLayout,

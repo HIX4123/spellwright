@@ -14,10 +14,10 @@ import {
   swipeDirection,
   viewFrame,
   wrapIndex
-} from './projection-core.js?v=minimal-symmetry-rotation-20261002-2';
-import { analyzeProjectionStructure } from './projection-geometry-analysis.js?v=ponytail-20260928-1';
-import { renderProjectionFeatureTags } from './projection-features.js?v=ponytail-20260928-1';
-import { mountProjectionFeatureGuides, updateProjectionFeatureGuides } from './projection-feature-guides.js?v=audit-20261019-1';
+} from './projection-core.js?v=dashboard-20261224-1';
+import { analyzeProjectionStructure } from './projection-geometry-analysis.js?v=dashboard-20261224-1';
+import { renderProjectionFeatureTags } from './projection-features.js?v=dashboard-20261224-1';
+import { mountProjectionFeatureGuides, updateProjectionFeatureGuides } from './projection-feature-guides.js?v=dashboard-20261224-1';
 
 const SELECTOR_ID = 'projectionSelectorPrototype';
 const TAU = Math.PI * 2;

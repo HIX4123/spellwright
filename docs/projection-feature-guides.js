@@ -1,5 +1,5 @@
-import { projectionScreenTransform } from './projection-core.js?v=ponytail-20260928-1';
-import { analyzeProjectionStructure, convexHullIndices } from './projection-geometry-analysis.js?v=ponytail-20260928-1';
+import { projectionScreenTransform } from './projection-core.js?v=dashboard-20261224-1';
+import { analyzeProjectionStructure, convexHullIndices } from './projection-geometry-analysis.js?v=dashboard-20261224-1';
 
 const activeGuideByRoot = new WeakMap();
 const guideByRoot = new WeakMap();

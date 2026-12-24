@@ -14,19 +14,27 @@ test('changed JSON schema cannot be loaded with a stale cached module', () => {
   assert.match(app, /story-world\.js\?v=[\w-]+/);
   assert.doesNotMatch(index, /app\.js\?v=cache-schema-fix-20261011-3/);
   assert.doesNotMatch(app, /story-world\.js\?v=cache-schema-fix-20261011-3/);
-  assert.match(index, /styles\.css\?v=freshness-20261029-1/);
-  assert.match(app, /dashboard-routing\.js\?v=attributes-20261020-1/);
-  assert.match(app, /attributes-view\.js\?v=gochak-rmt-20261024-1/);
-  // A stale periodic-table module keeps importing the previous serial mapper even
-  // when the main entrypoint is refreshed. Guard the full nested cache chain.
-  assert.match(index, /app\.js\?v=freshness-20261029-1/);
-  assert.match(app, /projection-periodic-table\.js\?v=periodic-grouping-20261020-1/);
-  assert.match(index, /projection-periodic-table\.css\?v=periodic-grouping-20261020-1/);
+  assert.doesNotMatch(index, /app\.js\?v=(?:freshness-20261029-1|wiki-table-20261208-2)/);
+  // Browsers cache modules by URL. Every route to the same shared renderer
+  // needs the same version, even if the version names change next release.
+  const version = (source, file) => {
+    const ref = source.split('./' + file + '?v=')[1];
+    assert.ok(ref, file + ' needs a cache version');
+    assert.match(ref, /^[\w-]+['"]/);
+    return ref.split(/['"]/)[0];
+  };
+  for (const asset of ['styles.css', 'projection-periodic-table.css', 'graph-layout.css', 'stat-tree-ui.js']) version(index, asset);
+  for (const module of ['dashboard-routing.js', 'attributes-view.js', 'projection-periodic-table.js']) version(app, module);
   const periodic = read('projection-periodic-table.js');
-  assert.match(periodic, /projection-selector\.js\?v=solid-origins-20261020-1/);
-  assert.match(app, /projection-selector\.js\?v=solid-origins-20261020-1/);
-  assert.match(read('attributes-view.js'), /projection-selector\.js\?v=solid-origins-20261020-1/);
-  assert.doesNotMatch(app, /projection-periodic-table\.js\?v=audit-20261019-1/);
+  const selector = read('projection-selector.js');
+  const entryVersion = version(app, 'projection-selector.js');
+  assert.notEqual(entryVersion, 'solid-origins-20261020-1');
+  for (const source of [periodic, read('attributes-view.js')]) {
+    assert.equal(version(source, 'projection-selector.js'), entryVersion);
+  }
+  for (const source of [periodic, read('projection-features.js'), read('projection-feature-guides.js'), read('projection-geometry-analysis.js')]) {
+    assert.equal(version(source, 'projection-core.js'), version(selector, 'projection-core.js'));
+  }
   assert.equal(JSON.parse(read('data/wiki/kar.json')).sections.find(s => s.id === 'kaidesignstages-0').items.length, 4);
   assert.match(story, /kaiDesignStages/);
   assert.equal('worldbuilding' in project.narrative, false);

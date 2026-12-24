@@ -1,32 +1,33 @@
 {
   "schemaVersion": 1,
   "sources": {
-    "docs/app.js": "a76cf1cbdb02a564e0107f63ed2ba543f7514fb0f8d201d1548cef72a9826174",
-    "docs/attributes-view.js": "d965826baefb4c21986ff36456adac02362903616c723c22800c61837869fa88",
+    "docs/app.js": "53550d0a2bbb8eccd9e80139d814ddc85fa2a236eea8c6b567377f8a604f3b26",
+    "docs/attributes-view.js": "cfd2cbca1b1864ddc505edfd5bb9491dc6c958b82aead7c934b60badaaf1ae95",
     "docs/dashboard-routing.js": "41abea42bb51b5e25599effa6106b0f297c094b1ec0ab765f57f60bf3a5de817",
     "docs/data/classes.json": "ce7c33d41cd1ec674d22362d26bab1ca4b280649b8fbef871ed5281a8ef6b659",
-    "docs/data/project.json": "9db7ee0511440ef0f658205ec0ade09b86c0f85ddb07d7d1aacc58fa36a1e26c",
+    "docs/data/project.json": "c967f7103f3cfcdfd49fef657786d502227f82b809dd60df5c671a046f80c35e",
     "docs/data/projection-views.json": "bcfd3decedd23e625a87af65b95b09a4bc3a47cc140a5d111d3cf51c3db89778",
     "docs/data/projections.json": "50fef9c7e8333102d84f70b191c595de74d1342927c785f1f2d4ca39761ad4f8",
     "docs/data/relationships.json": "5220e31d69d5a19e445f19f290c9f7a8be02a228a51bf108795d01c269e0eab0",
     "docs/data/stats.json": "b1855e4a052ccfaa9ed823649f517e03cd78a1751b78be71edd8e4ae2ea8c02e",
     "docs/data/wiki/aion.json": "e660b390f246a1a6eedbe31465ff68de07e2fdb27c80d28d2d2f8bbf788353af",
     "docs/data/wiki/ascension.json": "bde9b3a66b1077f214c9e83fbb1a8e385e29be6ec5ab0ba7df0a6296dfea1185",
-    "docs/data/wiki/beast-war.json": "6a221196e44bbf161ad0e7770f913c3a92ebc15ccdc4bcfb04c97a92faccdb62",
+    "docs/data/wiki/beast-war.json": "30a94efad847e9632d52b5d8b42f5bb1338e05eaad13849ca79d72fc3b8a90c3",
     "docs/data/wiki/bori.json": "d2462f574a71433415ac1db28efcb00eea8e0432b0b6e1cb154d51365bff7299",
     "docs/data/wiki/causal-loop.json": "3b48fcdef2bef6c5f3a6bab27a010460f2941e84da025fce5777335c6bbfbb53",
-    "docs/data/wiki/chronology.json": "f457c48cb6d99e3e97c0bf8f2dc85b3d18814bb33221ddacc900c0b624c7c435",
-    "docs/data/wiki/chronos.json": "6eaab4259764a4c5ceeace6bcecc2240da7426da4d5224a7f1033f6dddd4e6da",
+    "docs/data/wiki/chronology.json": "c84580c4d67ad288c3f7c5d991ba05ef8cfd7a72db2c6f22f0aeffe5b80aa733",
+    "docs/data/wiki/chronos.json": "f0c4484884bed9b08450a3b6a704ec51f0d2b2ed47dc8c087c85494988511a7e",
     "docs/data/wiki/circuit-loss.json": "35fc102731ead4d29870a06a0821198c0c99d4a4fb84f11dfa28f7df2bcd8482",
     "docs/data/wiki/circuits.json": "fe07f701d19cf31b25fda83fe89d0ac00413ca81f9bb2f944963d8ebba0fc417",
-    "docs/data/wiki/constraints.json": "9f18a670edb9aa1204914989da81c38a09783e1765cb489693266ca1ec010e92",
+    "docs/data/wiki/constraints.json": "1b32c19493bdff1f5edc27e6f3562ac5c0d3ee1b947e24568c53536d66c3900a",
     "docs/data/wiki/craft.json": "c4a280e899b6e8b01b5e7a6f655a14c8cb05d7bc507ab678c22a7d1e7c2b9bfc",
     "docs/data/wiki/creative-references.json": "237c9286957fc3be9bef37815a9f2536e9c30342dcd71dfa90c379cc2afc6371",
     "docs/data/wiki/divinity.json": "92900f4a006a482312b578e53ea7d52fb470584fec23a7d5c4c2d189911760f1",
     "docs/data/wiki/dualization.json": "292e679750310cbdaa00003442b087fec86cdc9ac4e5c422b627a7b981320ba1",
-    "docs/data/wiki/elin.json": "2f3c3b4bcdd0db7762f325e7bb179fddff3d77c9083fc0371489ba89537cbd16",
-    "docs/data/wiki/eloi-civilization.json": "05733b11be94eb03f5cc61166aaaaeb8929f61a1858cc92e8909c5487be1a8d2",
-    "docs/data/wiki/eloi.json": "13b150087742c40896de3975c41d1265476dd15234480243762af1277e09b0f4",
+    "docs/data/wiki/elin.json": "4957855a09ad00a93bd496634207d5d3400d64384f4e9148e172bc024d258c29",
+    "docs/data/wiki/eloi-civilization.json": "d6f087c795be41f2a2c90d0b8bddd39b54018a1aaa1a13c1f0b9a0985bfdd307",
+    "docs/data/wiki/eloi-metrology.json": "46c981353a603ba85c5ae6b80d31f84e3e139ca268e85bc502a213048d0bdb5a",
+    "docs/data/wiki/eloi.json": "781426a96dab0f527cd0696813489b518b003b0fa594b65f51bef0d4b47d5709",
     "docs/data/wiki/event-aftermath.json": "53e533802477f7d36e5a0b49c785ad499803b74d671a951f9e8052eacc337257",
     "docs/data/wiki/event-alley.json": "bfbec9624f34fabf0facaa1d40c7cbfd2c58e46c9c45c3e4db0825d8027407c9",
     "docs/data/wiki/event-chronos-battle.json": "9e3df158f89504f40278ca89aaba1bad7c3b3862cd22e6acf7d66f45359d744c",
@@ -56,7 +57,7 @@
     "docs/data/wiki/fake-boss.json": "3045cf86402af9dc225344f4cf5a7c888afc28a501b51393aba11f3e4eeb25b2",
     "docs/data/wiki/hyundan.json": "92529b6d79d64a800c37292617a5ecaf27967dfa406018302f964465b76229f3",
     "docs/data/wiki/ieumsae.json": "780453bd95756de9ddead5855ba7743b416c4bd717b75aace7c7828659a6fc2d",
-    "docs/data/wiki/index.json": "f20a589f87e82922a80309dbdb472e33312304c48148c55f14dd0fafc42833cd",
+    "docs/data/wiki/index.json": "48ac882868c47254cbed0007e234c3a32bff0ea963843b130985451f030b1dfc",
     "docs/data/wiki/kanha.json": "69c7c5fadb7f515304c939e4fcac52ee1a406a5f393e1e39896c03d8e7cf83f4",
     "docs/data/wiki/kar-domain.json": "88d1570cf911dcbb7ba5c71b78f74f7f3c4139503bf1c481a45b9ac5b2aa6fbc",
     "docs/data/wiki/kar-duality.json": "bad4cc0f2ec816b01610ce9fe15a10f876eb6dfaa80235ad644b73df8279c192",
@@ -82,25 +83,32 @@
     "docs/data/wiki/toma.json": "7db02a03ed0534e59e4822863df66dd30d3f6facf51967eaa91e9fc97c34c8c9",
     "docs/data/wiki/topos.json": "3975961239ac267a9b697e4ad3e961247cb94e80348ce61c0a69fb5cccb0092e",
     "docs/data/wiki/ur.json": "f280060cb7c4ffed40263f277b46a1ae83ca8ec69582e29317f7277d3648bedb",
-    "docs/data/wiki/zero.json": "256276cac55a12840e330ad9ad03b97140859f658b6aa7585eb62f70819312dc",
+    "docs/data/wiki/zero.json": "a1719f353fcccdb0779c41a1d5fb0b40e3bbb1f7c76cfd77fe531c59321efba4",
     "docs/data/wiki/zoradein.json": "17b859d7dbf1bafc59581a3b8d7600121d20af0cbae6f79c784a49d6c53459cc",
     "docs/freshness.js": "3ecf9adc679247fc37bc56c6bf83f1d7338c204f3d66f0d07363b37f3ce2acd2",
+    "docs/graph-layout.css": "bf72e85f7e1c37ffdede39d19f2eca0115f7fe81a2fff2c0258d1a19429a1754",
     "docs/graph-model-core.mjs": "bf9d2ae7d0bfbfec5ffef99969bfa6bfe576ff0a6942a58f03035fc231840361",
-    "docs/graph-model.mjs": "dae502406c733b0ce05685222b969a7d44a48d9a81a830f0f04a2f50ab5d9c3a",
+    "docs/graph-model.mjs": "e5914bd6ec3b84bc1d490bc1faa819ac6e589f6aa4421df1f7ba98d83687731b",
     "docs/html.js": "d3fd269b0b495bef15e0db5969d7cee2abfce5a8529c9000f8b856119e0afe71",
-    "docs/index.html": "3dfea14d01cba540dd2ecb8a82befc9aba7284edeb09f1ce913db159cd5e61a7",
+    "docs/index.html": "dffc6cad78daf67e69fca9b5890294b59c70e331aa1c75708dca3b3a70c68832",
     "docs/magic-trials-view.js": "50b96698f7d03dc0beeee35f63d8a4cae61ce646f3a09585dbe6cf4c3037262b",
     "docs/projection-core.js": "9c48e2b0e97f0687522406a027e6db858e0d18da319e3acf49646779de4be419",
-    "docs/projection-feature-guides.js": "9bbfbec1dc36bb34828899a29df54d5d32266cd4d03a8f005020401f67a5fe59",
-    "docs/projection-features.js": "8ab0f5c9ca1174e6302744336a7c4cd2b50566c614d392550e2d0f48f4c0f432",
-    "docs/projection-geometry-analysis.js": "8bf1c096784c1add69d5f415147ee9901abf7b6725657fff128ba8d0695c92fe",
-    "docs/projection-periodic-table.js": "944578ee6d910122a16ba38c3b9d452b39b56802cbd6978f1f3566ead3d9342e",
-    "docs/projection-selector.js": "2fbbd3be5508e5881c24f88b04081879c2d3bbffcc49471a09ccc2f65055fba6",
-    "docs/story-flow.js": "803138532f8392c8fb5152f7f4a22e0e4e274ea4bf7e5c2888b1ff059a82656f",
-    "docs/story-world.js": "68dc8e84ad83c077f931149879f81cdfe2f86c5e805ff7c6594722f69ae6a1a5",
+    "docs/projection-feature-guides.css": "63aba8c66e7fc70a2b8c6461738584e610f31f99610e8fee898d3024529af1cb",
+    "docs/projection-feature-guides.js": "391a504adc99f6efebc43044c6c8d3fbbe053ba47cd9bd462547f8bc89eec808",
+    "docs/projection-features.css": "863a4df309ebcd34179e851ee02f63dfa26d517389e7c82df98c1b9562c422fc",
+    "docs/projection-features.js": "ce523200cdf635b52d1e5b205e43038e7312761b21e9e65a3bc2d419aeef242d",
+    "docs/projection-geometry-analysis.js": "e53dc191c787f22ffb1ab40128451310a9156ca4b8bfbb5e8b2b15daadbce6e7",
+    "docs/projection-periodic-table.css": "ae18e03c06faab18a70c42c83f95a7fa4e2e40ddcef018d5d9d6420440ae5399",
+    "docs/projection-periodic-table.js": "e5ac3dda6661d5806fac89501603a8265b7360237cab07e548fae128817d2943",
+    "docs/projection-selector.css": "4c7440ee511436eaadd6d4795b604496ddf1af242f07a1a47bafbbbd4c84c3d0",
+    "docs/projection-selector.js": "7165a5c3e3daaf1b9712228dfc470139358abe824657b83a4f78a31fd7fa4eb3",
+    "docs/stat-tree-ui.js": "294f17c767dd5e22bf28c1b1d2a0003297398386fa29dabe01c8eb2a61dfa0c3",
+    "docs/story-flow.js": "cb2aa9499963bb3672188eb1aed8997f267987b1720cf4434910006ea860df4b",
+    "docs/story-world.js": "f014f3dc0315c427af613b4c2b0c7a9a4f1cf7419293dde4c4a0e6280752cbb9",
     "docs/styles.css": "9a35dddbc0968d6af17140eb55b4cf2ca36cd43035947d4a10e6f1890a6e9b17",
     "docs/system-resolver.mjs": "e9ed583eb5b33902e983a2f5e4bdf269a24409cd795760f264af9f8f15fbaa03",
-    "docs/typography-scale.css": "127c44581f14009f1f414078a32e6a1102a724523de7dd71e1c348e615bc9566"
+    "docs/typography-scale.css": "127c44581f14009f1f414078a32e6a1102a724523de7dd71e1c348e615bc9566",
+    "docs/wiki-math.js": "59fb4233d3840fda6b6e2662a36a8672d471b3c806b543e7a7d186627f8be329"
   },
   "pages": {
     "overview": {
@@ -126,7 +134,8 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -149,12 +158,13 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "bff324b8cc611af175ff7d5d7f84264dafc4beae7c6e615ac1d6f6be498d7557",
-      "updatedAt": "2026-12-07T03:42:29.331Z",
-      "reviewedAt": "2026-12-07T03:42:29.405Z",
-      "reviewNote": "개요의 1부 줄기는 카르의 합류부터 다루므로, 그 이전 유마의 계승과 창단 동기는 위키에 둔다."
+      "fingerprint": "996c805317839f9866e1c3f12fa2197fdea05f2456777442d2177890578af823",
+      "updatedAt": "2026-12-24T03:50:07.394Z",
+      "reviewedAt": "2026-12-24T03:50:07.395Z",
+      "reviewNote": "개요의 행동경제 우선순위, MVP 세 속성의 16개 후보, 전체 43종 집계를 대조했다. 잘못된 우선순위가 든 초안을 거부한 뒤 다시 불러오는 검사도 통과했다."
     },
     "story": {
       "title": "story",
@@ -180,7 +190,8 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -203,6 +214,7 @@
         "docs/data/wiki/dualization.json",
         "docs/data/wiki/elin.json",
         "docs/data/wiki/eloi-civilization.json",
+        "docs/data/wiki/eloi-metrology.json",
         "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-aftermath.json",
         "docs/data/wiki/event-alley.json",
@@ -277,12 +289,13 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "807ca3ff6457bdb80c470e128936e203aaf60d989b7eeb7cb7ad85a2aabcb01f",
-      "updatedAt": "2026-12-07T03:42:29.564Z",
-      "reviewedAt": "2026-12-07T03:42:29.652Z",
-      "reviewNote": "유마의 새 요약과 기존 표제어 ID를 대조하고, 창단 배경이 이음새와 세계 연대기에서 확인되는 것을 검토."
+      "fingerprint": "18060aa1c5f04c179e96ef0a56330e0ffcf04e8f5bc547ef2efb132fe65b3840",
+      "updatedAt": "2026-12-24T03:50:10.561Z",
+      "reviewedAt": "2026-12-24T03:50:10.563Z",
+      "reviewNote": "위키 74건의 목차·요약·이전 주소와 실제 문서 연결을 검증했다. 카르마·유마거사의 오연결을 제거하고 한 글자 표제어 헨을 연결했다."
     },
     "systems": {
       "title": "systems",
@@ -295,6 +308,7 @@
         "docs/data/relationships.json",
         "docs/data/stats.json",
         "docs/freshness.js",
+        "docs/graph-layout.css",
         "docs/graph-model-core.mjs",
         "docs/graph-model.mjs",
         "docs/html.js",
@@ -306,11 +320,13 @@
         "docs/projection-geometry-analysis.js",
         "docs/projection-periodic-table.js",
         "docs/projection-selector.js",
+        "docs/stat-tree-ui.js",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -321,6 +337,7 @@
         "docs/data/relationships.json",
         "docs/data/stats.json",
         "docs/freshness.js",
+        "docs/graph-layout.css",
         "docs/graph-model-core.mjs",
         "docs/graph-model.mjs",
         "docs/html.js",
@@ -332,16 +349,18 @@
         "docs/projection-geometry-analysis.js",
         "docs/projection-periodic-table.js",
         "docs/projection-selector.js",
+        "docs/stat-tree-ui.js",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "c78a4eb17308ffe1a201d0e2fb8574c8b5bdf2a61913f3d537007ce415aa9660",
-      "updatedAt": "2026-12-07T03:42:29.806Z",
-      "reviewedAt": "2026-12-07T03:42:29.897Z",
-      "reviewNote": "project.json 변경은 서사 질문 두 항목에 한정. 전투 시스템 데이터에 영향 없음."
+      "fingerprint": "14dda1c610ddac5afee924d4b3de769996b9e8a687b0f6ade1672f90ec7f2d92",
+      "updatedAt": "2026-12-24T03:50:08.027Z",
+      "reviewedAt": "2026-12-24T03:50:08.029Z",
+      "reviewNote": "전체 관계도에서 보조 간선 세 개가 5대속성과 카르마 카드를 피하도록 수정했다. 카테고리별 배치와 마법 재현 9건을 확인했다."
     },
     "character": {
       "title": "character",
@@ -368,7 +387,8 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -393,12 +413,13 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "435d6db0e14d9520c4e0ed3f07e3944669a8e8aa47ccebdd5935a2702342665c",
-      "updatedAt": "2026-12-07T03:42:30.016Z",
-      "reviewedAt": "2026-12-07T03:42:30.092Z",
-      "reviewNote": "project.json 변경은 서사 질문 두 항목에 한정. 유마의 스탯과 직업은 기존 미정 상태 유지."
+      "fingerprint": "2904ec24be2cb75566208b4556253a540d88e87532e130f6658b1838e97b57e9",
+      "updatedAt": "2026-12-24T03:50:08.749Z",
+      "reviewedAt": "2026-12-24T03:50:08.752Z",
+      "reviewNote": "체력부터 잠재력까지 7개 스탯의 단일 원본과 15개 일반 직업, 특수 직업 기재의 구분을 대조했다. 스탯 패널의 순서는 그대로다."
     },
     "attributes": {
       "title": "attributes",
@@ -425,7 +446,8 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -450,12 +472,13 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "1f261f972354f6831a5bb7f7ab1cfb96ae5d2335a3bfe1152fdafe65f6dc8b9b",
-      "updatedAt": "2026-12-07T03:42:30.219Z",
-      "reviewedAt": "2026-12-07T03:42:30.310Z",
-      "reviewNote": "project.json 변경은 서사 질문 두 항목에 한정. 계통·각인 규칙에는 변경 없음."
+      "fingerprint": "083b236e6615adc6c721fbe2382044890c1df7484f9be7889c6af96f335acb4b",
+      "updatedAt": "2026-12-24T03:50:11.222Z",
+      "reviewedAt": "2026-12-24T03:50:11.225Z",
+      "reviewNote": "색인 다섯 표제어의 정다면체와 4·6·6·14·13종 합계 43종 및 공통 개시 규칙 링크를 확인했다."
     },
     "projections": {
       "title": "projections",
@@ -473,16 +496,21 @@
         "docs/index.html",
         "docs/magic-trials-view.js",
         "docs/projection-core.js",
+        "docs/projection-feature-guides.css",
         "docs/projection-feature-guides.js",
+        "docs/projection-features.css",
         "docs/projection-features.js",
         "docs/projection-geometry-analysis.js",
+        "docs/projection-periodic-table.css",
         "docs/projection-periodic-table.js",
+        "docs/projection-selector.css",
         "docs/projection-selector.js",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -498,21 +526,26 @@
         "docs/index.html",
         "docs/magic-trials-view.js",
         "docs/projection-core.js",
+        "docs/projection-feature-guides.css",
         "docs/projection-feature-guides.js",
+        "docs/projection-features.css",
         "docs/projection-features.js",
         "docs/projection-geometry-analysis.js",
+        "docs/projection-periodic-table.css",
         "docs/projection-periodic-table.js",
+        "docs/projection-selector.css",
         "docs/projection-selector.js",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "1f261f972354f6831a5bb7f7ab1cfb96ae5d2335a3bfe1152fdafe65f6dc8b9b",
-      "updatedAt": "2026-12-07T03:42:30.432Z",
-      "reviewedAt": "2026-12-07T03:42:30.521Z",
-      "reviewNote": "회로의 가문 계승만 채택. 유마의 계통과 사영 연산을 새로 배정하지 않음."
+      "fingerprint": "26369381c17d43516128f4dde7d5e87524c5784bc1b212d14acb1fd45ee08d3e",
+      "updatedAt": "2026-12-24T03:50:15.618Z",
+      "reviewedAt": "2026-12-24T03:50:15.620Z",
+      "reviewNote": "전역 번호 43개 검색과 확정 16종·가설 27종의 표시, 초안 명칭 공유, 최적화 후 거리 903쌍의 보존을 검증했다."
     },
     "questions": {
       "title": "questions",
@@ -537,7 +570,8 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -560,6 +594,7 @@
         "docs/data/wiki/dualization.json",
         "docs/data/wiki/elin.json",
         "docs/data/wiki/eloi-civilization.json",
+        "docs/data/wiki/eloi-metrology.json",
         "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-aftermath.json",
         "docs/data/wiki/event-alley.json",
@@ -633,12 +668,13 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "315a4e1571d9e72169fb53104b37f0276dc4ef5c7f0cc3c206348ab0613633ec",
-      "updatedAt": "2026-12-07T03:42:30.653Z",
-      "reviewedAt": "2026-12-07T03:42:30.770Z",
-      "reviewNote": "회로의 출처와 창단 협력 동기를 반영. 양도자·시기·방식과 창단 계기 사건은 질문으로 유지."
+      "fingerprint": "74e5c3fe3597575fc9d8cb48231a50c5646458a8ba3fd5f974981376bf82977a",
+      "updatedAt": "2026-12-24T03:50:09.350Z",
+      "reviewedAt": "2026-12-24T03:50:09.352Z",
+      "reviewNote": "엘로이 질문 67~71번을 배정해 서사 질문 72건이 한 번씩 표시된다. 시스템 질문 27건 및 새 미분류 초안의 표시도 확인했다."
     },
     "archive": {
       "title": "archive",
@@ -663,7 +699,8 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/app.js",
@@ -686,12 +723,13 @@
         "docs/story-world.js",
         "docs/styles.css",
         "docs/system-resolver.mjs",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "bff324b8cc611af175ff7d5d7f84264dafc4beae7c6e615ac1d6f6be498d7557",
-      "updatedAt": "2026-12-07T03:42:30.927Z",
-      "reviewedAt": "2026-12-07T03:42:31.032Z",
-      "reviewNote": "기존 결정 로그와 이번 인물 위키 채택 내용 사이에 충돌 없음."
+      "fingerprint": "996c805317839f9866e1c3f12fa2197fdea05f2456777442d2177890578af823",
+      "updatedAt": "2026-12-24T03:50:09.949Z",
+      "reviewedAt": "2026-12-24T03:50:09.951Z",
+      "reviewNote": "결정 24건과 폐기된 시스템을 확인했다. 첫 결정 추가 직후 초안 표시와 KST 자정 날짜를 검사했다."
     },
     "attributes/wiki/haeri": {
       "title": "해리",
@@ -727,10 +765,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
-      "updatedAt": "2026-12-07T03:42:31.176Z",
-      "reviewedAt": "2026-12-07T03:42:31.245Z",
-      "reviewNote": "해리의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
+      "fingerprint": "14eafcb5a785f0b2f5966591ac74e95d13ef2d0ae647dca7f3d2da40be9f46af",
+      "updatedAt": "2026-12-24T03:50:11.895Z",
+      "reviewedAt": "2026-12-24T03:50:11.897Z",
+      "reviewNote": "내재·외재와 성립·배제의 네 조합이 정립 #000, 분화 #598, 수용 #516, 절연 #599의 확정 연산과 일치한다."
     },
     "attributes/wiki/soeoe": {
       "title": "소외",
@@ -766,10 +804,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
-      "updatedAt": "2026-12-07T03:42:31.364Z",
-      "reviewedAt": "2026-12-07T03:42:31.433Z",
-      "reviewNote": "소외의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
+      "fingerprint": "14eafcb5a785f0b2f5966591ac74e95d13ef2d0ae647dca7f3d2da40be9f46af",
+      "updatedAt": "2026-12-24T03:50:12.535Z",
+      "reviewedAt": "2026-12-24T03:50:12.537Z",
+      "reviewNote": "A₂의 여섯 근과 지향 #001 등 공간 점유 연산을 대조하고 자료 누락 시에도 소외 제목이 표시됨을 확인했다."
     },
     "attributes/wiki/chojo": {
       "title": "초조",
@@ -805,10 +843,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
-      "updatedAt": "2026-12-07T03:42:31.545Z",
-      "reviewedAt": "2026-12-07T03:42:31.607Z",
-      "reviewNote": "초조의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
+      "fingerprint": "14eafcb5a785f0b2f5966591ac74e95d13ef2d0ae647dca7f3d2da40be9f46af",
+      "updatedAt": "2026-12-24T03:50:13.130Z",
+      "reviewedAt": "2026-12-24T03:50:13.132Z",
+      "reviewNote": "변위·변성·파급의 여섯 대립근과 추진 #002 등 번호를 확인했다. 억제 설명을 복구하고 사영 자료 누락 시 제목을 바로잡았다."
     },
     "attributes/wiki/gochak": {
       "title": "고착",
@@ -844,10 +882,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
-      "updatedAt": "2026-12-07T03:42:31.736Z",
-      "reviewedAt": "2026-12-07T03:42:31.803Z",
-      "reviewNote": "고착의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
+      "fingerprint": "14eafcb5a785f0b2f5966591ac74e95d13ef2d0ae647dca7f3d2da40be9f46af",
+      "updatedAt": "2026-12-24T03:50:13.773Z",
+      "reviewedAt": "2026-12-24T03:50:13.775Z",
+      "reviewNote": "물리적 공간 접합과 초간선의 차이를 설명하는 문구를 복원했다. 관계 문법의 비핵심격 11개와 RMT 후보는 미배정으로 유지하고 결속 #003 등 14종은 가설로 표시했다."
     },
     "attributes/wiki/banchu": {
       "title": "반추",
@@ -883,10 +921,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
-      "updatedAt": "2026-12-07T03:42:31.920Z",
-      "reviewedAt": "2026-12-07T03:42:31.978Z",
-      "reviewNote": "반추의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
+      "fingerprint": "14eafcb5a785f0b2f5966591ac74e95d13ef2d0ae647dca7f3d2da40be9f46af",
+      "updatedAt": "2026-12-24T03:50:14.402Z",
+      "reviewedAt": "2026-12-24T03:50:14.405Z",
+      "reviewNote": "마법 작용 이력의 재현 범위를 유지하고 표상 확장안과 보존 #004 등 13종 역할은 미확정으로 구분했다."
     },
     "attributes/wiki/rules": {
       "title": "개시 규칙",
@@ -922,10 +960,10 @@
         "docs/styles.css",
         "docs/typography-scale.css"
       ],
-      "fingerprint": "e1bb21d8ff6e5d2bfec6cff4264b154242dd3801ebddccb3bed7b24b2b5484dd",
-      "updatedAt": "2026-12-07T03:42:32.112Z",
-      "reviewedAt": "2026-12-07T03:42:32.181Z",
-      "reviewNote": "개시 규칙의 기존 개시 연산과 각인 초안에 변화 없음. 유마의 계통은 이번 회로 계승 채택 범위 밖."
+      "fingerprint": "14eafcb5a785f0b2f5966591ac74e95d13ef2d0ae647dca7f3d2da40be9f46af",
+      "updatedAt": "2026-12-24T03:50:15.031Z",
+      "reviewedAt": "2026-12-24T03:50:15.033Z",
+      "reviewNote": "자유 선택과 선형 인접 보상 원칙을 대조하고 개시 연산 16종 확정, 27종 미정 및 MVP 임시 비용 구분을 확인했다."
     },
     "story/wiki/aion": {
       "title": "아난타",
@@ -937,7 +975,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/aion.json",
@@ -950,12 +989,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "b8b735d9bb8bd0d3402bd5aec4d6d61d23c8860692a9019267a9d090e5b83107",
-      "updatedAt": "2026-10-28T13:24:37.129Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "75c0b9fd38b347e00500b762d3570e4e8f717d99ef5ba60354e2f2c5c6b7bc18",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:43.549Z",
+      "reviewNote": "옛 이름 아이온과 현재 이름 아난타를 대조했다. 물곰은 채택한 형상 모티프이고 영원 동결은 종말 상징안으로 남는다."
     },
     "story/wiki/ascension": {
       "title": "회로 합일과 신격화",
@@ -967,7 +1007,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
@@ -980,19 +1021,19 @@
         "docs/data/wiki/six-beasts.json",
         "docs/data/wiki/tera.json",
         "docs/data/wiki/toma.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "12e4f312b27ed260ffe72c34a6b48f4e811969cd47a792adaa1ddd8d0cbe3358",
-      "updatedAt": "2026-10-28T13:24:37.173Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "7e949878c1d5ee8b0b452737a915e1ce94ab0ea78874be751aa0f4ecbb292e66",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:48.431Z",
+      "reviewNote": "엘로이 순수 회로의 합일로 그릇이 재편되는 과정과 신위의 개별 획득을 구분했다. 통합 뒤에도 제약망은 작동한다."
     },
     "story/wiki/beast-war": {
       "title": "신수전쟁",
@@ -1004,7 +1045,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/aion.json",
@@ -1021,12 +1063,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "f1ff730b657c2e7c2a47ea664f1534f384353539dfcfba16708a8496f35fc864",
-      "updatedAt": "2026-10-28T13:24:37.209Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "433d317ca8dc330fdc9b202b4189034a4f5bebe49ea6fcf7188b6a22633bcaf9",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:44.406Z",
+      "reviewNote": "‘아난타와’로 조사를 바로잡았다. 데미우르고스의 자기반증 실험과 전쟁, 낙원 설계는 현세 이전이며 미래의 환경 재건과 구별된다."
     },
     "story/wiki/causal-loop": {
       "title": "엘린의 인과 고리",
@@ -1038,7 +1081,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
@@ -1055,12 +1099,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "e495f30dd9384141f33d0746b60f04f21f425dd77fa7c61184d37e29a917c431",
-      "updatedAt": "2026-10-28T13:24:37.249Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "f87b679eb2bd0f1ca423aea0e4bc268764036aa4013dc2e1031c8c54b9fff81e",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:42.732Z",
+      "reviewNote": "그림 대체 문구가 본문의 네 사건을 순서대로 읽도록 고쳤다. 과거행은 카르의 선택이고 엘린의 동의 경위는 미정이다."
     },
     "story/wiki/chronology": {
       "title": "연대표와 사건도",
@@ -1072,7 +1117,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -1127,11 +1173,11 @@
         "docs/data/wiki/premia.json",
         "docs/data/wiki/rakir.json",
         "docs/data/wiki/research-lab.json",
+        "docs/data/wiki/six-beasts.json",
         "docs/data/wiki/tera.json",
         "docs/data/wiki/third-act.json",
         "docs/data/wiki/toma.json",
         "docs/data/wiki/ur.json",
-        "docs/data/wiki/zero.json",
         "docs/data/wiki/zoradein.json",
         "docs/freshness.js",
         "docs/html.js",
@@ -1139,12 +1185,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "d80cc95b43d1f6c814c8c73e44a7b4b9d00134745c68d9b83ae4cbc12d317b6f",
-      "updatedAt": "2026-12-07T03:42:32.414Z",
-      "reviewedAt": "2026-12-07T03:42:32.469Z",
-      "reviewNote": "세계 연대기에 계승·독립·창단 순서를 추가. 본편 회차 순서, 카르·우르·엘린 개인 시간과 흐름도는 기존 자료와 대조."
+      "fingerprint": "38311618e3bf2055248e4f28bdb84fea72b1bdce0c1b2741c8a8fc375c808682",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:38.767Z",
+      "reviewNote": "1부 종장과 엘로이 문명 사이에 자연적 대멸종과 환경 재건을 넣고 문명 문서와 연결했다. 약 6000만 년 후는 후보이며 세 인물의 개인 시간과 부별 에피소드 순서는 그대로다. 어린 카르와 만남 및 사고·회로 전달 카드 사이에 여백을 확보하고 연결선 위치를 맞췄다."
     },
     "story/wiki/chronos": {
       "title": "크로노스",
@@ -1156,7 +1203,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronos.json",
@@ -1175,12 +1223,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "d90778daabe0d37a2a152029606115f1f678cb516bd3ba893dd09ac4511a3e4d",
-      "updatedAt": "2026-10-28T13:24:37.321Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "1bc939ab165cb25d7b4f593d3e0ecccb4e65da4409085b5c5618b0c2864c6ec0",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:45.210Z",
+      "reviewNote": "역사 소거의 ‘삭제로’와 미래를 아는 인물도 경험을 ‘실제로’ 거친다는 문구를 복원했다. 토마가 이해한 시간의 신수와 데미우르고스의 정체는 구분된다."
     },
     "story/wiki/circuit-loss": {
       "title": "마력회로 소실",
@@ -1192,7 +1241,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -1208,12 +1258,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "da84761aa5ee75ae946ff6174c85a434b8403f6df022429cf1a0fe2f755cba4f",
-      "updatedAt": "2026-10-28T13:24:37.362Z",
-      "reviewedAt": "2026-12-07T03:42:32.604Z",
-      "reviewNote": "테라의 병리적 소실과 유마의 가문 계승은 별개이며 계승 기전은 미정."
+      "fingerprint": "4f420f33385ee106d77c59c1181fea620a8e483d8078314c3026009f0b53968b",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:50.509Z",
+      "reviewNote": "테라의 회로 소실은 반추에서 해리로 진행하는 다섯 단계다. 이원화 실험의 병리와 미정인 고착·반추 사영 역할을 구분했다."
     },
     "story/wiki/circuits": {
       "title": "마력회로",
@@ -1225,7 +1276,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
@@ -1245,12 +1297,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "b155509c082c041ffef5f6db29672d8522745f038f42d55158c23b22f87ec786",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-10-31T14:39:00.275Z",
-      "reviewNote": "마력회로: 해당 표제어의 인물·사건 관계와 연결된 출처(premia.json)를 재검토. 확정된 우르·데미우르고스 명칭, 조라데인·파로스 명칭, 사건 배열은 변동 없고 내용 변경 불필요."
+      "fingerprint": "eb8c4e97367555172d6d63d0a783e01cb3d0b1b3cc93ed6728ac7780592f92d9",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:51.292Z",
+      "reviewNote": "인간의 최초 발현에 따른 계통 고정과 엘로이의 출생 후 회로 부여를 대조했다. 3부의 회로 확산은 유력 구상이며 기전은 미정이다."
     },
     "story/wiki/constraints": {
       "title": "육환신수의 상호 제약",
@@ -1262,7 +1315,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/beast-war.json",
@@ -1280,12 +1334,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "a6e95317752d51389bde5b05d6a8a94fb121021ce38c78f394d082880d4edc8c",
-      "updatedAt": "2026-10-28T13:24:37.454Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "f0a67f83d1166b1f43e8aea44bfd1d78d5b32056b32c501d669a6a973d0733be",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:46.274Z",
+      "reviewNote": "‘실제로 성립시키려는 순간’으로 보정 조건을 복원했다. 신위 통합 이후 제약의 지속과 카르가 완급에 개입할 수 있는 범위의 미정을 구분했다."
     },
     "story/wiki/craft": {
       "title": "서사 운영 원칙",
@@ -1297,7 +1352,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -1305,7 +1361,6 @@
         "docs/data/wiki/creative-references.json",
         "docs/data/wiki/elin.json",
         "docs/data/wiki/eloi-civilization.json",
-        "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-yuma.json",
         "docs/data/wiki/kanha.json",
         "docs/data/wiki/kar.json",
@@ -1326,12 +1381,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "b08b18bc48943b0701dbb7eca6cd6b76433c092f5e3c1cb932be85aac2c19b0d",
-      "updatedAt": "2026-10-28T13:24:37.511Z",
-      "reviewedAt": "2026-12-07T03:42:32.741Z",
-      "reviewNote": "프레미아의 발의와 유마가 먼저 현장에서 살아온 독립 동기가 작법 원칙과 일치."
+      "fingerprint": "cb01ec31eda5354825ef05f086cf7c46131096ffec28454a1609a4773501c945",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:52.173Z",
+      "reviewNote": "1부 일상, 2부 엘로이 문명 말기, 3부 현세 이전이라는 서술 순서가 연대표와 맞는다. 대멸종은 시대 배경이어서 새 에피소드로 넣지 않았다."
     },
     "story/wiki/creative-references": {
       "title": "창작 참고와 보류안",
@@ -1343,7 +1399,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/craft.json",
@@ -1359,12 +1416,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "2ebf0d4e6482df38e5ae8c0fec87501218fc057bf52fd0758f6c76a9b177ed2b",
-      "updatedAt": "2026-10-28T13:24:37.557Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "28eeb9130bc26a79c179c71b5f909560df01e2ea36ff248279beeef3169b4abe",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:53.259Z",
+      "reviewNote": "끝없는 평원은 작가의 심상이고 엘로이의 실제 평원에는 반경이 있다. 꽃무릇 역시 엘린의 머리 모양 후보로 구분했다."
     },
     "story/wiki/divinity": {
       "title": "신위",
@@ -1376,7 +1434,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
@@ -1389,12 +1448,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "86f113fd3026d1b98f7d9404d82f2c507c4ab168a71f35a2f9050370fee6140e",
-      "updatedAt": "2026-10-28T13:24:37.627Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "0bb8b0cb887a8d16d6e272190624817bf7068eb815525a81c000d16904e9924f",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:47.305Z",
+      "reviewNote": "같은 세계시간에 같은 신위는 하나만 존재한다. 한 그릇에 서로 다른 신위를 담는 카르의 합일 설정과 양립한다."
     },
     "story/wiki/dualization": {
       "title": "이원화 실험",
@@ -1406,7 +1466,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/circuit-loss.json",
@@ -1424,12 +1485,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "cf38370ca542f9b8af43d9a826f6d208c553ae7176b32865e97aef4ca9579328",
-      "updatedAt": "2026-10-28T13:24:37.679Z",
-      "reviewedAt": "2026-10-29T14:51:29.292Z",
-      "reviewNote": "간접 참조 재검토: 이원화 실험 본문은 미수정. 변경된 관련 출처(research-lab.json)와 기존 사건·캐릭터 설정의 관계를 검토했으며 새 파로스 명칭으로 직접적인 서사 확정이 필요한 곳은 없음."
+      "fingerprint": "30213cfe1fbbbb01a2c6ef81094f31d83186ed33815e5b6d6bb7efd39984f8a5",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:49.348Z",
+      "reviewNote": "토마·테라의 단일 회로 편극과 엘로이의 순수 회로 분산 설계를 구별했다. 온건파가 허용한 희생의 정도는 미정 사항에 남는다."
     },
     "story/wiki/elin": {
       "title": "엘린",
@@ -1441,7 +1503,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
@@ -1461,12 +1524,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "273100fe81d696896e5a66cdde6d3dd185eae190bb77ea4c3caf84712634f08a",
-      "updatedAt": "2026-10-28T13:24:37.733Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "2382470c41ac0cd600914324459425fd3ffb3ff53ccf1601b462a1ab0c405cc8",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:41.901Z",
+      "reviewNote": "회로로 현세에서 생리를 유지하며 사고로 숨진다는 점은 엘로이족 문서와 맞는다. 회로를 건넨 때는 개요의 ‘사고 직전’과 개인 시간의 ‘죽어가며’ 사이에 차이가 남는다."
     },
     "story/wiki/eloi-civilization": {
       "title": "엘로이 문명",
@@ -1478,33 +1542,36 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
         "docs/data/wiki/beast-war.json",
+        "docs/data/wiki/chronology.json",
         "docs/data/wiki/circuits.json",
         "docs/data/wiki/divinity.json",
         "docs/data/wiki/elin.json",
         "docs/data/wiki/eloi-civilization.json",
+        "docs/data/wiki/eloi-metrology.json",
         "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-collapse.json",
         "docs/data/wiki/kar.json",
         "docs/data/wiki/six-beasts.json",
         "docs/data/wiki/ur.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "3639c8ee144103f4e5712b5534d884e4cc853c8007c4a7bb6198131cbd47c6a2",
-      "updatedAt": "2026-10-28T13:24:37.790Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "2c2c7fc7622f809fa63aff912114b0ab82df11c9bcd1bddec59bf95c40d2d61b",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:39.565Z",
+      "reviewNote": "연대표로 돌아가는 링크를 추가했다. 현세 이전 낙원 설계, 대멸종 후 재건, 약 200만 년의 존속을 구별하고 평원 경계와 식생은 미정으로 유지했다."
     },
     "story/wiki/eloi": {
       "title": "엘로이족",
@@ -1516,7 +1583,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/circuits.json",
@@ -1524,23 +1592,24 @@
         "docs/data/wiki/divinity.json",
         "docs/data/wiki/elin.json",
         "docs/data/wiki/eloi-civilization.json",
+        "docs/data/wiki/eloi-metrology.json",
         "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-collapse.json",
         "docs/data/wiki/kar.json",
         "docs/data/wiki/six-beasts.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "455b744e9cff4f90f87277773ee2a9385787569e79d742641942d2ed909db701",
-      "updatedAt": "2026-10-28T13:24:37.835Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "17ee1db32e55947943c99e9fbaadfbc90d3cabe5a3f15a96f092ca838eb58558",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:40.326Z",
+      "reviewNote": "영양·수분 보충술과 문명 차원의 생리 유지 마법을 구분했다. 미정 사항에 식생활 두 장면과 회로 없는 유아의 영양 보충 방식이 다시 표시된다."
     },
     "story/wiki/event-aftermath": {
       "title": "유마의 희생·니벨의 이탈 이후 · 남은 일상",
@@ -1552,7 +1621,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -1561,19 +1631,19 @@
         "docs/data/wiki/nibel.json",
         "docs/data/wiki/premia.json",
         "docs/data/wiki/rakir.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "8b0d2a0dc24eb536318db6aeea35172d94d1153f5e3c26a7fe3af9a5835c5c81",
-      "updatedAt": "2026-10-28T13:24:37.869Z",
-      "reviewedAt": "2026-12-07T03:42:32.861Z",
-      "reviewNote": "유마가 남긴 이음새 내부 실무는 창단 전 가문 계승으로 특정되지 않음."
+      "fingerprint": "8f440ba2a0c027c6b3a0905bf5421447a270c002f0794ccc9041cd8f0687e12f",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:55.697Z",
+      "reviewNote": "유마의 희생과 니벨의 이탈 뒤 카르가 같은 동선을 반복하는 사건은 삼파전 전에 놓인다. 맡는 업무와 동료 반응은 미정이다."
     },
     "story/wiki/event-chronos-battle": {
       "title": "시간의 신수 · 데미우르고스 토벌과 흡수",
@@ -1585,7 +1655,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/beast-war.json",
@@ -1602,12 +1673,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "dfec557ee826895676163c9f781e2ef36caf6366c46ff28dd73474a3d1354db3",
-      "updatedAt": "2026-10-28T13:24:37.908Z",
-      "reviewedAt": "2026-12-07T03:42:33.072Z",
-      "reviewNote": "2부 시간 신위 토벌 위치와 인물 유지. 1부 이전 창단 배경과 독립."
+      "fingerprint": "6fdad7a61f78f0bfc921726bc121db52e63e7c223c0c8df81113af65b52a6dea",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:56.552Z",
+      "reviewNote": "엘로이에서 재회한 뒤 데미우르고스를 흡수하고 미래를 인식하는 순서를 확인했다. 이때 과거의 이송과 개입 기록은 지워지지 않는다."
     },
     "story/wiki/event-collapse": {
       "title": "배양판 · 200만 년의 이상낙원과 수확",
@@ -1619,7 +1691,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -1627,7 +1700,6 @@
         "docs/data/wiki/constraints.json",
         "docs/data/wiki/divinity.json",
         "docs/data/wiki/eloi-civilization.json",
-        "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-collapse.json",
         "docs/data/wiki/kar.json",
         "docs/data/wiki/six-beasts.json",
@@ -1638,12 +1710,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "4867ca263f84c1540bcc2ef18c0a3afe9070c576231f244efba10d03199776bd",
-      "updatedAt": "2026-10-28T13:24:37.953Z",
-      "reviewedAt": "2026-12-07T03:42:33.184Z",
-      "reviewNote": "2부 엘로이 문명의 수확·회로 합일 경로와 현대 유마의 계승 기전은 별개."
+      "fingerprint": "4a5e515ef6f7cb9f3c250f87e9818b0f0d5d4a9ace5946845042a51a41fc30d9",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:57.644Z",
+      "reviewNote": "2부의 약 200만 년 문명 끝에 이루려는 수확과 문명 성립에 앞선 자연적 대멸종은 별개 사건으로 구분된다."
     },
     "story/wiki/event-demiurge-inheritance": {
       "title": "우르 → 데미우르고스 · 자기 자신을 만든 폐쇄 인과",
@@ -1655,7 +1728,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/beast-war.json",
@@ -1671,12 +1745,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "bb94bfbc00b8a10e91b6014e03686ea707f82e3fdb436bd12d9afe750a1f201b",
-      "updatedAt": "2026-10-28T13:24:37.992Z",
-      "reviewedAt": "2026-12-07T03:42:33.312Z",
-      "reviewNote": "우르의 시간 신위 계승과 유마의 가문 회로 계승을 구분."
+      "fingerprint": "e94d46a8b8d30f73d921fae2d26cc9f4934044abe3ec942d11212d5d17db657e",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:59.473Z",
+      "reviewNote": "우르의 시간 신위 계승 뒤 자기반증과 전쟁, 훗날 인간 우르를 이송하는 고리를 확인했다. 이송 발신 시점과 계승 기전은 미정이다."
     },
     "story/wiki/event-departure": {
       "title": "히로인 · 대신 과거로",
@@ -1688,7 +1763,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/causal-loop.json",
@@ -1704,12 +1780,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "fe2e1d350f1a79fec4e45e48053cdbcafe13545709781cbfc98314bfd93a20e0",
-      "updatedAt": "2026-10-28T13:24:38.031Z",
-      "reviewedAt": "2026-12-07T03:42:33.419Z",
-      "reviewNote": "엘린의 과거 이동과 어린 카르 구간의 위치 유지."
+      "fingerprint": "59705738794dbc10164020edbfba5c94bc68f72b9e0d4b4e16c3cb7ef85274c4",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:58.634Z",
+      "reviewNote": "엘린이 합일을 피하고 더 오래 살 기회를 주려는 카르의 동기가 인과 고리와 일치한다. 엘린의 동의와 경고의 내용은 열어 두었다."
     },
     "story/wiki/event-fake-boss": {
       "title": "연구소편 · 완성작 보스",
@@ -1721,7 +1798,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/dualization.json",
@@ -1737,12 +1815,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "0e2cbcf69d1b868103267bfc4c882438651ba2b4449b3c02a996c678f74c0fa6",
-      "updatedAt": "2026-10-28T13:24:38.072Z",
-      "reviewedAt": "2026-10-29T14:51:29.292Z",
-      "reviewNote": "간접 참조 재검토: 연구소편 · 완성작 보스 본문은 미수정. 변경된 관련 출처(research-lab.json)와 기존 사건·캐릭터 설정의 관계를 검토했으며 새 파로스 명칭으로 직접적인 서사 확정이 필요한 곳은 없음."
+      "fingerprint": "ff09f040108651b5431e5cbc15f3349984d761e209302d7938f7db51ba46302a",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:29.409Z",
+      "reviewNote": "피카트릭스의 완성작 대결이 토마전보다 앞선다. 공여체 희생은 채택됐고 완성작의 동의와 강경파를 대변할 인물은 미정이다."
     },
     "story/wiki/event-fieldwork": {
       "title": "1부 초반 · 피카레스크식 사건과 새 동료",
@@ -1754,7 +1833,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -1790,12 +1870,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "c7574fac734f1950eb480dddc3d16d8c4a62c3d6e0b16a52f737da6bea168ad8",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:33.528Z",
-      "reviewNote": "카르 합류 이후의 독립 사건들은 창단 배경 추가와 양립. 첫 창단 사건 미정 유지."
+      "fingerprint": "07099e5985c8a71f6b04d8d97f55655ab0c8bbe29ca71fa0c9c1abb6e122683f",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:23.311Z",
+      "reviewNote": "초반 에피소드와 연대표에서 카르 합류 후 에테아가 일기를 쓰고, 모르시아 복귀와 기억 조작 발각 사이에 골목 사건이 들어가는 순서를 대조했다."
     },
     "story/wiki/event-fourth-answer": {
       "title": "에테아의 개입 · 삼파전의 제4축",
@@ -1807,7 +1888,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -1826,12 +1908,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "59faa3ca6593173da01c4ccb85f0011605a58f1cb14ffe8d785b5850c0811cb8",
-      "updatedAt": "2026-10-28T13:24:38.151Z",
-      "reviewedAt": "2026-12-07T03:42:33.636Z",
-      "reviewNote": "1부 종장 에테아의 개입과 회로 없는 사용자라는 전제 유지."
+      "fingerprint": "c852fd780131f46c10bf4ca9a8ba92d27702fd32eb28ab74203f3b3fa34736db",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:33.472Z",
+      "reviewNote": "삼파전 뒤 에테아가 미래 카르의 순수 마력만 받아 스스로 판단한다는 점이 인물 문서와 일치한다. 전달 방식과 제4의 답은 미정이다."
     },
     "story/wiki/event-gathering": {
       "title": "다른 마법사를 경계한 카르 · 자발적인 합류",
@@ -1843,7 +1926,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/ascension.json",
@@ -1855,19 +1939,19 @@
         "docs/data/wiki/nibel.json",
         "docs/data/wiki/premia.json",
         "docs/data/wiki/rakir.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "f433eea0a72f193ce56edbcfe703ad6d575b8de1ae8b63bcb8ce66a8208e6efe",
-      "updatedAt": "2026-10-28T13:24:38.191Z",
-      "reviewedAt": "2026-12-07T03:42:33.745Z",
-      "reviewNote": "프레미아·유마·니벨이 먼저 친분을 형성하고 카르가 뒤에 자발적으로 합류하는 순서 유지."
+      "fingerprint": "88bfe7abe8700cc451e31c386134cc991ea3fed922c8c0963cfa07f9f4f009d7",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:22.463Z",
+      "reviewNote": "이음새 문서와 흐름도에서 프레미아의 발의, 유마의 협력, 니벨 합류 뒤 카르가 가입을 역제안하는 순서를 확인했다. 첫 조우 장면은 미정이다."
     },
     "story/wiki/event-hand": {
       "title": "1부 마지막 · 블랙홀과 손",
@@ -1879,7 +1963,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -1896,12 +1981,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "80925bcd70cdf9526bd480b2e7ddfb189914a8befa8c0320ca30bf1635505d87",
-      "updatedAt": "2026-10-28T13:24:38.227Z",
-      "reviewedAt": "2026-12-07T03:42:33.854Z",
-      "reviewNote": "카르의 미래 전이는 유마의 창단 전 사건과 독립."
+      "fingerprint": "237c3495521abb3953e7ef1253b349eac1f9bcc1140947636bb8ed24791c3401",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:32.634Z",
+      "reviewNote": "흐름도에서 데미우르고스가 카르만 엘로이 시대로 옮긴다. 니벨의 생존은 에테아의 개입과 이어지고 손의 정체는 1부에서 공개하지 않는다."
     },
     "story/wiki/event-human-demiurge": {
       "title": "3부 · 인간 우르의 동행",
@@ -1913,7 +1999,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/beast-war.json",
@@ -1930,12 +2017,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "7e6b581cdc4a284661f9637c5fd06415b0e97ed3f427a8d4e9f4e93d8e445cfd",
-      "updatedAt": "2026-10-28T13:24:38.267Z",
-      "reviewedAt": "2026-12-07T03:42:33.964Z",
-      "reviewNote": "3부 인간 우르 동행 시점과 개인 시간 연결 유지."
+      "fingerprint": "bf362ec0040dd18fa74e83b886edca59fe8cd5647f713a1145642dffcec81316",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:37.409Z",
+      "reviewNote": "3부 사건 목록의 위치와 별개로 우르 개인 시간과 흐름도는 유입, 토벌대 동행, 시간 신위 계승 순이다. 가명과 정체 공개 시점은 미정이다."
     },
     "story/wiki/event-kai-dissociation": {
       "title": "3부 · 설계된 마지막 해리와 신위 분리",
@@ -1947,7 +2035,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -1969,12 +2058,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "3513987f21d5b57a86cd27513b3c683781e56cfe4655d61a7449e872bb306bc8",
-      "updatedAt": "2026-10-28T13:24:38.304Z",
-      "reviewedAt": "2026-12-07T03:42:34.075Z",
-      "reviewNote": "3부 회로 확산 기원은 유력 구상으로 유지하며 유마 회로의 전승 세대와 연결하지 않음."
+      "fingerprint": "2718acf8dfb4e1f0fae1753aa903cfdcf93218bcf701b3310a82ef4bec4d4f89",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:39.704Z",
+      "reviewNote": "두 카르 문서와 최종전에서 마왕과 내부 카르가 차례로 저항한 뒤 신위를 분리하는 구상을 확인했다. 회로 확산 기전과 카르의 생존은 미정이다."
     },
     "story/wiki/event-meeting": {
       "title": "대화의 자리 · 삼파전",
@@ -1986,7 +2076,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2003,12 +2094,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "0feb1fbc77facc39c699153daca36304faa57c4d0fd95ab34af28c5c5197e87f",
-      "updatedAt": "2026-10-28T13:24:38.336Z",
-      "reviewedAt": "2026-12-07T03:42:34.189Z",
-      "reviewNote": "삼파전에서 유마의 상실이 주는 영향과 기존 인물 선택 유지."
+      "fingerprint": "54e5aeba351d26b5e32af0148e2d7afb2d680d369386efed0f3d8a3c60b068e2",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:31.796Z",
+      "reviewNote": "삼파전 도식에서 카르는 니벨을, 니벨은 프레미아를 노리고 프레미아는 카르를 막는다. 공멸 시도로 이어지는 선제공격과 발동 계기는 미정이다."
     },
     "story/wiki/event-memory": {
       "title": "에테아 · 기억 조작 사건",
@@ -2020,7 +2112,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/bori.json",
@@ -2033,19 +2126,19 @@
         "docs/data/wiki/nonmage.json",
         "docs/data/wiki/pharos.json",
         "docs/data/wiki/premia.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "90a369377d283c58a8c0abb1f5e14ec6283ca181e38ce3bcc1c921baa6277544",
-      "updatedAt": "2026-10-29T14:51:29.292Z",
-      "reviewedAt": "2026-12-07T03:42:34.300Z",
-      "reviewNote": "모르시아의 제3 창단자 이력이 조작이라는 설정과 실제 프레미아·유마의 창단 배경이 일치."
+      "fingerprint": "12fd1c5dab436db191ee85e18f0473b9dd37ada3ae13a1610a9dee4784d9528e",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:25.043Z",
+      "reviewNote": "모르시아의 파로스 생존은 사실이고 이음새 공동 창단 이력은 조작이다. 골목 사건 뒤 에테아가 일기를 단서로 삼아 동료들과 검증하는 순서를 확인했다."
     },
     "story/wiki/event-omniscience": {
       "title": "시간 신위 · 정체와 운명",
@@ -2057,7 +2150,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/causal-loop.json",
@@ -2068,19 +2162,19 @@
         "docs/data/wiki/event-omniscience.json",
         "docs/data/wiki/kar.json",
         "docs/data/wiki/single-timeline.json",
-        "docs/data/wiki/six-beasts.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "c51453d1d6321d84f3c753fb2aeb0655180fe64ca43b03c3c16b43c6c8412f45",
-      "updatedAt": "2026-10-28T13:24:38.418Z",
-      "reviewedAt": "2026-12-07T03:42:34.396Z",
-      "reviewNote": "카르의 시간 신위 획득과 인식은 2부 사건으로 유지."
+      "fingerprint": "5c65a05ffd5724bf568c1d2aaadff5d3358303c8e992a2a2127a8027af5fe303",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:35.030Z",
+      "reviewNote": "시간 신위 흡수 뒤 엘린의 정체를 확신해도 현재의 감정과 경험은 남는다. 3부 말 현대 귀환 후보와 2부의 비귀환 인식이 양립할 조건은 미정이다."
     },
     "story/wiki/event-premia": {
       "title": "프레미아 · 계승의 후일담",
@@ -2092,7 +2186,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/event-memory.json",
@@ -2108,12 +2203,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "bc2ac2371badb31eacc6b0d96a4d0e875bcfb340fa3877143686472328b2a07a",
-      "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-12-07T03:42:34.504Z",
-      "reviewNote": "조라데인과 프레미아의 개인적 회로 전승은 유마의 가문 전승과 구별."
+      "fingerprint": "061419db47cf0751cefcb3c242a8117d33170a7e805953e11fb184f69cfc99b5",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:25.897Z",
+      "reviewNote": "기억 사건 뒤 조라데인과 만나는 후일담을 파로스 문서와 대조했다. 연결의 힘을 물려준 관계는 채택됐고 양도 기전과 재회 장면은 미정이다."
     },
     "story/wiki/event-prologue": {
       "title": "프롤로그 · 소꿉친구",
@@ -2125,7 +2221,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2140,12 +2237,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "f9d0b357a87ea472f928770a79c2c27b6ccab258ed733675edf8cd282950d2fe",
-      "updatedAt": "2026-10-28T13:24:38.492Z",
-      "reviewedAt": "2026-12-07T03:42:34.621Z",
-      "reviewNote": "엘린에서 카르에게 이어진 회로는 유마의 가문 계승과 별개."
+      "fingerprint": "934292dd02f51ffa4a37fcc7e4d9b191d9807b259e6a5053b06a397de86a5d84",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:20.735Z",
+      "reviewNote": "프롤로그는 엘린 개인 시간의 마지막 구간이다. 과거행 뒤 어린 카르에게 회로를 건네며, 카르가 이를 사고로 인한 각성으로 여긴다는 인과가 일치한다. 사고와 전달의 정확한 선후는 엘린 개인 시간 문구와 차이가 있어 미정으로 남겼다."
     },
     "story/wiki/event-resistance": {
       "title": "저항 · 대피와 시간 연결",
@@ -2157,7 +2255,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2169,12 +2268,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "8c51436ccc370b10af5449074dc0082640ce2d5c0d46445c5f7665bf68b120cf",
-      "updatedAt": "2026-10-28T13:24:38.524Z",
-      "reviewedAt": "2026-12-07T03:42:34.732Z",
-      "reviewNote": "2부의 대피와 시간 연결 흐름은 창단 전 과거 추가와 독립."
+      "fingerprint": "83147fd6d622046be20188e7a03a8e78a33603969f30373e9c16d7e3dd41dbed",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:35.844Z",
+      "reviewNote": "2부의 문명 붕괴와 엘린의 과거행 사이에 저항이 놓인다. 주민 대피와 시간 구간을 닫는 방안은 단일 시간선 안에서 검토 중이다."
     },
     "story/wiki/event-restoration": {
       "title": "연구소편 · 토마와 테라",
@@ -2186,7 +2286,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2207,12 +2308,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "7ce1619fb93896f949bf012065a5801e1b379e91a1bf530231bd862d7b95c2d9",
-      "updatedAt": "2026-10-28T13:24:38.559Z",
-      "reviewedAt": "2026-12-07T03:42:34.857Z",
-      "reviewNote": "유마가 복원 기믹을 먼저 파악하는 현재 구상과 기존 실전 경험이 양립."
+      "fingerprint": "7464c331ee8c96a8d3a7500408e227045f8e5a8c6712a29270698864fb104a08",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:30.225Z",
+      "reviewNote": "완성작을 막은 뒤에도 테라의 소실이 계속된다. 토마가 자신에게 쓴 복원술로 기억까지 초기화된다는 설명이 토마·테라와 복원 마법 문서에 부합한다."
     },
     "story/wiki/event-reunion": {
       "title": "2부 도착 · 첫 만남",
@@ -2224,7 +2326,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2237,12 +2340,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "5b8e759a2a94a5cf7efbd659e82ddf2e4558f78b8a67bb5717466aa2c288c6c3",
-      "updatedAt": "2026-10-28T13:24:38.596Z",
-      "reviewedAt": "2026-12-07T03:42:34.964Z",
-      "reviewNote": "2부의 엘린 재회 위치와 양자의 개인 시간 유지."
+      "fingerprint": "f1ea5877caa7927133dab02633e34bb45d68f281391c654a8c64378461f5a278",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:34.269Z",
+      "reviewNote": "엘린 개인 시간에서 재회가 과거행보다 앞선다. 엘로이족의 유전적 유사성 때문에 카르가 처음에는 동일인임을 확신하지 못한다는 설정을 대조했다."
     },
     "story/wiki/event-sacrifice": {
       "title": "유마의 희생 · 갈라지는 세 친구",
@@ -2254,7 +2358,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2269,12 +2374,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "3a2eddf4a4b8a0cdb9eb74a96445e9f2765816347464c8fe117313a2a0db63a3",
-      "updatedAt": "2026-10-28T13:24:38.629Z",
-      "reviewedAt": "2026-12-07T03:42:35.068Z",
-      "reviewNote": "유마의 희생과 그 수단의 미정 상태를 가문 계승 내용과 구분."
+      "fingerprint": "b41320c248753fa3e4220d51b7cf7e32e90e5dae1d1b5f0255f8b9872054c598",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:31.025Z",
+      "reviewNote": "토마전에서 유마가 먼저 기믹을 읽고 희생한 뒤 니벨의 기존 계획이 가속된다. 복원 기믹을 깨는 수단은 미정으로 남아 있다."
     },
     "story/wiki/event-third-act": {
       "title": "3부 · 과거 시대의 카르 토벌",
@@ -2286,7 +2392,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2299,19 +2406,19 @@
         "docs/data/wiki/loss-jinx.json",
         "docs/data/wiki/third-act.json",
         "docs/data/wiki/third-protagonist.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "44a918dfe628dde723ee0391cf0db740bf891df940e53ec2dedadec37fbf5fe1",
-      "updatedAt": "2026-10-28T13:24:38.664Z",
-      "reviewedAt": "2026-12-07T03:42:35.193Z",
-      "reviewNote": "3부가 세계시간상 1부 이전이라는 기본 순서 유지."
+      "fingerprint": "3fc919937d93a9e3bf980004d8fb8f701610611f6caa0f9abfce21b494421a0c",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:36.639Z",
+      "reviewNote": "세계 연대기에는 1부 이전, 카르의 개인 시간에는 2부 신격화 이후로 배치된다. 카르가 이 시대를 선택한 이유와 용사의 토벌 동기는 미정이다."
     },
     "story/wiki/event-third-final-battle": {
       "title": "3부 · 마왕과 인간 카르의 최종전",
@@ -2323,7 +2430,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -2342,12 +2450,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "fdf36861c8cc941c337636562abce28ebeb90c19a826871f3de4cb81adb67d37",
-      "updatedAt": "2026-10-28T13:24:38.698Z",
-      "reviewedAt": "2026-12-07T03:42:35.304Z",
-      "reviewNote": "3부 최종전 단계 및 신위 분리 연결 유지."
+      "fingerprint": "ba142f9ee172699ddb78e24cf4281b3974662d4efed57036d6ca9b5b2337338d",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:39.104Z",
+      "reviewNote": "흐름도와 두 카르 문서에서 마왕의 패배, 보드게임과 해후, 인간 카르의 마력검 결투, 신위 분리 순서를 확인했다. 3페이즈의 권능 잔존 원리는 미정이다."
     },
     "story/wiki/event-third-first-encounter": {
       "title": "3부 · 신역 첫 대면",
@@ -2359,7 +2468,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/eloi.json",
@@ -2367,7 +2477,6 @@
         "docs/data/wiki/event-third-first-encounter.json",
         "docs/data/wiki/kar-domain.json",
         "docs/data/wiki/kar-duality.json",
-        "docs/data/wiki/kar.json",
         "docs/data/wiki/single-timeline.json",
         "docs/data/wiki/third-protagonist.json",
         "docs/freshness.js",
@@ -2376,12 +2485,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "5a3b548c731b32fe6a64f0805394f5c20bfe48fd29ffea0142799239fee6b105",
-      "updatedAt": "2026-10-28T13:24:38.731Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "621657c89f7760c35051cf29ca966d3a9545335fadfd579123c549893a223f53",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:38.221Z",
+      "reviewNote": "신역 첫 대면의 ‘다시 돌아와’는 흐름도에서 마왕 토벌보다 앞선다. 성녀와 전사는 예시이며 귀환이 실제 시간 이동인지도 미정이다."
     },
     "story/wiki/event-yuma": {
       "title": "유마 · 칸하 사건",
@@ -2393,7 +2503,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/craft.json",
@@ -2410,12 +2521,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "f06479ce3e8409372689741504b4731857093e15d01121f27883c76e00ff511e",
-      "updatedAt": "2026-10-28T13:24:38.765Z",
-      "reviewedAt": "2026-12-07T03:42:35.410Z",
-      "reviewNote": "칸하전은 유마의 자비가 이미 형성되었음을 보여주는 독립 사건으로 유지."
+      "fingerprint": "943cc6d6f0eff18e53df664c790353e36ad9e236b9719477070689a56a1ef52e",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:27.744Z",
+      "reviewNote": "칸하 사건은 연구소와 독립적이다. 칸하의 가해 책임을 유마가 떠안지 않으며, 토마전 희생 전에 일상을 둔다는 작법 원칙을 확인했다."
     },
     "story/wiki/fake-boss": {
       "title": "완성작 보스",
@@ -2427,7 +2539,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronos.json",
@@ -2444,12 +2557,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "076692856f129a5f47a2808a2478105ed70fc48afc14a940628973acc37bffc4",
-      "updatedAt": "2026-10-28T13:24:38.804Z",
-      "reviewedAt": "2026-10-29T14:51:29.292Z",
-      "reviewNote": "간접 참조 재검토: 완성작 보스 본문은 미수정. 변경된 관련 출처(research-lab.json)와 기존 사건·캐릭터 설정의 관계를 검토했으며 새 파로스 명칭으로 직접적인 서사 확정이 필요한 곳은 없음."
+      "fingerprint": "afdf4851c4768eee1bc0a1f856316899afa60f93049bba5ae800bed03065a8ac",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:28.598Z",
+      "reviewNote": "공여체 희생으로 회로가 완성된 강경파의 성과와 토마의 복원술을 구분했다. 피해자형·지지형·복합형은 모두 검토안이다."
     },
     "story/wiki/ieumsae": {
       "title": "이음새",
@@ -2461,7 +2575,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -2488,12 +2603,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "6135c63eaf07e2046177f8ac88e349de390d7ff3b8592e4a364e42889334b383",
-      "updatedAt": "2026-12-07T03:42:35.629Z",
-      "reviewedAt": "2026-12-07T03:42:35.662Z",
-      "reviewNote": "프레미아가 유마에게 협력을 청한 이유를 추가. 최초 핵심 구성과 창단 사건 미정 유지."
+      "fingerprint": "71592e3f1a4b61bcad5fcd62a9c52884d4c2fdf1e59636c5b2285908fdc09a90",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:21.620Z",
+      "reviewNote": "프레미아가 발의하고 유마가 협력한 초기 모임에 니벨과 카르가 차례로 합류한다. 모르시아의 창단 이력은 조작이며 현단과 보리는 외부 동문이다."
     },
     "story/wiki/kanha": {
       "title": "칸하",
@@ -2505,7 +2621,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/craft.json",
@@ -2521,12 +2638,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "206d283e8f7f8575cf6c15bf8dd047bc41c3a5e535c98650cf2f1bb5e698b042",
-      "updatedAt": "2026-10-28T13:24:38.886Z",
-      "reviewedAt": "2026-12-07T03:42:35.766Z",
-      "reviewNote": "유마의 선의를 시험하는 칸하의 동기는 가문과 연결할 필요 없음."
+      "fingerprint": "5e50da482c08da32161e1926f58cf5315f06f7d77bdb8e8cdf573ff233a9f983",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:26.911Z",
+      "reviewNote": "유마의 선의를 시험하고 자신의 가해 책임을 떠넘기는 동기가 독립 사건과 일치한다. 연구소와 연결되지 않으며 첫 만남과 제압 장면은 미정이다."
     },
     "story/wiki/kar-domain": {
       "title": "카르의 신역",
@@ -2538,7 +2656,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/divinity.json",
@@ -2557,12 +2676,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "e77d44b6f5fa812c3375f938f405945f500468d157665f071f31f5d1ea01cef7",
-      "updatedAt": "2026-10-28T13:24:38.932Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "b0a43fa5a5b067d85a3adf430d339c7b7b924d5b7a6d77f18255e4aa40fdb8cd",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:17.478Z",
+      "reviewNote": "신역은 과거에 재현한 엘로이 평원이다. 기억을 바탕으로 태어난 주민의 독립적 자아와 외부 경계 연출을 구분하고 보정의 한계를 미정으로 유지했다."
     },
     "story/wiki/kar-duality": {
       "title": "두 카르와 설계된 해리",
@@ -2574,7 +2694,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -2592,12 +2713,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "e850ca6ccdf022fd1e62b961b5ffb3a7d29c5f21b53fb69d304055f056b4da96",
-      "updatedAt": "2026-10-28T13:24:38.968Z",
-      "reviewedAt": "2026-12-07T03:42:35.862Z",
-      "reviewNote": "카르의 의식 분리와 신역 설정은 유마의 회로 전승과 독립."
+      "fingerprint": "ac99a4d42f6a7fb1988f58faf4906d3b73d7a41ff9622add56fcb85ede045d4b",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:17.995Z",
+      "reviewNote": "선제적으로 선택한 해리와 마왕의 방어, 내부 카르의 마지막 결투 순서를 3부 최종전에서 확인했다."
     },
     "story/wiki/kar": {
       "title": "카르",
@@ -2609,7 +2731,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -2643,12 +2766,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "51805e73d80a57e3e2696005c771e25100dc53f9eedbb270e8d9af9d8ad01808",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:35.951Z",
-      "reviewNote": "카르의 엘린 회로와 이음새 합류 관계 유지. 유마가 앞서 창단을 도왔다는 전제와 일치."
+      "fingerprint": "6730764d442a01caa24aae2367e948444773c3889de94f113eb14ffebd2fa274",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:16.939Z",
+      "reviewNote": "어린 시절의 순수 회로와 최초 소서러 발현, 1부 말 전이와 2부 합일을 연대표에 대조했다. 3부 말 현대 귀환과 생존은 후보로 유지했다."
     },
     "story/wiki/loss-jinx": {
       "title": "상실의 징크스",
@@ -2660,7 +2784,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -2675,19 +2800,19 @@
         "docs/data/wiki/tera.json",
         "docs/data/wiki/third-act.json",
         "docs/data/wiki/ur.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "a5ba58054b6a378a51becf7f8d1174e316f56eb9ec837fc947dc13a3b2725689",
-      "updatedAt": "2026-10-28T13:24:39.038Z",
-      "reviewedAt": "2026-12-07T03:42:36.048Z",
-      "reviewNote": "인물의 상실과 병리적 소실의 구분은 그대로이며 유마의 독립 원인으로 징크스를 정하지 않음."
+      "fingerprint": "c4e9f9427aadef7382abebfabc1acfbc8e61874c5573f413ac05905f0a58b30f",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:18.533Z",
+      "reviewNote": "상실의 격언과 테라의 병리적 회로 편극은 원인이 다르며 카르의 상실 구조가 보편 법칙으로 확정되지 않음을 확인했다."
     },
     "story/wiki/modern": {
       "title": "현대의 마법사",
@@ -2699,7 +2824,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/circuits.json",
@@ -2720,12 +2846,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "b8289d3a35f45c5451b7d9b924fd401ab8ab7971e887c0d26792bb3d57a3fcf5",
-      "updatedAt": "2026-10-28T13:24:39.084Z",
-      "reviewedAt": "2026-12-07T03:42:36.246Z",
-      "reviewNote": "창단 사건 미정은 협력 동기 채택 후에도 맞음. 사회 전체의 회로 유통 규칙을 확정하지 않음."
+      "fingerprint": "de27a5f56d0190dba84d4066fa31df39eda22e1e6309711bc72790c591317517",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:19.633Z",
+      "reviewNote": "프레미아의 발의와 유마의 도움에 이어 니벨·카르가 합류한다. 현대 회로의 최초 획득 경위와 창단 사건은 미정이다."
     },
     "story/wiki/morcia": {
       "title": "모르시아",
@@ -2737,7 +2864,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/bori.json",
@@ -2756,7 +2884,6 @@
         "docs/data/wiki/research-lab.json",
         "docs/data/wiki/tera.json",
         "docs/data/wiki/toma.json",
-        "docs/data/wiki/zero.json",
         "docs/data/wiki/zoradein.json",
         "docs/freshness.js",
         "docs/html.js",
@@ -2764,12 +2891,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "e4bdab36fe6e2882220d6371332fbdb4445950ed3e2bdaf6e4d4f726803871da",
-      "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-12-07T03:42:36.338Z",
-      "reviewNote": "파로스 생존과 기억 조작을 통한 거짓 창단 이력은 유마의 실제 창단 참여와 양립."
+      "fingerprint": "8ceacb9d5bc107a9210a9ded3c7a6a4a60d168e362efc3a1fe3c53402d9bf9f7",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:20.160Z",
+      "reviewNote": "모르시아의 파로스 생존은 사실이고 제3 창단자 이력은 조작이다. 기억 사건과 이음새의 실제 창설 경위를 대조했다."
     },
     "story/wiki/nibel": {
       "title": "니벨",
@@ -2781,7 +2909,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/event-meeting.json",
@@ -2791,19 +2920,19 @@
         "docs/data/wiki/nibel.json",
         "docs/data/wiki/premia.json",
         "docs/data/wiki/research-lab.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "27bbb8a27ed74296c6e356d9c7871047a13966e80550350063b07fedde554476",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:36.432Z",
-      "reviewNote": "프레미아와 유마의 초기 모임 뒤 니벨이 합류하며 니벨의 회로 기원은 미정."
+      "fingerprint": "a3ad063185f4fa57bdf4a7dc52c11aad51c23f50809356e714b8296d99d34fa1",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:20.667Z",
+      "reviewNote": "체력과 통찰력에 대응하는 마도사냥꾼, 상실과 마법 소멸 계획의 관계를 확인했다. 회로 기원과 피카트릭스 연관은 미확정이다."
     },
     "story/wiki/nonmage": {
       "title": "에테아",
@@ -2815,7 +2944,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/circuits.json",
@@ -2833,12 +2963,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "641014aa094e331f1441b40d681672fcd1ef450dc47b602bce832128e87ea936",
-      "updatedAt": "2026-10-28T13:24:39.204Z",
-      "reviewedAt": "2026-12-07T03:42:36.531Z",
-      "reviewNote": "에테아는 카르 합류 뒤 이음새와 교류. 창단 전 유마의 활동에 관여하지 않음."
+      "fingerprint": "e5e27ea19832fbea98b17d53253ec8287af64b44c1713a7bf8656c4f0109a66a",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:21.186Z",
+      "reviewNote": "에테아는 회로가 없으며 미래 카르가 준 순수 마력을 스스로 운용한다. 제4의 답의 내용과 운용 기전은 미정이다."
     },
     "story/wiki/ontos": {
       "title": "스티",
@@ -2850,7 +2981,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/constraints.json",
@@ -2863,12 +2995,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "0d0eec8d018cc9eda47a42096e1607f360c6d8c3ecccdc04a41ef5964c17389d",
-      "updatedAt": "2026-10-28T13:24:39.251Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "02006d72ba1ed3eb33e3d2cfc38ce37cf5edfb10fdb88790f4caf34925a63885",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:21.732Z",
+      "reviewNote": "스티의 생성·말소 관할과 메갈로케로스 가지뿔 모티프를 육환신수 목록과 대조했다. 구체적인 생성 연출은 미정이다."
     },
     "story/wiki/phantasma": {
       "title": "후르칼리아",
@@ -2880,7 +3013,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/constraints.json",
@@ -2893,12 +3027,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "0d0eec8d018cc9eda47a42096e1607f360c6d8c3ecccdc04a41ef5964c17389d",
-      "updatedAt": "2026-10-28T13:24:39.288Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "02006d72ba1ed3eb33e3d2cfc38ce37cf5edfb10fdb88790f4caf34925a63885",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:22.230Z",
+      "reviewNote": "후르칼리아의 표상과 실재의 경계, 큰정원사새의 원근법 모티프를 구분했다. 패러독스 보정 기전은 확정하지 않았다."
     },
     "story/wiki/premia": {
       "title": "프레미아",
@@ -2910,7 +3045,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -2928,7 +3064,6 @@
         "docs/data/wiki/premia.json",
         "docs/data/wiki/rakir.json",
         "docs/data/wiki/research-lab.json",
-        "docs/data/wiki/zero.json",
         "docs/data/wiki/zoradein.json",
         "docs/freshness.js",
         "docs/html.js",
@@ -2936,12 +3071,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "ca583b62ec080cc140a4c4202c6d5f2e395e923e8b9ac722e668af2fece0ecac",
-      "updatedAt": "2026-10-31T14:39:00.275Z",
-      "reviewedAt": "2026-12-07T03:42:36.741Z",
-      "reviewNote": "프레미아가 창단을 발의한다는 인물 개요와 이음새 문서의 협력 동기가 일치."
+      "fingerprint": "cb55076c06e6a30c156ecffe4942539b8cc890eea7dfd838692303d169c3a67c",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:23.337Z",
+      "reviewNote": "연결의 힘 계승과 이음새의 발의·작명을 확인했다. 니벨의 마법 소멸 계획에 대한 반대와 희생 원리의 미정을 구분했다."
     },
     "story/wiki/rakir": {
       "title": "유마",
@@ -2953,7 +3089,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/circuits.json",
@@ -2972,12 +3109,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "2af25a27faf65f6168916ffbfb5b909b7f30a00aa5143defa6c9f1b14bf07321",
-      "updatedAt": "2026-12-07T03:42:36.855Z",
-      "reviewedAt": "2026-12-07T03:42:36.890Z",
-      "reviewNote": "명문가의 회로와 술식 계승, 본가 독립, 현장 활동과 미정인 이전 기전을 기록."
+      "fingerprint": "cfa92253c01d2b805a131368a2844dec24a89abafdbe92b7b0e629ff5cda74d1",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:23.861Z",
+      "reviewNote": "유마의 가문 전승과 독립, 이음새 창단 보조, 토마전 희생의 순서를 검토했다. 유마거사 모티프와 인물 링크를 구분했다."
     },
     "story/wiki/research-lab": {
       "title": "피카트릭스",
@@ -2989,7 +3127,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/bori.json",
@@ -3016,12 +3155,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "6568e4a8721d169561e24ea3bcbbbaf94ec17f9518ec0e0e9ca1445a295019ab",
-      "updatedAt": "2026-10-29T14:51:29.292Z",
-      "reviewedAt": "2026-12-07T03:42:36.995Z",
-      "reviewNote": "피카트릭스의 회로 연구는 유마의 기존 가문 계승과 별개."
+      "fingerprint": "afebc9424e7206e68c417faf84f3a64168ad3bf94b03197d5f23f4e6c958735f",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:24.426Z",
+      "reviewNote": "피카트릭스의 기존 회로 강화 연구와 토마·테라 이후 인공 회로 이원화를 구분했다. 설립 목적과 연혁은 미정으로 남는다."
     },
     "story/wiki/restoration": {
       "title": "복원 마법",
@@ -3033,7 +3173,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronos.json",
@@ -3041,7 +3182,6 @@
         "docs/data/wiki/circuits.json",
         "docs/data/wiki/dualization.json",
         "docs/data/wiki/eloi-civilization.json",
-        "docs/data/wiki/eloi.json",
         "docs/data/wiki/event-restoration.json",
         "docs/data/wiki/kar.json",
         "docs/data/wiki/research-lab.json",
@@ -3049,19 +3189,19 @@
         "docs/data/wiki/six-beasts.json",
         "docs/data/wiki/tera.json",
         "docs/data/wiki/toma.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "18507ba09d6c0bf8dedd1bb141bc1371c9b2c1001d5f57b36b7becd4850d1093",
-      "updatedAt": "2026-10-28T13:24:39.427Z",
-      "reviewedAt": "2026-10-29T14:51:29.292Z",
-      "reviewNote": "간접 참조 재검토: 복원 마법 본문은 미수정. 변경된 관련 출처(research-lab.json)와 기존 사건·캐릭터 설정의 관계를 검토했으며 새 파로스 명칭으로 직접적인 서사 확정이 필요한 곳은 없음."
+      "fingerprint": "ed772512f4eeaabe50a0d67d35bbf6a6b43a5903180135fd4cc36863aede32c7",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:24.998Z",
+      "reviewNote": "회로 편극으로 인한 소실을 막으려는 계획과 토마의 자기 적용을 대조했다. 기억도 복원되며 테라에게는 쓰지 않았다."
     },
     "story/wiki/single-timeline": {
       "title": "단일 시간선",
@@ -3073,7 +3213,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/causal-loop.json",
@@ -3087,12 +3228,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "9a0ad1d45329c9a7d833a68325624a638ec778d1cc36eece631ee0c2e647f56e",
-      "updatedAt": "2026-10-28T13:24:39.471Z",
-      "reviewedAt": "2026-12-07T03:42:37.094Z",
-      "reviewNote": "세계시간에 창단 전 상대 순서만 추가하며 기존 시간선은 동일."
+      "fingerprint": "3a5d89123d6a67f949d41129476648abe466d42ea94b0cc8f1b3f1d1d8e7972a",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:25.567Z",
+      "reviewNote": "폐쇄된 인과 구간과 별도 세계선을 구분했다. 미래 재건을 동일 역사에 추가해도 카르와 엘린의 개인 시간 순서는 유지된다."
     },
     "story/wiki/six-beasts": {
       "title": "육환신수",
@@ -3104,7 +3246,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/aion.json",
@@ -3122,12 +3265,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "785d047cd612896e5535139365838f5049c5fbf4b3d0bc7064a9074279ef3a77",
-      "updatedAt": "2026-10-28T13:24:39.507Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "f7a608b06106be57f3ccfe92570d2057de1aa113e6cf30fa0a84c6dbcdf9d369",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:26.082Z",
+      "reviewNote": "크로노스·아난타, 바하·헨, 스티·후르칼리아의 대칭과 여섯 문서의 연결을 대조했다. 상징적 쌍과 제약망은 별개다."
     },
     "story/wiki/tera": {
       "title": "테라",
@@ -3139,7 +3283,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/circuit-loss.json",
@@ -3149,19 +3294,19 @@
         "docs/data/wiki/restoration.json",
         "docs/data/wiki/tera.json",
         "docs/data/wiki/toma.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "90fe74e0135501c2e69129d21fe8f562e9c91b157dcf2703f33f09d32e98db00",
-      "updatedAt": "2026-10-28T13:24:39.542Z",
-      "reviewedAt": "2026-10-29T14:51:29.292Z",
-      "reviewNote": "간접 참조 재검토: 테라 본문은 미수정. 변경된 관련 출처(research-lab.json)와 기존 사건·캐릭터 설정의 관계를 검토했으며 새 파로스 명칭으로 직접적인 서사 확정이 필요한 곳은 없음."
+      "fingerprint": "d53fe78b96d99d6dde0a143c9aab923a9669c238d51825e726f10e7bf6016b2c",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:26.607Z",
+      "reviewNote": "테라의 기억과 생존 기반 소실을 이원화 문서와 대조했다. 복원술의 실제 사용자는 토마이며 테라의 선택은 미정이다."
     },
     "story/wiki/third-act": {
       "title": "3부",
@@ -3173,7 +3318,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -3199,12 +3345,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "b8a479eede8882598ef6665308266f469f856a27592f379c2afa01dde43a7dc5",
-      "updatedAt": "2026-10-28T13:24:39.582Z",
-      "reviewedAt": "2026-12-07T03:42:37.218Z",
-      "reviewNote": "유마의 가문 계승을 3부 종막의 회로 확산 기원과 직접 연결하지 않음."
+      "fingerprint": "013025a64c76fa27bb21bb3f51ef8ffb85f3ee5e2d94b530697854066e64b8ae",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:27.165Z",
+      "reviewNote": "카르의 과거 도착과 신역, 두 자아의 저항과 우르의 계승 구상을 연대표와 대조했다. 토벌 뒤 회로 확산은 검토안이다."
     },
     "story/wiki/third-protagonist": {
       "title": "3부 주인공",
@@ -3216,7 +3363,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/event-third-final-battle.json",
@@ -3227,19 +3375,19 @@
         "docs/data/wiki/third-act.json",
         "docs/data/wiki/third-protagonist.json",
         "docs/data/wiki/ur.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "81bbeac70097d1000e144b9e6a53a1bcb5f1dd1dd31520966640161cd617b9ed",
-      "updatedAt": "2026-10-28T13:24:39.620Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "5834946b4459ad754095ce2e5854d668d629b06119e0e9196d3f7fa5101d2675",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:27.693Z",
+      "reviewNote": "용사의 독립적 판단과 시점을 첫 대면 문서에 대조했다. 파티와 개인 동기는 예시·미정으로 남는다."
     },
     "story/wiki/toma": {
       "title": "토마",
@@ -3251,7 +3399,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronos.json",
@@ -3270,12 +3419,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "7a0cf752b66424b831eac8276793631533e538453596e12afd04c7dd4313fc4a",
-      "updatedAt": "2026-10-28T13:24:39.655Z",
-      "reviewedAt": "2026-10-29T14:51:29.292Z",
-      "reviewNote": "간접 참조 재검토: 토마 본문은 미수정. 변경된 관련 출처(research-lab.json)와 기존 사건·캐릭터 설정의 관계를 검토했으며 새 파로스 명칭으로 직접적인 서사 확정이 필요한 곳은 없음."
+      "fingerprint": "b9991822bb62ff8fb7f49c4f4f443361edfade03a4b22b81ad51ecbadc211dfb",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:28.353Z",
+      "reviewNote": "완성작과 토마의 보스 순서 및 목적을 구별했다. 신수와의 거래, 자기 복원과 기억 초기화는 복원 마법 문서와 일치한다."
     },
     "story/wiki/topos": {
       "title": "바하",
@@ -3287,25 +3437,28 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/constraints.json",
         "docs/data/wiki/divinity.json",
         "docs/data/wiki/six-beasts.json",
         "docs/data/wiki/topos.json",
+        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "8c0759a4982fb42e6345cc802a3835c123a7ddf4ba50671dc3b10264921a7ada",
-      "updatedAt": "2026-10-28T13:24:39.690Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "9a39d67736c38abeda4994b35bc5d1a7fdf46f133630364559fcc13f7a554b00",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:28.910Z",
+      "reviewNote": "바하의 공간 재단과 접합을 헨의 무간성 및 고착의 초간선과 구분했다. 담요문어는 형상 모티프다."
     },
     "story/wiki/ur": {
       "title": "우르 / 데미우르고스",
@@ -3317,7 +3470,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/beast-war.json",
@@ -3338,12 +3492,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "8d3ae69dad4a83a3a40dd0ef2aa03ec73bd7a9e7ec99584f1e45c670a12ca8c3",
-      "updatedAt": "2026-10-28T13:24:39.725Z",
-      "reviewedAt": "2026-10-29T14:24:48.240Z",
-      "reviewNote": "세계관 개정 내용과 관련 문서 참조·제목·색인 일치 여부에 대한 동일 컨텍스트 점검. 독립 Goldfish 리뷰 및 개별 문서의 모든 서사적 함의 검토는 아님."
+      "fingerprint": "ba06199403a64efaae92ec3ecc20053d57b8b240e643479c2385ef66c3c7d8e5",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:29.468Z",
+      "reviewNote": "인간 우르와 데미우르고스의 동일성 및 신수전쟁·낙원 설계와 미래 재건의 시점을 대조했다. 인간 우르를 보낸 시점은 미정이다."
     },
     "story/wiki/zero": {
       "title": "헨",
@@ -3355,7 +3510,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/constraints.json",
@@ -3367,12 +3523,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "9aad060555cd840d114c26530669ed4df9a3df96299a71cfbb791d47d1815ccf",
-      "updatedAt": "2026-10-28T13:24:39.769Z",
-      "reviewedAt": null,
-      "reviewNote": null
+      "fingerprint": "ed14c3dcb7e944b3ec8e77cf3dd565401d766d8c5c03a0a3d7b31f749ce5a6f2",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:30.049Z",
+      "reviewNote": "헨의 한 글자 표제어와 이전 별칭 제로를 보존하고 대왕고래 설명에서 훼손된 ‘실제로’를 복원했다. 다중 현현과 이동의 차이를 확인했다."
     },
     "story/wiki/bori": {
       "title": "이보리",
@@ -3384,7 +3541,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/bori.json",
@@ -3396,19 +3554,19 @@
         "docs/data/wiki/morcia.json",
         "docs/data/wiki/nonmage.json",
         "docs/data/wiki/research-lab.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "ee9bf54ad18d33b5e776f0e9e0ed2dd4a08e998dfacc141ceee6875dfaac445d",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:32.283Z",
-      "reviewNote": "보리의 이음새 교류는 창단 이후이며 외부 동문 지위도 유지."
+      "fingerprint": "82f3b0a154d684c54378b15ee31e2dff5a37a2b41b14f9d1bf083381aa153b24",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:54.060Z",
+      "reviewNote": "보리는 회로 없이 육려를 계승한 현단의 사저다. 골목에서 먼저 거론되며 이음새 외부 동료로 남는다는 설명이 사건 문서와 일치한다."
     },
     "story/wiki/event-alley": {
       "title": "골목의 하산객들",
@@ -3420,7 +3578,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -3436,19 +3595,19 @@
         "docs/data/wiki/nonmage.json",
         "docs/data/wiki/premia.json",
         "docs/data/wiki/research-lab.json",
-        "docs/data/wiki/zero.json",
         "docs/freshness.js",
         "docs/html.js",
         "docs/index.html",
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "cdddc6be11754a13dffb3ce772a5b0171ead811fe2be8aa2d13bf0ae6fbcc28e",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:32.961Z",
-      "reviewNote": "골목에서의 현단·보리 조우는 이음새 창단 이후에 배치."
+      "fingerprint": "e09fea0c49709a0907b829ae91883374077dd6760646441199c97d814d5f3316",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:54.910Z",
+      "reviewNote": "모르시아 복귀와 에테아의 일기 불일치 발견 사이에 골목 사건이 놓인다. 보리의 구체적인 소동과 연구소의 견제는 후보로 남는다."
     },
     "story/wiki/hyundan": {
       "title": "현단",
@@ -3460,7 +3619,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -3480,12 +3640,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "ecc31d3eef0e2971470aaff5e4cd961b03fc4d1be844d885e95ccefe984e1211",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:35.522Z",
-      "reviewNote": "천뢰의 단전 계승과 유마의 가문 계승을 별도로 유지. 현단은 이음새 외부 인물."
+      "fingerprint": "ebfb85a4d983424e81975b939831832d69e3fef648b50d845295109a4ff461f8",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:51:24.144Z",
+      "reviewNote": "천뢰율려문 문서와 대조해 현단은 육률·단전을 막 계승했고 사저 보리는 육려·무예를 잇는다는 점을 확인했다. 장문인 직책과 연구소편 이탈은 미정이다."
     },
     "story/wiki/martial-lineage": {
       "title": "천뢰율려문",
@@ -3497,7 +3658,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -3507,7 +3669,6 @@
         "docs/data/wiki/event-alley.json",
         "docs/data/wiki/hyundan.json",
         "docs/data/wiki/ieumsae.json",
-        "docs/data/wiki/kar.json",
         "docs/data/wiki/martial-lineage.json",
         "docs/data/wiki/modern.json",
         "docs/data/wiki/research-lab.json",
@@ -3517,12 +3678,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "ff0ff9abcae05b4883b688b1e84054c6afec397dfb091009b798056bd5ba6659",
-      "updatedAt": "2026-10-29T14:24:48.240Z",
-      "reviewedAt": "2026-12-07T03:42:36.151Z",
-      "reviewNote": "문파의 이원전승과 유마의 가문 전승을 별개로 유지."
+      "fingerprint": "88f1a18a4333a4ae1840014ccca7bf1bc319091ee44e416f2c3c672565af033e",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:19.091Z",
+      "reviewNote": "천뢰의 십이율과 이원전승을 보리·현단 문서와 대조했다. 육려와 육률·단전의 계승을 구별하고 두 인물의 대등성을 유지했다."
     },
     "story/wiki/pharos": {
       "title": "파로스",
@@ -3534,7 +3696,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/project.json",
@@ -3554,12 +3717,13 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "d594dd31b695cfd843a0656f054d0c3a92943d05f265deb4d0be5f144bc09b20",
-      "updatedAt": "2026-10-31T14:22:03.529Z",
-      "reviewedAt": "2026-12-07T03:42:36.625Z",
-      "reviewNote": "파로스와 이음새의 관계 유지. 유마의 가문에 파로스와의 관련성을 부여하지 않음."
+      "fingerprint": "df632c70c50ed51dbafdf2a28b7884b86fc5ff32099f933e3c7a9cb927003b1a",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:22.807Z",
+      "reviewNote": "조라데인이 창립한 선대 집단에서 프레미아와 모르시아가 생존했다. 등대의 상징을 조직의 확정 이념으로 해석하지 않았다."
     },
     "story/wiki/zoradein": {
       "title": "조라데인",
@@ -3571,7 +3735,8 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
       "sources": [
         "docs/data/wiki/chronology.json",
@@ -3581,7 +3746,6 @@
         "docs/data/wiki/morcia.json",
         "docs/data/wiki/pharos.json",
         "docs/data/wiki/premia.json",
-        "docs/data/wiki/zero.json",
         "docs/data/wiki/zoradein.json",
         "docs/freshness.js",
         "docs/html.js",
@@ -3589,12 +3753,48 @@
         "docs/story-flow.js",
         "docs/story-world.js",
         "docs/styles.css",
-        "docs/typography-scale.css"
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
       ],
-      "fingerprint": "6b0bb00b162e3a910633261f3642bc398226e6a75d3a9e0fa42c23f9f8d1a4cf",
-      "updatedAt": "2026-10-31T14:39:00.275Z",
-      "reviewedAt": "2026-12-07T03:42:37.323Z",
-      "reviewNote": "조라데인이 프레미아에게 힘을 넘긴 별개의 관계와 파로스 몰락 시점 미정 유지."
+      "fingerprint": "270527df2837c3693603009717db32de23435c7f51b0cdee1d6f36ef3e523846",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:52:30.566Z",
+      "reviewNote": "조라데인의 파로스 창립과 연결의 힘을 전한 뒤의 은퇴를 프레미아 문서에 대조했다. 구체적 양도 기전은 미정이다."
+    },
+    "story/wiki/eloi-metrology": {
+      "title": "엘로이 단위계",
+      "ownSources": [
+        "docs/data/wiki/eloi-metrology.json",
+        "docs/freshness.js",
+        "docs/html.js",
+        "docs/index.html",
+        "docs/story-flow.js",
+        "docs/story-world.js",
+        "docs/styles.css",
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
+      ],
+      "sources": [
+        "docs/data/project.json",
+        "docs/data/projections.json",
+        "docs/data/wiki/circuits.json",
+        "docs/data/wiki/eloi-civilization.json",
+        "docs/data/wiki/eloi-metrology.json",
+        "docs/data/wiki/eloi.json",
+        "docs/data/wiki/six-beasts.json",
+        "docs/freshness.js",
+        "docs/html.js",
+        "docs/index.html",
+        "docs/story-flow.js",
+        "docs/story-world.js",
+        "docs/styles.css",
+        "docs/typography-scale.css",
+        "docs/wiki-math.js"
+      ],
+      "fingerprint": "f6f30ebd5f8a9ff2579360e6e68459cb54d41a79542a62e74784830c2ee347ca",
+      "updatedAt": "2026-12-24T03:48:37.000Z",
+      "reviewedAt": "2026-12-24T03:50:41.110Z",
+      "reviewNote": "카르마 비용에서 인물 링크가 사라졌다. 길이 기준을 적용한 평원 반경과 성체 신장, 1년 216일을 문명 및 종족 문서와 대조하고 수식과 비교표 출력을 확인했다."
     }
   }
 }
